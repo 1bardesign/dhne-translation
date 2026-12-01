@@ -99,13 +99,12 @@ src/characters/god.lua:302		you are never getting out of here	du kommer aldrig h
 src/characters/god.lua:349		i always believed in you	jag har alltid trott på dig
 src/characters/guy.lua:2		Guy	Snubbe
 src/characters/guy.lua:46		Eye Wide Open	Vidöppet öga
-src/characters/guy.lua:53		Lil Bro	Lillebror
-src/characters/guy.lua:85	dialogue	Reach level 7 to break free!	Nå nivå 7 för att slå dig fri!
-src/characters/guy.lua:87	dialogue	Reach level 10 to break free!	Nå nivå 10 för att slå dig fri!
-src/characters/guy.lua:115	dialogue	Keep riding?	Fortsätt rida?
-src/characters/guy.lua:117	dialogue	I'll revive you for $cost ¤ and one passive item	Jag återupplivar dig för $cost ¤ och ett passivt föremål
-src/characters/guy.lua:123	dialogue	Live your truth	Lev din sanning
-src/characters/guy.lua:136	dialogue	Ride on	Nu kör vi
+src/characters/guy.lua:69	dialogue	Reach level 7 to break free!	Nå nivå 7 för att slå dig fri!
+src/characters/guy.lua:71	dialogue	Reach level 10 to break free!	Nå nivå 10 för att slå dig fri!
+src/characters/guy.lua:99	dialogue	Keep riding?	Fortsätt rida?
+src/characters/guy.lua:101	dialogue	I'll revive you for $cost ¤ and one passive item	Jag återupplivar dig för $cost ¤ och ett passivt föremål
+src/characters/guy.lua:107	dialogue	Live your truth	Lev din sanning
+src/characters/guy.lua:120	dialogue	Ride on	Nu kör vi
 src/characters/hotdog.lua:2		Hot Dawg	Hot Dawg
 src/characters/hotdog.lua:53		Jalapeno	Jalapeño
 src/characters/hotdog.lua:95	dialogue	Hungry for more?	Hungrig på mer?
@@ -114,12 +113,13 @@ src/characters/hotdog.lua:103	dialogue	More for me	Mer åt mig
 src/characters/hotdog.lua:114	dialogue	Chew carefully	Tugga försiktigt
 src/characters/king_fetus.lua:2		King Foetus	Kung Foster
 src/characters/king_fetus.lua:38		Princess	Prinsessa
-src/characters/king_fetus.lua:62	dialogue	Reach level 7 to escape!	Nå nivå 7 för att komma undan!
-src/characters/king_fetus.lua:63 (+1 others)	dialogue	goo goo gaa gaa	gu gu ga ga
-src/characters/king_fetus.lua:65	dialogue	Reach level 10 to escape!	Nå nivå 10 för att komma undan!
-src/characters/king_fetus.lua:85	dialogue	go more?	köra mera?
-src/characters/king_fetus.lua:87	dialogue	revive for $cost ¤ and 1 max bust	återuppliva för $cost ¤ och 1 i nitkapacitet
-src/characters/king_fetus.lua:106	dialogue	glob gob	glubb glubb
+src/characters/king_fetus.lua:45		Lil Bro	Lillebror
+src/characters/king_fetus.lua:78	dialogue	Reach level 7 to escape!	Nå nivå 7 för att komma undan!
+src/characters/king_fetus.lua:79 (+1 others)	dialogue	goo goo gaa gaa	gu gu ga ga
+src/characters/king_fetus.lua:81	dialogue	Reach level 10 to escape!	Nå nivå 10 för att komma undan!
+src/characters/king_fetus.lua:101	dialogue	go more?	köra mera?
+src/characters/king_fetus.lua:103	dialogue	revive for $cost ¤ and 1 max bust	återuppliva för $cost ¤ och 1 i nitkapacitet
+src/characters/king_fetus.lua:122	dialogue	glob gob	glubb glubb
 src/characters/liz.lua:2 (+1 others)		Liz	Liz
 src/characters/liz.lua:30		Off Duty	Ledig
 src/characters/liz.lua:37		Halo	Gloria
@@ -344,8 +344,8 @@ src/entities/die_baby.lua:13		Scores x	Poängräkning x
 src/entities/dupe_baby.lua:7		Dupe Baby	Dubbelbebis
 src/entities/dupe_baby.lua:59		Duplicated!	Duplicerad!
 src/entities/encounter_timeline.lua:136		Goal Reached	Målet uppnått
-src/entities/encounter_timeline.lua:437		GOAL REACHED	MÅLET UPPNÅTT
-src/entities/encounter_timeline.lua:438		${to_go} TO GO	${to_go} KVAR
+src/entities/encounter_timeline.lua:443		GOAL REACHED	MÅLET UPPNÅTT
+src/entities/encounter_timeline.lua:444		${to_go} TO GO	${to_go} KVAR
 src/entities/eye_baby.lua:7		Eye Baby	Ögonbebis
 src/entities/fish_spawner.lua:215		Cool Fish Available	Cool fisk finns
 src/entities/god_shop.lua:68		CHOOSE	VÄLJ
@@ -625,457 +625,458 @@ src/items.lua:1245		Spawn a ghost clone of this die	Skapa en spökkopia av denna
 src/items.lua:1290		Cloned!	Klonad!
 src/items.lua:1295		Eye	Öga
 src/items.lua:1296		Add 1 pip to the shown side	Lägg till 1 prick på den synliga sidan
-src/items.lua:1319		Bonus Puke	Bonusspya
-src/items.lua:1339		Mult Puke	Multispya
-src/items.lua:1354		Mult Side Added	Multisida tillagd
-src/items.lua:1359		Debust Puke	Avnitaspya
-src/items.lua:1379		Pig Puke	Grisspya
-src/items.lua:1399		Power Puke	Kraftspya
-src/items.lua:1420		Stuck Puke	Låsspya
-src/items.lua:1421		Add 1 Stuck side	Lägg till 1 låst sida
-src/items.lua:1435		Stuck Side Added	Låst sida tillagd
-src/items.lua:1440		Money Puke	Pengaspya
-src/items.lua:1455		Golden Side Added	Gyllene sida tillagd
-src/items.lua:1460		Skip Puke	Skippspya
-src/items.lua:1480		Mirror Puke	Spegelspya
-src/items.lua:1481		Add 1 Mirror side	Lägg till 1 spegelsida
-src/items.lua:1495		Mirror Side Added	Spegelsida tillagd
-src/items.lua:1500		Cracked Puke	Sprickspya
-src/items.lua:1501		Add 1 Cracked side	Lägg till 1 sprucken sida
-src/items.lua:1515 (+2 others)		Cracked Side Added	Sprucken sida tillagd
-src/items.lua:1520		Hardy Puke	Tålighetsspya
-src/items.lua:1521		Add 1 Hardy side	Lägg till 1 tålig sida
-src/items.lua:1535		Hardy Side Added	Tålig sida tillagd
-src/items.lua:1540		Doom Puke	Undergångsspya
-src/items.lua:1541		Add 1 Doom side	Lägg till 1 undergångssida
-src/items.lua:1555 (+2 others)		Doom Side Added	Undergångssida tillagd
-src/items.lua:1560		Bust Puke	Nitspya
-src/items.lua:1561		Add 1 Bust side	Lägg till 1 nitsida
-src/items.lua:1575 (+2 others)		Bust Side Added	Nitsida tillagd
-src/items.lua:1580		Finger	Finger
-src/items.lua:1581		Puke a special effect out	Spy ut en specialeffekt
-src/items.lua:1605		Emetique (TM)	Emetique (TM)
-src/items.lua:1606		Puke all special effects out	Spy ut alla specialeffekter
-src/items.lua:1646		Pig Run	Grislopp
-src/items.lua:1649		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	Grissidor ger +${dynamic} poäng, +5 per gris som kastas om denna runda. Nollställs varje runda.
-src/items.lua:1673		pig bonus +${amount}!	grisbonus +${amount}!
-src/items.lua:1678		Thurible	Rökelsekar
-src/items.lua:1681		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic} multi, +1 multi varje gång en tärning förstörs
-src/items.lua:1695 (+1 others)		+1 mult	+1 multi
-src/items.lua:1708		Aging Baby	Åldrande bebis
-src/items.lua:1711		+${dynamic} Points, loses 10 each time it activates	+${dynamic} poäng, -10 varje gång den aktiveras
-src/items.lua:1734		Growing Baby	Växande bebis
-src/items.lua:1737		+${dynamic} Points, gains +1 for each die rolled	+${dynamic} poäng, +1 per kastad tärning
-src/items.lua:1753		+${amount} pts!	+${amount} p!
-src/items.lua:1764		Bleeding Baby	Blödande bebis
-src/items.lua:1767		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	+${dynamic} multi, +1 multi varje gång du får nit, nollställs vid bom
-src/items.lua:1797		Grudge Baby	Långsint bebis
-src/items.lua:1800		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic} multi, -1 multi varje gång du säkrar poängen
-src/items.lua:1816		-1 mult	-1 multi
-src/items.lua:1828		Glass Gecko	Glasgecko
-src/items.lua:1829		+10 Mult, destroyed on Bust	+10 multi, förstörs vid nit
-src/items.lua:1846		Belly	Mage
-src/items.lua:1849		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic} multi, +0.1 multi varje gång ett snacks äts
-src/items.lua:1864		+0.1 mult	+0.1 multi
-src/items.lua:1882		Worm	Mask
-src/items.lua:1885		+2 Mult	+2 multi
-src/items.lua:1896		Mahjong Tile	Mahjongbricka
-src/items.lua:1899		+4 Mult	
-src/items.lua:1911		Clam	Mussla
-src/items.lua:1914		+50 Points	+50 poäng
-src/items.lua:1926		CD	CD
-src/items.lua:1929		+10 Mult, -2 Mult for each die scored	+10 multi, -2 multi per poänggivande tärning
-src/items.lua:1946		Papa	Pappa
-src/items.lua:1949		+1 Mult per die scored	+1 multi per poänggivande tärning
-src/items.lua:1965		Powered Claw	Kraftklo
-src/items.lua:1968		+5 Mult, uses 1 Power	+5 multi, använder 1 kraft
-src/items.lua:1983		POY SIAN	POY SIAN
-src/items.lua:1986		+40 Points for each unrolled 4	+40 poäng per okastad 4:a
-src/items.lua:2004		Hold The Ones	Behåll ettorna
-src/items.lua:2007		+1 Mult for each unrolled 1	+1 multi per okastad 1:a
-src/items.lua:2028		Zero Bust Turbo	Nitfri turbo
-src/items.lua:2031		Banking with no Busts starts next turn with 10 Momentum	Säkrar du poängen utan nitar börjar nästa runda med 10 flyt
-src/items.lua:2046		10 momentum!	10 flyt!
-src/items.lua:2053		Mushieltador	Mushieltador
-src/items.lua:2056		Gain a Bust Shield when banking if your last combo was any Straight	Få en nitsköld när du säkrar poängen om din senaste kombo var en stege
-src/items.lua:2082		Survival Instinct	Överlevnadsinstinkt
-src/items.lua:2085		x2 Mult on 1 turn left	x2 multi med 1 runda kvar
-src/items.lua:2116		Mandarin Peel	Mandarinskal
-src/items.lua:2119		+5 Mult for your first scored combo each turn	+5 multi för din första poänggivande kombo varje runda
-src/items.lua:2140		Octopus Ting	Bläckfiskgrej
-src/items.lua:2143		x3 Mult for your first scored combo each level	x3 multi för din första poänggivande kombo varje nivå
-src/items.lua:2168		Four Legged Star	Fyrbent stjärna
-src/items.lua:2171		+300 Points for a combo containing Four Of A Kind	+300 poäng för en kombo som innehåller fyrtal
-src/items.lua:2190		Minnesota Fats	Minnesota Fats
-src/items.lua:2193		+200 Points for any Straight	+200 poäng för en stege
-src/items.lua:2206		Bimber	Hembränt
-src/items.lua:2209		+200 Points for a Full House	+200 poäng för en kåk
-src/items.lua:2223		Kind Berry Three	Snällt bärtrio
-src/items.lua:2226		+200 Points for Three Of A Kind	+200 poäng för triss
-src/items.lua:2240		Two Pair Cat	Tvåparskatt
-src/items.lua:2243		+200 Points for a combo containing Two Pair	+200 poäng för en kombo som innehåller tvåpar
-src/items.lua:2257		Just A Pair	Bara ett par
-src/items.lua:2260		+100 Points for a Pair	+100 poäng för ett par
-src/items.lua:2278		Fifteen Sum	Femtonsumma
-src/items.lua:2281		x3 Mult if the scored dice sum to 15	x3 multi om de poänggivande tärningarnas summa är 15
-src/items.lua:2301		Sumush	Sumush
-src/items.lua:2304		x2 Mult if the scored dice sum to 10	x2 multi om de poänggivande tärningarnas summa är 10
-src/items.lua:2323		Lil' Choy	Lilla Choy
-src/items.lua:2326		x2 Mult when scoring 3 or fewer dice	x2 multi när du tar poäng med högst 3 tärningar
-src/items.lua:2344		Toad Hut	Paddhydda
-src/items.lua:2347		x2 Mult for a combo containing Four Of A Kind	x2 multi för en kombo som innehåller fyrtal
-src/items.lua:2369		Pink Top	Rosa topp
-src/items.lua:2372		x2 Mult for any Straight	x2 multi för en stege
-src/items.lua:2387		Absinthe	Absint
-src/items.lua:2390		x2 Mult for a Full House	x2 multi för en kåk
-src/items.lua:2405		Three Legged Pirate	Trebent pirat
-src/items.lua:2408		x2 Mult for Three Of A Kind	x2 multi för triss
-src/items.lua:2424		Two Pair Fat Cat	Fet tvåparskatt
-src/items.lua:2427		x1.5 Mult for a combo containing Two Pair	x1.5 multi för en kombo som innehåller tvåpar
-src/items.lua:2443		Pair Mult Dog	Parmultihund
-src/items.lua:2446		x1.5 Mult for Pair, Two Pair and Three Pair	x1.5 multi för par, tvåpar och trepar
-src/items.lua:2463		Poppy	Vallmo
-src/items.lua:2466		x2 Mult for a combo containing three 6s	x2 multi för en kombo som innehåller tre 6:or
-src/items.lua:2482		Sunnies	Solbrillor
-src/items.lua:2485		+0.5x Mult for each scored 2	+0.5x multi per poänggivande 2:a
-src/items.lua:2503		Cactus	Kaktus
-src/items.lua:2506		+0.5x Mult per scored die	+0.5x multi per poänggivande tärning
-src/items.lua:2524		Yolk	Äggula
-src/items.lua:2527		Flipping a single coin +5 Mult	+5 multi när du singlar ett enda mynt
-src/items.lua:2543		Lucky Leaf	Turblad
-src/items.lua:2546		x2 Mult if a coin is scored	x2 multi om du tar poäng med ett mynt
-src/items.lua:2563		Soy Fish	Sojafisk
-src/items.lua:2566		+1 Mult per scored coin	+1 multi per poänggivande mynt
-src/items.lua:2577 (+1 others)		+${amount} mult	+${amount} multi
-src/items.lua:2584		Sardine	Sardin
-src/items.lua:2587		+50 Points per scored coin	+50 poäng per poänggivande mynt
-src/items.lua:2598		+${amount} pts	+${amount} poäng
-src/items.lua:2607		Snake Hold	Ormgrepp
-src/items.lua:2610		Snake Eyes hold score	Ormögon behåller poängresultatet
-src/items.lua:2627		The Mask	Masken
-src/items.lua:2630		Combos with 6s hold score	kombos med 6:or behåller poängresultatet
-src/items.lua:2648		Black Eye	Blåöga
-src/items.lua:2651		Spawn a Black Eyed Pea on Bust	Skapa en svartögd böna vid nit
-src/items.lua:2659		Pea!	Böna!
-src/items.lua:2665		Pain Tolerance	Smärttålighet
-src/items.lua:2668		+1 Mult on Bust	+1 multi vid nit
-src/items.lua:2676		+1 Mult	+1 multi
-src/items.lua:2682		Masochist Rock	Masochiststen
-src/items.lua:2685		x2 Mult on Bust	x2 multi vid nit
-src/items.lua:2694		x2 Mult	x2 multi
-src/items.lua:2700		Palosanto	Palo santo
-src/items.lua:2703		If Mult is over 10: +5 Mult	Om multi är över 10: +5 multi
-src/items.lua:2716		Chestnut	Kastanj
-src/items.lua:2719		+50 Points when any item triggers	+50 poäng när ett föremål aktiveras
-src/items.lua:2732		Dolphin	Delfin
-src/items.lua:2735		Spawns a random snack each level	Skapar ett slumpmässigt snacks varje nivå
-src/items.lua:2759 (+1 others)		Snack!	Snacks!
-src/items.lua:2765		Lemonade Stand	Lemonadstånd
-src/items.lua:2768		Spawns a citrus slice each turn	Skapar en citrusskiva varje runda
-src/items.lua:2785		Crowd Pleaser	Publikfavorit
-src/items.lua:2788		+50 Points per trinket on board	+50 poäng per krimskrams på spelplanen
-src/items.lua:2805		Double Down	Dubbelt upp
-src/items.lua:2808		Flipping a single coin x2 Mult	x2 multi när du singlar ett enda mynt
-src/items.lua:2833		Just An Anxious Guy	Bara en orolig snubbe
-src/items.lua:2836		+4 Mult for Four Of A Kind	+4 multi för fyrtal
-src/items.lua:2850		Double Three Blibber	Dubbeltrissblibber
-src/items.lua:2853		+3 Mult for Three Of A Kind	+3 multi för triss
-src/items.lua:2866		Two Pair Mult Cat	Tvåparsmultikatt
-src/items.lua:2869		+4 Mult for Two Pair	+4 multi för tvåpar
-src/items.lua:2882		Pair Cat	Parkatt
-src/items.lua:2885		+2 Mult for Pair, Two Pair and Three Pair	+2 multi för par, tvåpar och trepar
-src/items.lua:2902		Threes Gobber	Trissglufsare
-src/items.lua:2905		+100 Points for a combo containing Three Of A Kind	+100 poäng för en kombo som innehåller triss
-src/items.lua:2938		Gay Moth	Gaymal
-src/items.lua:2941		+60 Points for rerolling a 6	+60 poäng när du kastar om en 6:a
-src/items.lua:2960		Mini Goob	Minigoob
-src/items.lua:2963		+0.1 Mult per die rolled	+0.1 multi per kastad tärning
-src/items.lua:2978		Faster	Snabbare
-src/items.lua:2981		+1 Momentum	+1 flyt
-src/items.lua:2989 (+1 others)		+1 momentum	+1 flyt
-src/items.lua:2994		Spite	Trots
-src/items.lua:2997		On Bust, gain +1 Momentum	Få +1 flyt vid nit
-src/items.lua:3012		Shortbread Biscuit	Mördegskaka
-src/items.lua:3015		+100 Points for rolling a single die	
-src/items.lua:3073		Banksia	Banksia
-src/items.lua:3076		Rerolling a Pair recharges Power	Att kasta om ett par, laddar kraft
-src/items.lua:3088 (+4 others)		Power Recharged	Kraft laddad
-src/items.lua:3095		Lycheye	Litchiöga
-src/items.lua:3096		Two Pair recharges Power	Två par, laddar kraft
-src/items.lua:3115		Bump Jug	Knölkanna
-src/items.lua:3118		Scoring a Full House recharges Power	Att ta poäng med en kåk laddar kraft
-src/items.lua:3135		Full Send	All in
-src/items.lua:3138		Rolling 5 or more dice recharges Power	
-src/items.lua:3155		God Give Me Strength	Gud, ge mig styrka
-src/items.lua:3158		Rolling a single die recharges Power	
-src/items.lua:3179		High Roller	Storspelare
-src/items.lua:3182		+1 Mult for each 6 scored	+1 multi per poänggivande 6:a
-src/items.lua:3197		Low Ball	Lågt spel
-src/items.lua:3200		x2 Mult if all scored dice are 3 or under	x2 multi om alla poänggivande tärningar är högst 3
-src/items.lua:3223		Even Now	Jämnt nu
-src/items.lua:3226		+50 Points per scored even die	+50 poäng per poänggivande jämn tärning
-src/items.lua:3243		Flesh Ring	Köttring
-src/items.lua:3246		+1 Mult per scored odd die	+1 multi per poänggivande udda tärning
-src/items.lua:3262		Goldfish	Guldfisk
-src/items.lua:3265		+2 Mult for each scored 5	+2 multi per poänggivande 5:a
-src/items.lua:3280		Antler	Horn
-src/items.lua:3283		+2 Mult for each scored 2	+2 multi per poänggivande 2:a
-src/items.lua:3298		Evil Eye	Onda ögat
-src/items.lua:3301		+1 Mult for each scored 1	+1 multi per poänggivande 1:a
-src/items.lua:3316		Lil Buddy	Lillkompis
-src/items.lua:3319		+60 Points for each scored 6	+60 poäng per poänggivande 6:a
-src/items.lua:3334		Eagle's Claw	Örnklo
-src/items.lua:3337		+100 Points for each scored 1	+100 poäng per poänggivande 1:a
-src/items.lua:3352		Fast Glasses	Snabba glasögon
-src/items.lua:3355		+100 Points for each scored 2	+100 poäng per poänggivande 2:a
-src/items.lua:3370		Shard	Skärva
-src/items.lua:3373		+1 Mult for each scored 3	+1 multi per poänggivande 3:a
-src/items.lua:3388		Shrimp	Räka
-src/items.lua:3391		+40 Points for each scored 4	+40 poäng per poänggivande 4:a
-src/items.lua:3429		Stuck Bonus	Låsbonus
-src/items.lua:3432		Each Stuck side scored gives +100 Points	Varje låst sida du tar poäng med ger +100 poäng
-src/items.lua:3451		Bonus Bonus	Bonusbonus
-src/items.lua:3454		Each Bonus side scored gives +100 Points	Varje bonussida du tar poäng med ger +100 poäng
-src/items.lua:3473		Power Bonus	Kraftbonus
-src/items.lua:3476		Each Power side scored gives +100 Points	Varje kraftsida du tar poäng med ger +100 poäng
-src/items.lua:3519		Stuck Mult	Låsmulti
-src/items.lua:3522		Each Stuck side scored gives +4 Mult	Varje låst sida du tar poäng med ger +4 multi
-src/items.lua:3541		Bonus Mult	Bonusmulti
-src/items.lua:3544		Each Bonus side scored gives +3 Mult	Varje bonussida du tar poäng med ger +3 multi
-src/items.lua:3562		Power Mult	Kraftmulti
-src/items.lua:3565		Each Power side scored gives +2 Mult	Varje kraftsida du tar poäng med ger +2 multi
-src/items.lua:3602		Rowan	Rönn
-src/items.lua:3605		+5 Mult if the combo contains at least three 1s	+5 multi om kombot innehåller minst tre 1:or
-src/items.lua:3729		House Stamp	Kåkstämpel
-src/items.lua:3732		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	Att kasta om en triss uppgraderar kåk permanent. Bleknar vid användning.
-src/items.lua:3747 (+1 others)		Faded	Blekt
-src/items.lua:3761		Full House Upgraded	Kåk uppgraderad
-src/items.lua:3769		Stamp	Stämpel
-src/items.lua:3772		Rerolling a combo upgrades it permanently. Fades with use.	Att kasta om en kombo uppgraderar den permanent. Bleknar vid användning.
-src/items.lua:3776		On Roll	Vid kast
-src/items.lua:3804		${combo} Upgraded	${combo} uppgraderad
-src/items.lua:3817		Gouda	Gouda
-src/items.lua:3820		Rerolling a Three Of A Kind gives 2¥	Att kasta om en triss ger 2¥
-src/items.lua:3842		Pearl	Pärla
-src/items.lua:3845		+1¥ for every two scored 1s	+1¥ per två poänggivande 1:or
-src/items.lua:3868		Queen's Jug	Drottningens kanna
-src/items.lua:3871		+1¥ for a Full House	+1¥ för en kåk
-src/items.lua:3888		Star Biscuit	Stjärnkex
-src/items.lua:3891		Rolling 2+ dice while at 1 Bust gives 2¥	Att kasta minst 2 tärningar med 1 nit kvar ger 2¥
-src/items.lua:3916		Overtime Star	Övertidsstjärna
-src/items.lua:3919		Gain a Bust Shield for scoring Star Bonanza	Få en nitsköld när du tar poäng med stjärnbonanza
-src/items.lua:3932		Already shielded	Redan skyddad
-src/items.lua:3939		Trotter	Grisfot
-src/items.lua:3942		Pig Points x2	Grispoäng x2
-src/items.lua:3957		Piglet	Nasse
-src/items.lua:3960		+3 Mult for rerolling 3 or more Pig sides	+3 multi när du kastar om minst 3 grissidor
-src/items.lua:3979		Chew Toy	Tuggleksak
-src/items.lua:3982		1 in 6 chance to spawn a coin when rerolling a Pig side	1 chans på 6 att skapa ett mynt när du kastar om en grissida
-src/items.lua:4037		Paw	Tass
-src/items.lua:4040		Rolling a single die adds +2 Mult	Att kasta en enda tärning ger +2 multi
-src/items.lua:4053		Incel	Incel
-src/items.lua:4056		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	Att kasta om en kombo som innehåller ett par ger +100 poäng och +1 multi
-src/items.lua:4086		Scoring a Full House spawns a ghost die	Att ta poäng med en kåk skapar en spöktärning
-src/items.lua:4100 (+5 others)		Ghost!	Spöke!
-src/items.lua:4106		Ghostanza	Spökbonanza
-src/items.lua:4109		Scoring a Star Bonanza spawns 4 ghost dice	Att ta poäng med en stjärnbonanza skapar 4 spöktärningar
-src/items.lua:4129		Ghost Biscuit	Spökkex
-src/items.lua:4132		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	Kasta exakt 1 tärning - om det blir 5 eller 6, skapa en spöktärning
-src/items.lua:4152		Coin Biscuit	Myntkex
-src/items.lua:4155		Roll exactly 1 die - if it's a 2, +1¥	Kasta exakt 1 tärning - om det blir 2, +1¥
-src/items.lua:4176		Mult Biscuit	Multikex
-src/items.lua:4179		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	Kasta exakt 1 tärning - om det blir 3 eller 4, +1 multi
-src/items.lua:4197		Flask Of Ghost	Spökflaska
-src/items.lua:4200		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	Att kasta om en kombo som innehåller en triss skapar 2 spöktärningar
-src/items.lua:4222		Bone	Ben
-src/items.lua:4225		Combos containing a ghost die score +100 Points	kombos som innehåller en spöktärning ger +100 poäng
-src/items.lua:4243		Razor	Rakblad
-src/items.lua:4246		1 in 3 chance to spawn a ghost die on Bust	1 chans på 3 att skapa en spöktärning vid nit
-src/items.lua:4269		Scared Straight	Stegskräck
-src/items.lua:4272		Scoring a Straight spawns a ghost die	Att ta poäng med en stege skapar en spöktärning
-src/items.lua:4295		Cell	Cell
-src/items.lua:4298		Start each turn with a Bust Shield	Börja varje runda med en nitsköld
-src/items.lua:4309		shield!	sköld!
-src/items.lua:4318		Jade Bracelet	Jadearmband
-src/items.lua:4321		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	3 chanser på 4 att blockera en direkt bom.\n${dynamic} användningar kvar.
-src/items.lua:4344		Shattered!	Splittrad!
-src/items.lua:4359		Four Cell	Fyrcell
-src/items.lua:4362		If you would bust, each unrolled 4 gives a 20% chance to cancel it	Om du skulle få nit ger varje okastad 4:a 20% chans att förhindra det
-src/items.lua:4389		Candle	Ljus
-src/items.lua:4390		1 in 2 chance to turn an instant wipe into a single Bust	1 chans på 2 att förvandla en direkt bom till en enda nit
-src/items.lua:4401		oof	aj då
-src/items.lua:4413		Reduced!	Minskat!
-src/items.lua:4425		Anis Star	Stjärnanis
-src/items.lua:4428		Bust Limit +1	Nitgräns +1
-src/items.lua:4502		Soft Wipes	Mjuka bommar
-src/items.lua:4505		Wiping doesn't clear dice or score	Att bomma rensar inte tärningarna eller poängresultatet
-src/items.lua:4524		Taro Jelly	Tarogelé
-src/items.lua:4527		Scoring 5s flips them to 6s	När du tar poäng med 5:or vänds de till 6:or
-src/items.lua:4541		Osmanthus Jelly	Osmanthusgelé
-src/items.lua:4544		Scoring 1s flips them to 3s	När du tar poäng med 1:or vänds de till 3:or
-src/items.lua:4560		Sludge Jelly	Slamgelé
-src/items.lua:4563		2s always reroll into 3s	2:or blir alltid 3:or vid omkast
-src/items.lua:4588		Bubblegum Jelly	Tuggummigelé
-src/items.lua:4591		3s always reroll into 5s	3:or blir alltid 5:or vid omkast
-src/items.lua:4616		Flip Flop	Flipflop
-src/items.lua:4620		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	Udda tal blir jämna vid kast och tvärtom.\nPåverkar inte mynt.
-src/items.lua:4648		Second Chance Jelly	Andra chansen-gelé
-src/items.lua:4652		1s can't reroll into 1s\nDoesn't affect coins.	1:or kan inte bli 1:or vid omkast\nPåverkar inte mynt.
-src/items.lua:4680		Knucklebone	Knogben
-src/items.lua:4683		+1 Bust Limit, -1 Turn Limit 	+1 nitgräns, -1 rundgräns
-src/items.lua:4706		Turn Plus Bust Minus	Mer runda, mindre nit
-src/items.lua:4709		-1 Bust Limit, +1 Turn Limit 	-1 nitgräns, +1 rundgräns
-src/items.lua:4732		Loopongo	Loopongo
-src/items.lua:4735		Straights can loop	Stegar kan gå runt
-src/items.lua:4773		Lotus Loan	Lotuslån
-src/items.lua:4776		Free money?	Gratis pengar?
-src/items.lua:4843 (+2 others)		Even Bad	Jämnt uselt
-src/items.lua:4844		-50 Points per scored even die	-50 poäng per \npoänggivande jämn tärning
-src/items.lua:4863 (+2 others)		Odd Bad	Udda uselt
-src/items.lua:4864		-1 Mult per scored odd die	-1 multi per \npoänggivande udda tärning
-src/items.lua:4883		-150 Points per scored even die	-150 poäng per \npoänggivande jämn tärning
-src/items.lua:4902		-3 Mult per scored odd die	-3 multi per \npoänggivande udda tärning
-src/items.lua:4921 (+1 others)		-200 Points per scored even die	-200 poäng per \npoänggivande jämn tärning
-src/items.lua:4940 (+1 others)		-5 Mult per scored odd die	-5 multi per \npoänggivande udda tärning
-src/items.lua:4958		Points -100	Poäng -100
-src/items.lua:4959 (+1 others)		-100 Points	-100 poäng
-src/items.lua:4973		Points -150	Poäng -150
-src/items.lua:4974		-150 Points	-150 poäng
-src/items.lua:4987		Points -250	Poäng -250
-src/items.lua:4988		-250 Points	-250 poäng
-src/items.lua:5001		Mult -1	Multi -1
-src/items.lua:5002		-1 Mult	-1 multi
-src/items.lua:5015		Mult -2	Multi -2
-src/items.lua:5016		-2 Mult	-2 multi
-src/items.lua:5029		Mult -4	Multi -4
-src/items.lua:5030		-4 Mult	-4 multi
-src/items.lua:5043		Half Points	Halva poäng
-src/items.lua:5044		Halves the Points	Halverar poängen
-src/items.lua:5059		Half Mult	Halv multi
-src/items.lua:5060		Halves the Mult	Halverar multi
-src/items.lua:5075 (+1 others)		Bad Momentum	Dåligt flyt
-src/items.lua:5076		Start each turn with -2 Momentum	Börja varje runda med -2 flyt
-src/items.lua:5086		-2 Momentum	-2 flyt
-src/items.lua:5092		-1 Momentum on score	
-src/items.lua:5102		-1 Momentum	-1 flyt
-src/items.lua:5107		Sore Loser	Dålig förlorare
-src/items.lua:5108		Bust resets Momentum	Nit nollställer flytet
-src/items.lua:5124		Two Left Feet	Två vänsterfötter
-src/items.lua:5125		-100 Points for rolling exactly 2 dice	
-src/items.lua:5141		6s and 4s to 1s	6:or och 4:or till 1:or
-src/items.lua:5142		6s and 4s always reroll into 1s	6:or och 4:or blir alltid 1:or vid omkast
-src/items.lua:5172		6s to 1s	6:or till 1:or
-src/items.lua:5173		6s always reroll into 1s	6:or blir alltid 1:or vid omkast
-src/items.lua:5204		Minus Max Bust	Lägre nitgräns
-src/items.lua:5205		Bust Limit -1	Nitgräns -1
-src/items.lua:5222		Turn Down Power Up	Rundor neråt, Kraft uppåt
-src/items.lua:5223		Turn Limit -1, Power Limit +2	Rundgräns -1, kraftgräns +2
-src/items.lua:5248 (+1 others)		Cursed Score	Förhäxad poäng
-src/items.lua:5254 (+1 others)		Feels bad for you	Tycker synd om dig
-src/items.lua:5255		Each time you score, 1 random die takes damage	Varje gång du tar poäng skadas 1 slumpmässig tärning
-src/items.lua:5272 (+1 others)		cursed!	förbannad!
-src/items.lua:5284		Each time you bank, 5 random dice take damage	Varje gång du säkrar poängen skadas 5 slumpmässiga tärningar
-src/items.lua:5311		Small Minded	Trångsynt
-src/items.lua:5312		Combos above 4 dice give no score	kombos med fler än 4 tärningar ger inga poäng
-src/items.lua:5350		Bad Threes	Dåliga treor
-src/items.lua:5351		-3 Mult per scored 3	-3 multi per \npoänggivande 3:a
-src/items.lua:5368		Bad Fours	Dåliga fyror
-src/items.lua:5369		-4 Mult per scored 4	-4 multi per \npoänggivande 4:a
-src/items.lua:5386		Bad Sixes	Dåliga sexor
-src/items.lua:5387		-6 Mult per scored 6	-6 multi per \npoänggivande 6:a
-src/items.lua:5405		Pair Aversion	Parmotvilja
-src/items.lua:5406		Combos containing a Pair -3 Mult	kombos som innehåller ett par ger -3 multi
-src/items.lua:5426		Triple Trouble	Trippeltrubbel
-src/items.lua:5427		Combos containing Three Of A Kind -4 Mult	kombos som innehåller triss ger -4 multi
-src/items.lua:5451		No Four Kind	Inget fyrtal
-src/items.lua:5452		Four Of A Kind gives no score	Fyrtal ger inga poäng
-src/items.lua:5477		Empty House	Ingen kåk
-src/items.lua:5478		Full House gives no score	Kåk ger inga poäng
-src/items.lua:5504		No Bonanza	Ingen bonanza
-src/items.lua:5505		Star Bonanza gives no score	Stjärnbonanza ger inga poäng
-src/items.lua:5531		Slippery 6s	Hala 6:or
-src/items.lua:5532		Auto-reroll dice that show a 6	Kasta automatiskt om tärningar som visar 6
-src/items.lua:5550		Stupid Dice	Dumma tärningar
-src/items.lua:5551		Dice randomly reroll on their own.	Tärningar kastar slumpmässigt om sig själva.
-src/items.lua:5641		Slippery Threes	Hala treor
-src/items.lua:5642		Auto-reroll dice that show a 3, score 33 Points for each	Kasta automatiskt om tärningar som visar 3, få 33 poäng för varje
-src/items.lua:5663 (+4 others)		Bad Tooth	Dålig tand
-src/items.lua:5664		-3 Mult	-3 multi
-src/items.lua:5692		Dice Limit -1	Tärningsgräns -1
-src/items.lua:5753 (+12 others)		Dues	Avgifter
-src/items.lua:5754		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	Kastar om alla tärningar och mynt.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:5775		Rerolled!	Omkastat!
-src/items.lua:5781		Rerolls a single random coin.\n5% chance to activate on dice rolls.	Kastar om ett slumpmässigt mynt.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:5803		Coin rerolled!	Mynt omkastat!
-src/items.lua:5809		All dice roll 1s.\n5% chance to activate on dice rolls.	Alla tärningar slår 1:or.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:5836		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	Gör 4 skada slumpmässigt fördelad mellan tärningarna.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:5853 (+1 others)		No dice!	Inga tärningar!
-src/items.lua:5862		Cursed!	Förhäxad!
-src/items.lua:5869		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	Gör 1 skada på alla tärningar.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:5893		Damaged!	Skadad!
-src/items.lua:5899		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	Gör 2 skada på den markerade tärningen.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:5921 (+4 others)		Select 1 die	Markera 1 tärning
-src/items.lua:5931		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	Lägg till 1 nitsida på den markerade tärningen.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:5964 (+2 others)		No free side	Ingen ledig sida
-src/items.lua:5975		Destroy the selected die.\n5% chance to activate on dice rolls.	Förstör den markerade tärningen.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:6007		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	Lägg till 1 sprucken sida på den markerade tärningen.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:6051		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	Lägg till 1 undergångssida på den markerade tärningen.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:6095		+1 Bust.\n5% chance to activate on dice rolls.	+1 nit.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:6111		+1 Bust	+1 nit
-src/items.lua:6122		+3 Bust.\n5% chance to activate on dice rolls.	+3 nitar.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:6138		+3 Bust	+3 nitar
-src/items.lua:6149		-1 Turn.\n5% chance to activate on dice rolls.	-1 runda.\n5% chans att aktiveras vid tärningskast.
-src/items.lua:6166		-1 Turn	-1 runda
-src/items.lua:6179		Fish Bucket	Fiskhink
-src/items.lua:6189		No fish power!	Ingen fiskkraft!
-src/items.lua:6199		+15 Fish!	+15 fiskar!
-src/items.lua:6204		Fish Offering	Fiskoffer
-src/items.lua:6205		-10 §, -5% difficulty	-10 §, -5% svårighetsgrad
-src/items.lua:6214		Need 10 fish!	Behöver 10 fiskar!
-src/items.lua:6221		-5% difficulty!	-5% svårighetsgrad!
-src/items.lua:6226		Option Call	Köpoption
-src/items.lua:6236		Need 20 fish!	Behöver 20 fiskar!
-src/items.lua:6252		Pump	Pumpa
-src/items.lua:6253		+10 § price at the next market	+10 § i pris på nästa marknad
-src/items.lua:6263		Price pumped!	Priset pumpat!
-src/items.lua:6268		Dump	Dumpa
-src/items.lua:6269		-10 § price at the next market	-10 § i pris på nästa marknad
-src/items.lua:6279		Price dumped!	Priset dumpat!
-src/items.lua:6286		Roe	Rom
-src/items.lua:6287		+3 § at the start of each level	+3 § i början av varje nivå
-src/items.lua:6308		Whale Oil	Valolja
-src/items.lua:6309		+1 Points per § on score	+1 poäng per § när du tar poäng
-src/items.lua:6323		Carp Aspic	Karpaladåb
-src/items.lua:6324		+1 Mult per 5 § spent this level	+1 multi per 5 § som spenderats denna nivå
-src/items.lua:6332		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT} multi, får +1 per 5 § som spenderats denna nivå
-src/items.lua:6355		Piranha	Piraya
-src/items.lua:6356		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5 multi.\nÄter 10 § i början av varje nivå.\nKan du inte mata den äter den en tärning i stället.
-src/items.lua:6377		Ate a die!	Åt en tärning!
-src/items.lua:6379		Hungry!	Hungrig!
-src/items.lua:6389		Barnacle	Havstulpan
-src/items.lua:6390		+1 § per 10 § held at the start of each level	+1 § per 10 § du har i början av varje nivå
-src/items.lua:6413		Ball Gag	Munkavle
-src/items.lua:6414		Dice pip becomes 1	Tärningens prickvärde blir 1
-src/items.lua:6432		Peanut	Jordnöt
-src/items.lua:6433		Dice pip becomes 2	Tärningens prickvärde blir 2
-src/items.lua:6451		Wood Sorrel	Harsyra
-src/items.lua:6452		Dice pip becomes 3	Tärningens prickvärde blir 3
-src/items.lua:6470		Picture Frame	Tavelram
-src/items.lua:6471		Dice pip becomes 4	Tärningens prickvärde blir 4
-src/items.lua:6489		Paper Star	Pappersstjärna
-src/items.lua:6490		Dice pip becomes 5	Tärningens prickvärde blir 5
-src/items.lua:6508		Honeycomb	Vaxkaka
-src/items.lua:6509		Dice pip becomes 6	Tärningens prickvärde blir 6
-src/items.lua:6528		Scrambled Eggs	Äggröra
-src/items.lua:6529		Dice pip becomes ???	Tärningens prickvärde blir ???
-src/items.lua:6556		Maths Test	Matteprov
-src/items.lua:6559		Spawn 0-6 random numeracy foods	Skapa 0-6 slumpmässiga siffersnacks
-src/items.lua:6589		Result: $grade / $total	Resultat: $grade / $total
-src/items.lua:6600		Clown Shoes	Clownskor
-src/items.lua:6603		Nudge all dice either -1 or +3 pips	Ändra alla tärningar med antingen -1 eller +3 prickar
-src/items.lua:6612 (+1 others)		roll dice first	kasta tärningarna först
-src/items.lua:6630		Bamboozle	Villervalla
-src/items.lua:6633		Nudge all dice individually between +0 and +2 pips.	Öka varje tärning med mellan +0 och +2 prickar.
+src/items.lua:1310		not rolled?	
+src/items.lua:1323		Bonus Puke	Bonusspya
+src/items.lua:1343		Mult Puke	Multispya
+src/items.lua:1358		Mult Side Added	Multisida tillagd
+src/items.lua:1363		Debust Puke	Avnitaspya
+src/items.lua:1383		Pig Puke	Grisspya
+src/items.lua:1403		Power Puke	Kraftspya
+src/items.lua:1424		Stuck Puke	Låsspya
+src/items.lua:1425		Add 1 Stuck side	Lägg till 1 låst sida
+src/items.lua:1439		Stuck Side Added	Låst sida tillagd
+src/items.lua:1444		Money Puke	Pengaspya
+src/items.lua:1459		Golden Side Added	Gyllene sida tillagd
+src/items.lua:1464		Skip Puke	Skippspya
+src/items.lua:1484		Mirror Puke	Spegelspya
+src/items.lua:1485		Add 1 Mirror side	Lägg till 1 spegelsida
+src/items.lua:1499		Mirror Side Added	Spegelsida tillagd
+src/items.lua:1504		Cracked Puke	Sprickspya
+src/items.lua:1505		Add 1 Cracked side	Lägg till 1 sprucken sida
+src/items.lua:1519 (+2 others)		Cracked Side Added	Sprucken sida tillagd
+src/items.lua:1524		Hardy Puke	Tålighetsspya
+src/items.lua:1525		Add 1 Hardy side	Lägg till 1 tålig sida
+src/items.lua:1539		Hardy Side Added	Tålig sida tillagd
+src/items.lua:1544		Doom Puke	Undergångsspya
+src/items.lua:1545		Add 1 Doom side	Lägg till 1 undergångssida
+src/items.lua:1559 (+2 others)		Doom Side Added	Undergångssida tillagd
+src/items.lua:1564		Bust Puke	Nitspya
+src/items.lua:1565		Add 1 Bust side	Lägg till 1 nitsida
+src/items.lua:1579 (+2 others)		Bust Side Added	Nitsida tillagd
+src/items.lua:1584		Finger	Finger
+src/items.lua:1585		Puke a special effect out	Spy ut en specialeffekt
+src/items.lua:1609		Emetique (TM)	Emetique (TM)
+src/items.lua:1610		Puke all special effects out	Spy ut alla specialeffekter
+src/items.lua:1650		Pig Run	Grislopp
+src/items.lua:1653		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	Grissidor ger +${dynamic} poäng, +5 per gris som kastas om denna runda. Nollställs varje runda.
+src/items.lua:1677		pig bonus +${amount}!	grisbonus +${amount}!
+src/items.lua:1682		Thurible	Rökelsekar
+src/items.lua:1685		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic} multi, +1 multi varje gång en tärning förstörs
+src/items.lua:1699 (+1 others)		+1 mult	+1 multi
+src/items.lua:1712		Aging Baby	Åldrande bebis
+src/items.lua:1715		+${dynamic} Points, loses 10 each time it activates	+${dynamic} poäng, -10 varje gång den aktiveras
+src/items.lua:1738		Growing Baby	Växande bebis
+src/items.lua:1741		+${dynamic} Points, gains +1 for each die rolled	+${dynamic} poäng, +1 per kastad tärning
+src/items.lua:1757		+${amount} pts!	+${amount} p!
+src/items.lua:1768		Bleeding Baby	Blödande bebis
+src/items.lua:1771		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	+${dynamic} multi, +1 multi varje gång du får nit, nollställs vid bom
+src/items.lua:1801		Grudge Baby	Långsint bebis
+src/items.lua:1804		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic} multi, -1 multi varje gång du säkrar poängen
+src/items.lua:1820		-1 mult	-1 multi
+src/items.lua:1832		Glass Gecko	Glasgecko
+src/items.lua:1833		+10 Mult, destroyed on Bust	+10 multi, förstörs vid nit
+src/items.lua:1850		Belly	Mage
+src/items.lua:1853		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic} multi, +0.1 multi varje gång ett snacks äts
+src/items.lua:1868		+0.1 mult	+0.1 multi
+src/items.lua:1886		Worm	Mask
+src/items.lua:1889		+2 Mult	+2 multi
+src/items.lua:1900		Mahjong Tile	Mahjongbricka
+src/items.lua:1903		+4 Mult	
+src/items.lua:1915		Clam	Mussla
+src/items.lua:1918		+50 Points	+50 poäng
+src/items.lua:1930		CD	CD
+src/items.lua:1933		+10 Mult, -2 Mult for each die scored	+10 multi, -2 multi per poänggivande tärning
+src/items.lua:1950		Papa	Pappa
+src/items.lua:1953		+1 Mult per die scored	+1 multi per poänggivande tärning
+src/items.lua:1969		Powered Claw	Kraftklo
+src/items.lua:1972		+5 Mult, uses 1 Power	+5 multi, använder 1 kraft
+src/items.lua:1987		POY SIAN	POY SIAN
+src/items.lua:1990		+40 Points for each unrolled 4	+40 poäng per okastad 4:a
+src/items.lua:2008		Hold The Ones	Behåll ettorna
+src/items.lua:2011		+1 Mult for each unrolled 1	+1 multi per okastad 1:a
+src/items.lua:2032		Zero Bust Turbo	Nitfri turbo
+src/items.lua:2035		Banking with no Busts starts next turn with 10 Momentum	Säkrar du poängen utan nitar börjar nästa runda med 10 flyt
+src/items.lua:2050		10 momentum!	10 flyt!
+src/items.lua:2057		Mushieltador	Mushieltador
+src/items.lua:2060		Gain a Bust Shield when banking if your last combo was any Straight	Få en nitsköld när du säkrar poängen om din senaste kombo var en stege
+src/items.lua:2086		Survival Instinct	Överlevnadsinstinkt
+src/items.lua:2089		x2 Mult on 1 turn left	x2 multi med 1 runda kvar
+src/items.lua:2120		Mandarin Peel	Mandarinskal
+src/items.lua:2123		+5 Mult for your first scored combo each turn	+5 multi för din första poänggivande kombo varje runda
+src/items.lua:2144		Octopus Ting	Bläckfiskgrej
+src/items.lua:2147		x3 Mult for your first scored combo each level	x3 multi för din första poänggivande kombo varje nivå
+src/items.lua:2172		Four Legged Star	Fyrbent stjärna
+src/items.lua:2175		+300 Points for a combo containing Four Of A Kind	+300 poäng för en kombo som innehåller fyrtal
+src/items.lua:2194		Minnesota Fats	Minnesota Fats
+src/items.lua:2197		+200 Points for any Straight	+200 poäng för en stege
+src/items.lua:2210		Bimber	Hembränt
+src/items.lua:2213		+200 Points for a Full House	+200 poäng för en kåk
+src/items.lua:2227		Kind Berry Three	Snällt bärtrio
+src/items.lua:2230		+200 Points for Three Of A Kind	+200 poäng för triss
+src/items.lua:2244		Two Pair Cat	Tvåparskatt
+src/items.lua:2247		+200 Points for a combo containing Two Pair	+200 poäng för en kombo som innehåller tvåpar
+src/items.lua:2261		Just A Pair	Bara ett par
+src/items.lua:2264		+100 Points for a Pair	+100 poäng för ett par
+src/items.lua:2282		Fifteen Sum	Femtonsumma
+src/items.lua:2285		x3 Mult if the scored dice sum to 15	x3 multi om de poänggivande tärningarnas summa är 15
+src/items.lua:2305		Sumush	Sumush
+src/items.lua:2308		x2 Mult if the scored dice sum to 10	x2 multi om de poänggivande tärningarnas summa är 10
+src/items.lua:2327		Lil' Choy	Lilla Choy
+src/items.lua:2330		x2 Mult when scoring 3 or fewer dice	x2 multi när du tar poäng med högst 3 tärningar
+src/items.lua:2348		Toad Hut	Paddhydda
+src/items.lua:2351		x2 Mult for a combo containing Four Of A Kind	x2 multi för en kombo som innehåller fyrtal
+src/items.lua:2373		Pink Top	Rosa topp
+src/items.lua:2376		x2 Mult for any Straight	x2 multi för en stege
+src/items.lua:2391		Absinthe	Absint
+src/items.lua:2394		x2 Mult for a Full House	x2 multi för en kåk
+src/items.lua:2409		Three Legged Pirate	Trebent pirat
+src/items.lua:2412		x2 Mult for Three Of A Kind	x2 multi för triss
+src/items.lua:2428		Two Pair Fat Cat	Fet tvåparskatt
+src/items.lua:2431		x1.5 Mult for a combo containing Two Pair	x1.5 multi för en kombo som innehåller tvåpar
+src/items.lua:2447		Pair Mult Dog	Parmultihund
+src/items.lua:2450		x1.5 Mult for Pair, Two Pair and Three Pair	x1.5 multi för par, tvåpar och trepar
+src/items.lua:2467		Poppy	Vallmo
+src/items.lua:2470		x2 Mult for a combo containing three 6s	x2 multi för en kombo som innehåller tre 6:or
+src/items.lua:2486		Sunnies	Solbrillor
+src/items.lua:2489		+0.5x Mult for each scored 2	+0.5x multi per poänggivande 2:a
+src/items.lua:2507		Cactus	Kaktus
+src/items.lua:2510		+0.5x Mult per scored die	+0.5x multi per poänggivande tärning
+src/items.lua:2528		Yolk	Äggula
+src/items.lua:2531		Flipping a single coin +5 Mult	+5 multi när du singlar ett enda mynt
+src/items.lua:2547		Lucky Leaf	Turblad
+src/items.lua:2550		x2 Mult if a coin is scored	x2 multi om du tar poäng med ett mynt
+src/items.lua:2567		Soy Fish	Sojafisk
+src/items.lua:2570		+1 Mult per scored coin	+1 multi per poänggivande mynt
+src/items.lua:2581 (+1 others)		+${amount} mult	+${amount} multi
+src/items.lua:2588		Sardine	Sardin
+src/items.lua:2591		+50 Points per scored coin	+50 poäng per poänggivande mynt
+src/items.lua:2602		+${amount} pts	+${amount} poäng
+src/items.lua:2611		Snake Hold	Ormgrepp
+src/items.lua:2614		Snake Eyes hold score	Ormögon behåller poängresultatet
+src/items.lua:2631		The Mask	Masken
+src/items.lua:2634		Combos with 6s hold score	kombos med 6:or behåller poängresultatet
+src/items.lua:2652		Black Eye	Blåöga
+src/items.lua:2655		Spawn a Black Eyed Pea on Bust	Skapa en svartögd böna vid nit
+src/items.lua:2663		Pea!	Böna!
+src/items.lua:2669		Pain Tolerance	Smärttålighet
+src/items.lua:2672		+1 Mult on Bust	+1 multi vid nit
+src/items.lua:2680		+1 Mult	+1 multi
+src/items.lua:2686		Masochist Rock	Masochiststen
+src/items.lua:2689		x2 Mult on Bust	x2 multi vid nit
+src/items.lua:2698		x2 Mult	x2 multi
+src/items.lua:2704		Palosanto	Palo santo
+src/items.lua:2707		If Mult is over 10: +5 Mult	Om multi är över 10: +5 multi
+src/items.lua:2720		Chestnut	Kastanj
+src/items.lua:2723		+50 Points when any item triggers	+50 poäng när ett föremål aktiveras
+src/items.lua:2736		Dolphin	Delfin
+src/items.lua:2739		Spawns a random snack each level	Skapar ett slumpmässigt snacks varje nivå
+src/items.lua:2763 (+1 others)		Snack!	Snacks!
+src/items.lua:2769		Lemonade Stand	Lemonadstånd
+src/items.lua:2772		Spawns a citrus slice each turn	Skapar en citrusskiva varje runda
+src/items.lua:2789		Crowd Pleaser	Publikfavorit
+src/items.lua:2792		+50 Points per trinket on board	+50 poäng per krimskrams på spelplanen
+src/items.lua:2809		Double Down	Dubbelt upp
+src/items.lua:2812		Flipping a single coin x2 Mult	x2 multi när du singlar ett enda mynt
+src/items.lua:2837		Just An Anxious Guy	Bara en orolig snubbe
+src/items.lua:2840		+4 Mult for Four Of A Kind	+4 multi för fyrtal
+src/items.lua:2854		Double Three Blibber	Dubbeltrissblibber
+src/items.lua:2857		+3 Mult for Three Of A Kind	+3 multi för triss
+src/items.lua:2870		Two Pair Mult Cat	Tvåparsmultikatt
+src/items.lua:2873		+4 Mult for Two Pair	+4 multi för tvåpar
+src/items.lua:2886		Pair Cat	Parkatt
+src/items.lua:2889		+2 Mult for Pair, Two Pair and Three Pair	+2 multi för par, tvåpar och trepar
+src/items.lua:2906		Threes Gobber	Trissglufsare
+src/items.lua:2909		+100 Points for a combo containing Three Of A Kind	+100 poäng för en kombo som innehåller triss
+src/items.lua:2942		Gay Moth	Gaymal
+src/items.lua:2945		+60 Points for rerolling a 6	+60 poäng när du kastar om en 6:a
+src/items.lua:2964		Mini Goob	Minigoob
+src/items.lua:2967		+0.1 Mult per die rolled	+0.1 multi per kastad tärning
+src/items.lua:2982		Faster	Snabbare
+src/items.lua:2985		+1 Momentum	+1 flyt
+src/items.lua:2993 (+1 others)		+1 momentum	+1 flyt
+src/items.lua:2998		Spite	Trots
+src/items.lua:3001		On Bust, gain +1 Momentum	Få +1 flyt vid nit
+src/items.lua:3016		Shortbread Biscuit	Mördegskaka
+src/items.lua:3019		+100 Points for rolling a single die	
+src/items.lua:3077		Banksia	Banksia
+src/items.lua:3080		Rerolling a Pair recharges Power	Att kasta om ett par, laddar kraft
+src/items.lua:3092 (+4 others)		Power Recharged	Kraft laddad
+src/items.lua:3099		Lycheye	Litchiöga
+src/items.lua:3100		Two Pair recharges Power	Två par, laddar kraft
+src/items.lua:3119		Bump Jug	Knölkanna
+src/items.lua:3122		Scoring a Full House recharges Power	Att ta poäng med en kåk laddar kraft
+src/items.lua:3139		Full Send	All in
+src/items.lua:3142		Rolling 5 or more dice recharges Power	
+src/items.lua:3159		God Give Me Strength	Gud, ge mig styrka
+src/items.lua:3162		Rolling a single die recharges Power	
+src/items.lua:3183		High Roller	Storspelare
+src/items.lua:3186		+1 Mult for each 6 scored	+1 multi per poänggivande 6:a
+src/items.lua:3201		Low Ball	Lågt spel
+src/items.lua:3204		x2 Mult if all scored dice are 3 or under	x2 multi om alla poänggivande tärningar är högst 3
+src/items.lua:3227		Even Now	Jämnt nu
+src/items.lua:3230		+50 Points per scored even die	+50 poäng per poänggivande jämn tärning
+src/items.lua:3247		Flesh Ring	Köttring
+src/items.lua:3250		+1 Mult per scored odd die	+1 multi per poänggivande udda tärning
+src/items.lua:3266		Goldfish	Guldfisk
+src/items.lua:3269		+2 Mult for each scored 5	+2 multi per poänggivande 5:a
+src/items.lua:3284		Antler	Horn
+src/items.lua:3287		+2 Mult for each scored 2	+2 multi per poänggivande 2:a
+src/items.lua:3302		Evil Eye	Onda ögat
+src/items.lua:3305		+1 Mult for each scored 1	+1 multi per poänggivande 1:a
+src/items.lua:3320		Lil Buddy	Lillkompis
+src/items.lua:3323		+60 Points for each scored 6	+60 poäng per poänggivande 6:a
+src/items.lua:3338		Eagle's Claw	Örnklo
+src/items.lua:3341		+100 Points for each scored 1	+100 poäng per poänggivande 1:a
+src/items.lua:3356		Fast Glasses	Snabba glasögon
+src/items.lua:3359		+100 Points for each scored 2	+100 poäng per poänggivande 2:a
+src/items.lua:3374		Shard	Skärva
+src/items.lua:3377		+1 Mult for each scored 3	+1 multi per poänggivande 3:a
+src/items.lua:3392		Shrimp	Räka
+src/items.lua:3395		+40 Points for each scored 4	+40 poäng per poänggivande 4:a
+src/items.lua:3433		Stuck Bonus	Låsbonus
+src/items.lua:3436		Each Stuck side scored gives +100 Points	Varje låst sida du tar poäng med ger +100 poäng
+src/items.lua:3455		Bonus Bonus	Bonusbonus
+src/items.lua:3458		Each Bonus side scored gives +100 Points	Varje bonussida du tar poäng med ger +100 poäng
+src/items.lua:3477		Power Bonus	Kraftbonus
+src/items.lua:3480		Each Power side scored gives +100 Points	Varje kraftsida du tar poäng med ger +100 poäng
+src/items.lua:3523		Stuck Mult	Låsmulti
+src/items.lua:3526		Each Stuck side scored gives +4 Mult	Varje låst sida du tar poäng med ger +4 multi
+src/items.lua:3545		Bonus Mult	Bonusmulti
+src/items.lua:3548		Each Bonus side scored gives +3 Mult	Varje bonussida du tar poäng med ger +3 multi
+src/items.lua:3566		Power Mult	Kraftmulti
+src/items.lua:3569		Each Power side scored gives +2 Mult	Varje kraftsida du tar poäng med ger +2 multi
+src/items.lua:3606		Rowan	Rönn
+src/items.lua:3609		+5 Mult if the combo contains at least three 1s	+5 multi om kombot innehåller minst tre 1:or
+src/items.lua:3733		House Stamp	Kåkstämpel
+src/items.lua:3736		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	Att kasta om en triss uppgraderar kåk permanent. Bleknar vid användning.
+src/items.lua:3751 (+1 others)		Faded	Blekt
+src/items.lua:3765		Full House Upgraded	Kåk uppgraderad
+src/items.lua:3773		Stamp	Stämpel
+src/items.lua:3776		Rerolling a combo upgrades it permanently. Fades with use.	Att kasta om en kombo uppgraderar den permanent. Bleknar vid användning.
+src/items.lua:3780		On Roll	Vid kast
+src/items.lua:3808		${combo} Upgraded	${combo} uppgraderad
+src/items.lua:3821		Gouda	Gouda
+src/items.lua:3824		Rerolling a Three Of A Kind gives 2¥	Att kasta om en triss ger 2¥
+src/items.lua:3846		Pearl	Pärla
+src/items.lua:3849		+1¥ for every two scored 1s	+1¥ per två poänggivande 1:or
+src/items.lua:3872		Queen's Jug	Drottningens kanna
+src/items.lua:3875		+1¥ for a Full House	+1¥ för en kåk
+src/items.lua:3892		Star Biscuit	Stjärnkex
+src/items.lua:3895		Rolling 2+ dice while at 1 Bust gives 2¥	Att kasta minst 2 tärningar med 1 nit kvar ger 2¥
+src/items.lua:3920		Overtime Star	Övertidsstjärna
+src/items.lua:3923		Gain a Bust Shield for scoring Star Bonanza	Få en nitsköld när du tar poäng med stjärnbonanza
+src/items.lua:3936		Already shielded	Redan skyddad
+src/items.lua:3943		Trotter	Grisfot
+src/items.lua:3946		Pig Points x2	Grispoäng x2
+src/items.lua:3961		Piglet	Nasse
+src/items.lua:3964		+3 Mult for rerolling 3 or more Pig sides	+3 multi när du kastar om minst 3 grissidor
+src/items.lua:3983		Chew Toy	Tuggleksak
+src/items.lua:3986		1 in 6 chance to spawn a coin when rerolling a Pig side	1 chans på 6 att skapa ett mynt när du kastar om en grissida
+src/items.lua:4041		Paw	Tass
+src/items.lua:4044		Rolling a single die adds +2 Mult	Att kasta en enda tärning ger +2 multi
+src/items.lua:4057		Incel	Incel
+src/items.lua:4060		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	Att kasta om en kombo som innehåller ett par ger +100 poäng och +1 multi
+src/items.lua:4090		Scoring a Full House spawns a ghost die	Att ta poäng med en kåk skapar en spöktärning
+src/items.lua:4104 (+5 others)		Ghost!	Spöke!
+src/items.lua:4110		Ghostanza	Spökbonanza
+src/items.lua:4113		Scoring a Star Bonanza spawns 4 ghost dice	Att ta poäng med en stjärnbonanza skapar 4 spöktärningar
+src/items.lua:4133		Ghost Biscuit	Spökkex
+src/items.lua:4136		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	Kasta exakt 1 tärning - om det blir 5 eller 6, skapa en spöktärning
+src/items.lua:4156		Coin Biscuit	Myntkex
+src/items.lua:4159		Roll exactly 1 die - if it's a 2, +1¥	Kasta exakt 1 tärning - om det blir 2, +1¥
+src/items.lua:4180		Mult Biscuit	Multikex
+src/items.lua:4183		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	Kasta exakt 1 tärning - om det blir 3 eller 4, +1 multi
+src/items.lua:4201		Flask Of Ghost	Spökflaska
+src/items.lua:4204		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	Att kasta om en kombo som innehåller en triss skapar 2 spöktärningar
+src/items.lua:4226		Bone	Ben
+src/items.lua:4229		Combos containing a ghost die score +100 Points	kombos som innehåller en spöktärning ger +100 poäng
+src/items.lua:4247		Razor	Rakblad
+src/items.lua:4250		1 in 3 chance to spawn a ghost die on Bust	1 chans på 3 att skapa en spöktärning vid nit
+src/items.lua:4273		Scared Straight	Stegskräck
+src/items.lua:4276		Scoring a Straight spawns a ghost die	Att ta poäng med en stege skapar en spöktärning
+src/items.lua:4299		Cell	Cell
+src/items.lua:4302		Start each turn with a Bust Shield	Börja varje runda med en nitsköld
+src/items.lua:4313		shield!	sköld!
+src/items.lua:4322		Jade Bracelet	Jadearmband
+src/items.lua:4325		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	3 chanser på 4 att blockera en direkt bom.\n${dynamic} användningar kvar.
+src/items.lua:4348		Shattered!	Splittrad!
+src/items.lua:4363		Four Cell	Fyrcell
+src/items.lua:4366		If you would bust, each unrolled 4 gives a 20% chance to cancel it	Om du skulle få nit ger varje okastad 4:a 20% chans att förhindra det
+src/items.lua:4393		Candle	Ljus
+src/items.lua:4394		1 in 2 chance to turn an instant wipe into a single Bust	1 chans på 2 att förvandla en direkt bom till en enda nit
+src/items.lua:4405		oof	aj då
+src/items.lua:4417		Reduced!	Minskat!
+src/items.lua:4429		Anis Star	Stjärnanis
+src/items.lua:4432		Bust Limit +1	Nitgräns +1
+src/items.lua:4506		Soft Wipes	Mjuka bommar
+src/items.lua:4509		Wiping doesn't clear dice or score	Att bomma rensar inte tärningarna eller poängresultatet
+src/items.lua:4528		Taro Jelly	Tarogelé
+src/items.lua:4531		Scoring 5s flips them to 6s	När du tar poäng med 5:or vänds de till 6:or
+src/items.lua:4545		Osmanthus Jelly	Osmanthusgelé
+src/items.lua:4548		Scoring 1s flips them to 3s	När du tar poäng med 1:or vänds de till 3:or
+src/items.lua:4564		Sludge Jelly	Slamgelé
+src/items.lua:4567		2s always reroll into 3s	2:or blir alltid 3:or vid omkast
+src/items.lua:4592		Bubblegum Jelly	Tuggummigelé
+src/items.lua:4595		3s always reroll into 5s	3:or blir alltid 5:or vid omkast
+src/items.lua:4620		Flip Flop	Flipflop
+src/items.lua:4624		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	Udda tal blir jämna vid kast och tvärtom.\nPåverkar inte mynt.
+src/items.lua:4652		Second Chance Jelly	Andra chansen-gelé
+src/items.lua:4656		1s can't reroll into 1s\nDoesn't affect coins.	1:or kan inte bli 1:or vid omkast\nPåverkar inte mynt.
+src/items.lua:4684		Knucklebone	Knogben
+src/items.lua:4687		+1 Bust Limit, -1 Turn Limit 	+1 nitgräns, -1 rundgräns
+src/items.lua:4710		Turn Plus Bust Minus	Mer runda, mindre nit
+src/items.lua:4713		-1 Bust Limit, +1 Turn Limit 	-1 nitgräns, +1 rundgräns
+src/items.lua:4736		Loopongo	Loopongo
+src/items.lua:4739		Straights can loop	Stegar kan gå runt
+src/items.lua:4777		Lotus Loan	Lotuslån
+src/items.lua:4780		Free money?	Gratis pengar?
+src/items.lua:4847 (+2 others)		Even Bad	Jämnt uselt
+src/items.lua:4848		-50 Points per scored even die	-50 poäng per \npoänggivande jämn tärning
+src/items.lua:4867 (+2 others)		Odd Bad	Udda uselt
+src/items.lua:4868		-1 Mult per scored odd die	-1 multi per \npoänggivande udda tärning
+src/items.lua:4887		-150 Points per scored even die	-150 poäng per \npoänggivande jämn tärning
+src/items.lua:4906		-3 Mult per scored odd die	-3 multi per \npoänggivande udda tärning
+src/items.lua:4925 (+1 others)		-200 Points per scored even die	-200 poäng per \npoänggivande jämn tärning
+src/items.lua:4944 (+1 others)		-5 Mult per scored odd die	-5 multi per \npoänggivande udda tärning
+src/items.lua:4962		Points -100	Poäng -100
+src/items.lua:4963 (+1 others)		-100 Points	-100 poäng
+src/items.lua:4977		Points -150	Poäng -150
+src/items.lua:4978		-150 Points	-150 poäng
+src/items.lua:4991		Points -250	Poäng -250
+src/items.lua:4992		-250 Points	-250 poäng
+src/items.lua:5005		Mult -1	Multi -1
+src/items.lua:5006		-1 Mult	-1 multi
+src/items.lua:5019		Mult -2	Multi -2
+src/items.lua:5020		-2 Mult	-2 multi
+src/items.lua:5033		Mult -4	Multi -4
+src/items.lua:5034		-4 Mult	-4 multi
+src/items.lua:5047		Half Points	Halva poäng
+src/items.lua:5048		Halves the Points	Halverar poängen
+src/items.lua:5063		Half Mult	Halv multi
+src/items.lua:5064		Halves the Mult	Halverar multi
+src/items.lua:5079 (+1 others)		Bad Momentum	Dåligt flyt
+src/items.lua:5080		Start each turn with -2 Momentum	Börja varje runda med -2 flyt
+src/items.lua:5090		-2 Momentum	-2 flyt
+src/items.lua:5096		-1 Momentum on score	
+src/items.lua:5106		-1 Momentum	-1 flyt
+src/items.lua:5111		Sore Loser	Dålig förlorare
+src/items.lua:5112		Bust resets Momentum	Nit nollställer flytet
+src/items.lua:5128		Two Left Feet	Två vänsterfötter
+src/items.lua:5129		-100 Points for rolling exactly 2 dice	
+src/items.lua:5145		6s and 4s to 1s	6:or och 4:or till 1:or
+src/items.lua:5146		6s and 4s always reroll into 1s	6:or och 4:or blir alltid 1:or vid omkast
+src/items.lua:5176		6s to 1s	6:or till 1:or
+src/items.lua:5177		6s always reroll into 1s	6:or blir alltid 1:or vid omkast
+src/items.lua:5208		Minus Max Bust	Lägre nitgräns
+src/items.lua:5209		Bust Limit -1	Nitgräns -1
+src/items.lua:5226		Turn Down Power Up	Rundor neråt, Kraft uppåt
+src/items.lua:5227		Turn Limit -1, Power Limit +2	Rundgräns -1, kraftgräns +2
+src/items.lua:5252 (+1 others)		Cursed Score	Förhäxad poäng
+src/items.lua:5258 (+1 others)		Feels bad for you	Tycker synd om dig
+src/items.lua:5259		Each time you score, 1 random die takes damage	Varje gång du tar poäng skadas 1 slumpmässig tärning
+src/items.lua:5276 (+1 others)		cursed!	förbannad!
+src/items.lua:5288		Each time you bank, 5 random dice take damage	Varje gång du säkrar poängen skadas 5 slumpmässiga tärningar
+src/items.lua:5315		Small Minded	Trångsynt
+src/items.lua:5316		Combos above 4 dice give no score	kombos med fler än 4 tärningar ger inga poäng
+src/items.lua:5354		Bad Threes	Dåliga treor
+src/items.lua:5355		-3 Mult per scored 3	-3 multi per \npoänggivande 3:a
+src/items.lua:5372		Bad Fours	Dåliga fyror
+src/items.lua:5373		-4 Mult per scored 4	-4 multi per \npoänggivande 4:a
+src/items.lua:5390		Bad Sixes	Dåliga sexor
+src/items.lua:5391		-6 Mult per scored 6	-6 multi per \npoänggivande 6:a
+src/items.lua:5409		Pair Aversion	Parmotvilja
+src/items.lua:5410		Combos containing a Pair -3 Mult	kombos som innehåller ett par ger -3 multi
+src/items.lua:5430		Triple Trouble	Trippeltrubbel
+src/items.lua:5431		Combos containing Three Of A Kind -4 Mult	kombos som innehåller triss ger -4 multi
+src/items.lua:5455		No Four Kind	Inget fyrtal
+src/items.lua:5456		Four Of A Kind gives no score	Fyrtal ger inga poäng
+src/items.lua:5481		Empty House	Ingen kåk
+src/items.lua:5482		Full House gives no score	Kåk ger inga poäng
+src/items.lua:5508		No Bonanza	Ingen bonanza
+src/items.lua:5509		Star Bonanza gives no score	Stjärnbonanza ger inga poäng
+src/items.lua:5535		Slippery 6s	Hala 6:or
+src/items.lua:5536		Auto-reroll dice that show a 6	Kasta automatiskt om tärningar som visar 6
+src/items.lua:5554		Stupid Dice	Dumma tärningar
+src/items.lua:5555		Dice randomly reroll on their own.	Tärningar kastar slumpmässigt om sig själva.
+src/items.lua:5645		Slippery Threes	Hala treor
+src/items.lua:5646		Auto-reroll dice that show a 3, score 33 Points for each	Kasta automatiskt om tärningar som visar 3, få 33 poäng för varje
+src/items.lua:5667 (+4 others)		Bad Tooth	Dålig tand
+src/items.lua:5668		-3 Mult	-3 multi
+src/items.lua:5696		Dice Limit -1	Tärningsgräns -1
+src/items.lua:5757 (+12 others)		Dues	Avgifter
+src/items.lua:5758		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	Kastar om alla tärningar och mynt.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:5779		Rerolled!	Omkastat!
+src/items.lua:5785		Rerolls a single random coin.\n5% chance to activate on dice rolls.	Kastar om ett slumpmässigt mynt.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:5807		Coin rerolled!	Mynt omkastat!
+src/items.lua:5813		All dice roll 1s.\n5% chance to activate on dice rolls.	Alla tärningar slår 1:or.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:5840		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	Gör 4 skada slumpmässigt fördelad mellan tärningarna.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:5857 (+1 others)		No dice!	Inga tärningar!
+src/items.lua:5866		Cursed!	Förhäxad!
+src/items.lua:5873		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	Gör 1 skada på alla tärningar.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:5897		Damaged!	Skadad!
+src/items.lua:5903		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	Gör 2 skada på den markerade tärningen.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:5925 (+4 others)		Select 1 die	Markera 1 tärning
+src/items.lua:5935		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	Lägg till 1 nitsida på den markerade tärningen.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:5968 (+2 others)		No free side	Ingen ledig sida
+src/items.lua:5979		Destroy the selected die.\n5% chance to activate on dice rolls.	Förstör den markerade tärningen.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:6011		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	Lägg till 1 sprucken sida på den markerade tärningen.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:6055		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	Lägg till 1 undergångssida på den markerade tärningen.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:6099		+1 Bust.\n5% chance to activate on dice rolls.	+1 nit.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:6115		+1 Bust	+1 nit
+src/items.lua:6126		+3 Bust.\n5% chance to activate on dice rolls.	+3 nitar.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:6142		+3 Bust	+3 nitar
+src/items.lua:6153		-1 Turn.\n5% chance to activate on dice rolls.	-1 runda.\n5% chans att aktiveras vid tärningskast.
+src/items.lua:6170		-1 Turn	-1 runda
+src/items.lua:6183		Fish Bucket	Fiskhink
+src/items.lua:6193		No fish power!	Ingen fiskkraft!
+src/items.lua:6203		+15 Fish!	+15 fiskar!
+src/items.lua:6208		Fish Offering	Fiskoffer
+src/items.lua:6209		-10 §, -5% difficulty	-10 §, -5% svårighetsgrad
+src/items.lua:6218		Need 10 fish!	Behöver 10 fiskar!
+src/items.lua:6225		-5% difficulty!	-5% svårighetsgrad!
+src/items.lua:6230		Option Call	Köpoption
+src/items.lua:6240		Need 20 fish!	Behöver 20 fiskar!
+src/items.lua:6256		Pump	Pumpa
+src/items.lua:6257		+10 § price at the next market	+10 § i pris på nästa marknad
+src/items.lua:6267		Price pumped!	Priset pumpat!
+src/items.lua:6272		Dump	Dumpa
+src/items.lua:6273		-10 § price at the next market	-10 § i pris på nästa marknad
+src/items.lua:6283		Price dumped!	Priset dumpat!
+src/items.lua:6290		Roe	Rom
+src/items.lua:6291		+3 § at the start of each level	+3 § i början av varje nivå
+src/items.lua:6312		Whale Oil	Valolja
+src/items.lua:6313		+1 Points per § on score	+1 poäng per § när du tar poäng
+src/items.lua:6327		Carp Aspic	Karpaladåb
+src/items.lua:6328		+1 Mult per 5 § spent this level	+1 multi per 5 § som spenderats denna nivå
+src/items.lua:6336		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT} multi, får +1 per 5 § som spenderats denna nivå
+src/items.lua:6359		Piranha	Piraya
+src/items.lua:6360		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5 multi.\nÄter 10 § i början av varje nivå.\nKan du inte mata den äter den en tärning i stället.
+src/items.lua:6381		Ate a die!	Åt en tärning!
+src/items.lua:6383		Hungry!	Hungrig!
+src/items.lua:6393		Barnacle	Havstulpan
+src/items.lua:6394		+1 § per 10 § held at the start of each level	+1 § per 10 § du har i början av varje nivå
+src/items.lua:6417		Ball Gag	Munkavle
+src/items.lua:6418		Dice pip becomes 1	Tärningens prickvärde blir 1
+src/items.lua:6436		Peanut	Jordnöt
+src/items.lua:6437		Dice pip becomes 2	Tärningens prickvärde blir 2
+src/items.lua:6455		Wood Sorrel	Harsyra
+src/items.lua:6456		Dice pip becomes 3	Tärningens prickvärde blir 3
+src/items.lua:6474		Picture Frame	Tavelram
+src/items.lua:6475		Dice pip becomes 4	Tärningens prickvärde blir 4
+src/items.lua:6493		Paper Star	Pappersstjärna
+src/items.lua:6494		Dice pip becomes 5	Tärningens prickvärde blir 5
+src/items.lua:6512		Honeycomb	Vaxkaka
+src/items.lua:6513		Dice pip becomes 6	Tärningens prickvärde blir 6
+src/items.lua:6532		Scrambled Eggs	Äggröra
+src/items.lua:6533		Dice pip becomes ???	Tärningens prickvärde blir ???
+src/items.lua:6560		Maths Test	Matteprov
+src/items.lua:6563		Spawn 0-6 random numeracy foods	Skapa 0-6 slumpmässiga siffersnacks
+src/items.lua:6593		Result: $grade / $total	Resultat: $grade / $total
+src/items.lua:6604		Clown Shoes	Clownskor
+src/items.lua:6607		Nudge all dice either -1 or +3 pips	Ändra alla tärningar med antingen -1 eller +3 prickar
+src/items.lua:6616 (+1 others)		roll dice first	kasta tärningarna först
+src/items.lua:6634		Bamboozle	Villervalla
+src/items.lua:6637		Nudge all dice individually between +0 and +2 pips.	Öka varje tärning med mellan +0 och +2 prickar.
 src/keybinds.lua:3 (+2 others)		Roll	Kasta
 src/keybinds.lua:4 (+2 others)		Score	Ta poäng
 src/keybinds.lua:5 (+1 others)		BANK	SÄKRA
@@ -1412,20 +1413,20 @@ src/states/outside.lua:19		this was a game about waking up	det här var ett spel
 src/states/scoreboard.lua:40		Steam Offline!	
 src/states/scoreboard.lua:46		Scoreboards need to be connected to Steam to function! Restarting the game through steam while online should fix this <3\n\n(Press any key to go back)	
 src/states/scoreboard.lua:73		Loading Scores...	Laddar resultat...
-src/states/scoreboard.lua:150		# player	# spelare
-src/states/scoreboard.lua:167		lemme try	låt mig försöka
-src/states/scoreboard.lua:236		Your Luck	Din Lycka
-src/states/scoreboard.lua:241		luckier than ${percent}%	mer tur än ${percent}%
-src/states/scoreboard.lua:249		need more rolls	fler kast behövs
-src/states/scoreboard.lua:257		rolls	kast
-src/states/scoreboard.lua:261		busts	nitar
-src/states/scoreboard.lua:265		your bust rate	din nitfrekvens
-src/states/scoreboard.lua:269		expected	förväntat
-src/states/scoreboard.lua:273		player average	spelargenomsnitt
-src/states/scoreboard.lua:278		Guts Completion	Tarmprogress
-src/states/scoreboard.lua:288		runs played	spelade omgångar
-src/states/scoreboard.lua:292		runs won	vunna omgångar
-src/states/scoreboard.lua:296		achievements	prestationer
+src/states/scoreboard.lua:151		# player	# spelare
+src/states/scoreboard.lua:168		lemme try	låt mig försöka
+src/states/scoreboard.lua:237		Your Luck	Din Lycka
+src/states/scoreboard.lua:242		luckier than ${percent}%	mer tur än ${percent}%
+src/states/scoreboard.lua:250		need more rolls	fler kast behövs
+src/states/scoreboard.lua:258		rolls	kast
+src/states/scoreboard.lua:262		busts	nitar
+src/states/scoreboard.lua:266		your bust rate	din nitfrekvens
+src/states/scoreboard.lua:270		expected	förväntat
+src/states/scoreboard.lua:274		player average	spelargenomsnitt
+src/states/scoreboard.lua:279		Guts Completion	Tarmprogress
+src/states/scoreboard.lua:289		runs played	spelade omgångar
+src/states/scoreboard.lua:293		runs won	vunna omgångar
+src/states/scoreboard.lua:297		achievements	prestationer
 src/states/tax_audit.lua:43		--  TAX AUDIT  --	--  SKATTEREVISION  --
 src/states/tax_audit.lua:79		You haven't paid your debt.\nPay ${debt} § or bribe your way out.	Du har inte betalat din skuld.\nBetala ${debt} § eller muta dig fri.
 src/states/tax_audit.lua:102		Pay ${debt} §	Betala ${debt} §
@@ -1493,7 +1494,7 @@ src/sync_scoreboards.lua:115		The End Any%	Slutet Any%
 src/sync_scoreboards.lua:120		runs	spelomgångar
 src/sync_scoreboards.lua:144		luck	tur
 src/sync_scoreboards.lua:183		999. you	
-src/sync_scoreboards.lua:206 (+1 others)	dialogue	you	du
+src/sync_scoreboards.lua:215 (+1 others)	dialogue	you	du
 src/ui/character_body.lua:306 (+2 others)	ui	LOCKED	LÅST
 src/ui/combination_table.lua:34 (+1 others)	ui	flush	färg
 src/ui/combination_table.lua:51	ui	Combinations	Kombos
@@ -1506,22 +1507,22 @@ src/ui/game_setup_options.lua:28	ui	hard wager	svår satsning
 src/ui/game_setup_options.lua:29	ui	increase difficulty by 3	höj svårighetsgraden med 3
 src/ui/help_screen.lua:18	ui	HELP ME!	HJÄLP MIG!
 src/ui/help_screen.lua:74	ui	INFO DUMP :)	INFODUMP :)
-src/ui/help_screen.lua:119	ui	BUST	NIT
-src/ui/help_screen.lua:120	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	Varje tärning har en röd nitsida.\nSlår du nit minskar din nitmätare.\n\nOm nitmätaren når 0 blir det BOM.\nAlla osäkrade poäng försvinner och rundan tar slut.
-src/ui/help_screen.lua:123	ui	ALL BUST - INSTANT WIPE	BARA NITAR - DIREKT BOM
-src/ui/help_screen.lua:124	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	Här blir det klurigt!\n\nOm alla tärningar du kastar samtidigt visar nit\nblir det BOM direkt, oavsett nitmätaren.\n\nExempel: 3 av 3 tärningar slog nit
-src/ui/help_screen.lua:127	ui	BANKING	SÄKRAR
-src/ui/help_screen.lua:128	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	SÄKRA dina poäng för att fylla på nitmätaren och behålla poängen. Varje gång du SÄKRAR poängen avslutas din runda.
-src/ui/help_screen.lua:131	ui	TURN	RUNDA
-src/ui/help_screen.lua:132	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	Varje nivå har ett begränsat antal rundor.\nRundor avslutas när du SÄKRAR poängen eller bommar.\nNär rundorna tar slut är spelet över.\nNitmätaren och kraften fylls på varje runda.
-src/ui/help_screen.lua:137	ui	SCORING	POÄNGRÄKNING
-src/ui/help_screen.lua:138	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	Markera tärningar som bildar en kombo och ta poäng med dem. Poäng x multi = totalpoäng.\nStörre kombos ger exponentiellt fler poäng.\nTa poäng med flera kombos under en runda för att bygga flyt som ger extra poäng och multi
-src/ui/help_screen.lua:141	ui	TRINKETS, SPELLS & SNACKS	KRIMSKRAMS, MAGI OCH SNACKS
-src/ui/help_screen.lua:142	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- Krimskrams är passiva och aktiveras automatiskt.\n- Magi kan bara användas en gång!\n- Snacks dras till en tärning för att lägga till specialeffekter.
-src/ui/help_screen.lua:145	ui	CHARACTER POWER	KARAKTÄRENS KRAFT
-src/ui/help_screen.lua:146	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	Varje karaktär har en unik kraft. Använd den för att ändra tärningar, minska risker och få bättre kombos.\n\nKraften laddas varje runda eller med hjälp av tärningssidornas effekter och föremål.
-src/ui/help_screen.lua:149	ui	BASIC TACTICS	ENKEL TAKTIK
-src/ui/help_screen.lua:150	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	Ju fler tärningar du kastar samtidigt, desto större risk för någon nit, men desto mindre risk för bara nitar.\n\nAtt kasta om en enda tärning kräver mod! Prioritera att kasta om blanka tärningar. Att ta poäng med en stor kombo är bättre än med några par.
+src/ui/help_screen.lua:118	ui	BUST	NIT
+src/ui/help_screen.lua:119	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	Varje tärning har en röd nitsida.\nSlår du nit minskar din nitmätare.\n\nOm nitmätaren når 0 blir det BOM.\nAlla osäkrade poäng försvinner och rundan tar slut.
+src/ui/help_screen.lua:122	ui	ALL BUST - INSTANT WIPE	BARA NITAR - DIREKT BOM
+src/ui/help_screen.lua:123	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	Här blir det klurigt!\n\nOm alla tärningar du kastar samtidigt visar nit\nblir det BOM direkt, oavsett nitmätaren.\n\nExempel: 3 av 3 tärningar slog nit
+src/ui/help_screen.lua:126	ui	BANKING	SÄKRAR
+src/ui/help_screen.lua:127	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	SÄKRA dina poäng för att fylla på nitmätaren och behålla poängen. Varje gång du SÄKRAR poängen avslutas din runda.
+src/ui/help_screen.lua:130	ui	TURN	RUNDA
+src/ui/help_screen.lua:131	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	Varje nivå har ett begränsat antal rundor.\nRundor avslutas när du SÄKRAR poängen eller bommar.\nNär rundorna tar slut är spelet över.\nNitmätaren och kraften fylls på varje runda.
+src/ui/help_screen.lua:136	ui	SCORING	POÄNGRÄKNING
+src/ui/help_screen.lua:137	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	Markera tärningar som bildar en kombo och ta poäng med dem. Poäng x multi = totalpoäng.\nStörre kombos ger exponentiellt fler poäng.\nTa poäng med flera kombos under en runda för att bygga flyt som ger extra poäng och multi
+src/ui/help_screen.lua:140	ui	TRINKETS, SPELLS & SNACKS	KRIMSKRAMS, MAGI OCH SNACKS
+src/ui/help_screen.lua:141	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- Krimskrams är passiva och aktiveras automatiskt.\n- Magi kan bara användas en gång!\n- Snacks dras till en tärning för att lägga till specialeffekter.
+src/ui/help_screen.lua:144	ui	CHARACTER POWER	KARAKTÄRENS KRAFT
+src/ui/help_screen.lua:145	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	Varje karaktär har en unik kraft. Använd den för att ändra tärningar, minska risker och få bättre kombos.\n\nKraften laddas varje runda eller med hjälp av tärningssidornas effekter och föremål.
+src/ui/help_screen.lua:148	ui	BASIC TACTICS	ENKEL TAKTIK
+src/ui/help_screen.lua:149	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	Ju fler tärningar du kastar samtidigt, desto större risk för någon nit, men desto mindre risk för bara nitar.\n\nAtt kasta om en enda tärning kräver mod! Prioritera att kasta om blanka tärningar. Att ta poäng med en stor kombo är bättre än med några par.
 src/ui/item_hover.lua:76 (+4 others)	ui	SPELL	MAGI
 src/ui/level_map.lua:65	ui	LEVEL MAP	NIVÅKARTA
 src/ui/level_map.lua:165		Level ${level}	Nivå ${level}

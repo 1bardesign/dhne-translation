@@ -29,16 +29,16 @@ woof?	true	src/characters/dog.lua	88	dog
 bust		src/coloured_text.lua	8	coloured_text
 bust		src/coloured_text.lua	75	coloured_text
 bust		src/items.lua	140	items
-bust		src/items.lua	1574	items
-bust		src/items.lua	4098	items
-bust		src/items.lua	4121	items
-bust		src/items.lua	4144	items
-bust		src/items.lua	4212	items
-bust		src/items.lua	4256	items
-bust		src/items.lua	4258	items
-bust		src/items.lua	4283	items
-bust		src/items.lua	5948	items
-bust		src/items.lua	5968	items
+bust		src/items.lua	1578	items
+bust		src/items.lua	4102	items
+bust		src/items.lua	4125	items
+bust		src/items.lua	4148	items
+bust		src/items.lua	4216	items
+bust		src/items.lua	4260	items
+bust		src/items.lua	4262	items
+bust		src/items.lua	4287	items
+bust		src/items.lua	5952	items
+bust		src/items.lua	5972	items
 bust		src/tutorial_config.lua	11	tutorial_config
 bust		src/tutorial_config.lua	12	tutorial_config
 bust		src/tutorial_config.lua	13	tutorial_config
@@ -153,8 +153,8 @@ bank		src/keybinds.lua	5	keybinds
 bank		src/characters/tutorial_character.lua	167	tutorial_character
 bank		src/characters/tutorial_character.lua	168	tutorial_character
 points		src/coloured_text.lua	31	coloured_text
-points		src/items.lua	2289	items
-points		src/items.lua	2312	items
+points		src/items.lua	2293	items
+points		src/items.lua	2316	items
 points		src/sync_scoreboards.lua	46	sync_scoreboards
 points		src/sync_scoreboards.lua	58	sync_scoreboards
 points		src/entities/encounter_timeline.lua	104	encounter_timeline
@@ -162,7 +162,7 @@ mult		src/coloured_text.lua	35	coloured_text
 mult		src/item_unlocks.lua	367	item_unlocks
 mult		src/items.lua	869	items
 mult		src/items.lua	893	items
-mult		src/items.lua	1353	items
+mult		src/items.lua	1357	items
 mult		src/entities/shop.lua	753	shop
 mult		src/characters/saimi.lua	15	saimi
 mult		src/characters/wizard.lua	14	wizard
@@ -173,16 +173,16 @@ bonus		src/coloured_text.lua	39	coloured_text
 bonus		src/item_unlocks.lua	356	item_unlocks
 bonus		src/items.lua	845	items
 bonus		src/items.lua	1097	items
-bonus		src/items.lua	1333	items
-bonus		src/items.lua	3463	items
-bonus		src/items.lua	3552	items
+bonus		src/items.lua	1337	items
+bonus		src/items.lua	3467	items
+bonus		src/items.lua	3556	items
 bonus		src/states/game.lua	4185	game
 bonus		src/entities/shop.lua	603	shop
 bonus		src/entities/shop.lua	752	shop
 debust		src/coloured_text.lua	43	coloured_text
 debust		src/item_unlocks.lua	367	item_unlocks
 debust		src/items.lua	967	items
-debust		src/items.lua	1373	items
+debust		src/items.lua	1377	items
 debust		src/states/ending_finale.lua	182	ending_finale
 debust		src/states/game.lua	2902	game
 debust		src/entities/shop.lua	750	shop
@@ -190,10 +190,10 @@ pig		src/coloured_text.lua	46	coloured_text
 pig		src/item_unlocks.lua	356	item_unlocks
 pig		src/items.lua	943	items
 pig		src/items.lua	1037	items
-pig		src/items.lua	1393	items
-pig		src/items.lua	1666	items
-pig		src/items.lua	3968	items
-pig		src/items.lua	3991	items
+pig		src/items.lua	1397	items
+pig		src/items.lua	1670	items
+pig		src/items.lua	3972	items
+pig		src/items.lua	3995	items
 pig		src/entities/dice.lua	1375	dice
 pig		src/entities/dice_ending.lua	572	dice_ending
 pig		src/entities/shop.lua	604	shop
@@ -209,9 +209,9 @@ power		src/coloured_text.lua	49	coloured_text
 power		src/item_unlocks.lua	367	item_unlocks
 power		src/items.lua	992	items
 power		src/items.lua	1139	items
-power		src/items.lua	1414	items
-power		src/items.lua	3485	items
-power		src/items.lua	3574	items
+power		src/items.lua	1418	items
+power		src/items.lua	3489	items
+power		src/items.lua	3578	items
 power		src/keybinds.lua	6	keybinds
 power		src/states/game.lua	1980	game
 power		src/states/game.lua	2622	game
@@ -225,7 +225,7 @@ coin		src/entities/slot.lua	52	slot
 skip		src/coloured_text.lua	77	coloured_text
 skip		src/item_unlocks.lua	378	item_unlocks
 skip		src/items.lua	1058	items
-skip		src/items.lua	1474	items
+skip		src/items.lua	1478	items
 skip		src/states/game.lua	2600	game
 skip		src/states/game.lua	3106	game
 skip		src/states/game.lua	3111	game
@@ -235,13 +235,13 @@ skip		src/entities/dice_pick.lua	29	dice_pick
 skip		src/entities/shop.lua	687	shop
 mirror		src/coloured_text.lua	80	coloured_text
 mirror		src/item_unlocks.lua	378	item_unlocks
-mirror		src/items.lua	1494	items
+mirror		src/items.lua	1498	items
 mirror		src/entities/dice.lua	2113	dice
 cracked		src/coloured_text.lua	83	coloured_text
 cracked		src/item_unlocks.lua	367	item_unlocks
-cracked		src/items.lua	1514	items
-cracked		src/items.lua	6024	items
-cracked		src/items.lua	6044	items
+cracked		src/items.lua	1518	items
+cracked		src/items.lua	6028	items
+cracked		src/items.lua	6048	items
 cracked		src/states/game.lua	2284	game
 cracked		src/states/game.lua	3143	game
 cracked		src/entities/shop.lua	744	shop
@@ -264,13 +264,13 @@ cracked		src/characters/saimi.lua	13	saimi
 cracked		src/characters/saimi.lua	14	saimi
 hardy		src/coloured_text.lua	86	coloured_text
 hardy		src/item_unlocks.lua	378	item_unlocks
-hardy		src/items.lua	1534	items
+hardy		src/items.lua	1538	items
 hardy		src/states/game.lua	2917	game
 doom		src/coloured_text.lua	89	coloured_text
 doom		src/item_unlocks.lua	378	item_unlocks
-doom		src/items.lua	1554	items
-doom		src/items.lua	6068	items
-doom		src/items.lua	6088	items
+doom		src/items.lua	1558	items
+doom		src/items.lua	6072	items
+doom		src/items.lua	6092	items
 doom		src/states/game.lua	2285	game
 doom		src/states/game.lua	3152	game
 negative		src/coloured_text.lua	92	coloured_text
@@ -278,9 +278,9 @@ negative		src/entities/shop.lua	610	shop
 stuck		src/coloured_text.lua	95	coloured_text
 stuck		src/item_unlocks.lua	356	item_unlocks
 stuck		src/items.lua	1016	items
-stuck		src/items.lua	1434	items
-stuck		src/items.lua	3441	items
-stuck		src/items.lua	3531	items
+stuck		src/items.lua	1438	items
+stuck		src/items.lua	3445	items
+stuck		src/items.lua	3535	items
 stuck		src/powers.lua	25	powers
 stuck		src/states/game.lua	2286	game
 stuck		src/entities/buttons_clump.lua	306	buttons_clump
@@ -298,7 +298,7 @@ go outside		src/endings/god.lua	103	god
 Comeback		src/item_unlocks.lua	164	item_unlocks
 Comeback		src/items.lua	431	items
 Ghost		src/item_unlocks.lua	251	item_unlocks
-Ghost		src/items.lua	4083	items
+Ghost		src/items.lua	4087	items
 Ghost		src/entities/dice_peek.lua	257	dice_peek
 Shield		src/item_unlocks.lua	261	item_unlocks
 Shield		src/powers.lua	368	powers
@@ -316,7 +316,7 @@ BANK		src/keybinds.lua	5	keybinds
 BANK		src/states/game.lua	607	game
 Trade!		src/keybinds.lua	10	keybinds
 Trade!		src/states/game.lua	3593	game
-you		src/sync_scoreboards.lua	206	sync_scoreboards
+you		src/sync_scoreboards.lua	215	sync_scoreboards
 you	true	src/endings/wizard.lua	140	wizard
 LOCKED		src/ui/character_body.lua	306	character_body
 LOCKED		src/states/game_setup.lua	408	game_setup
@@ -335,7 +335,7 @@ unlock		src/states/unlock.lua	556	unlock
 < back		src/states/game_setup.lua	96	game_setup
 < back		src/states/options.lua	49	options
 < back		src/states/options.lua	72	options
-< back		src/states/scoreboard.lua	106	scoreboard
+< back		src/states/scoreboard.lua	84	scoreboard
 < back		src/states/unlock.lua	54	unlock
 dawn mode		src/states/catalogue.lua	86	catalogue
 dawn mode		src/states/game.lua	295	game
@@ -456,9 +456,9 @@ ${count} levels til the end		src/characters/anais.lua	57	anais
 ${count} levels til the end		src/characters/business_fish.lua	70	business_fish
 ${count} levels til the end		src/characters/cool_fish.lua	81	cool_fish
 ${count} levels til the end		src/characters/dog.lua	70	dog
-${count} levels til the end		src/characters/guy.lua	80	guy
+${count} levels til the end		src/characters/guy.lua	64	guy
 ${count} levels til the end		src/characters/hotdog.lua	72	hotdog
-${count} levels til the end		src/characters/king_fetus.lua	57	king_fetus
+${count} levels til the end		src/characters/king_fetus.lua	73	king_fetus
 ${count} levels til the end		src/characters/liz.lua	72	liz
 ${count} levels til the end		src/characters/shirin.lua	60	shirin
 ${count} levels til the end		src/characters/tapeworm.lua	31	tapeworm
@@ -468,9 +468,9 @@ The teeth trail will lead you to her	true	src/characters/anais.lua	60	anais
 The teeth trail will lead you to her	true	src/characters/business_fish.lua	73	business_fish
 The teeth trail will lead you to her	true	src/characters/cool_fish.lua	84	cool_fish
 The teeth trail will lead you to her	true	src/characters/dog.lua	73	dog
-The teeth trail will lead you to her	true	src/characters/guy.lua	83	guy
+The teeth trail will lead you to her	true	src/characters/guy.lua	67	guy
 The teeth trail will lead you to her	true	src/characters/hotdog.lua	75	hotdog
-The teeth trail will lead you to her	true	src/characters/king_fetus.lua	60	king_fetus
+The teeth trail will lead you to her	true	src/characters/king_fetus.lua	76	king_fetus
 The teeth trail will lead you to her	true	src/characters/liz.lua	75	liz
 The teeth trail will lead you to her	true	src/characters/shirin.lua	63	shirin
 The teeth trail will lead you to her	true	src/characters/tapeworm.lua	34	tapeworm
@@ -480,9 +480,9 @@ Yes		src/characters/anais.lua	83	anais
 Yes		src/characters/business_fish.lua	111	business_fish
 Yes		src/characters/cool_fish.lua	118	cool_fish
 Yes		src/characters/dog.lua	89	dog
-Yes		src/characters/guy.lua	120	guy
+Yes		src/characters/guy.lua	104	guy
 Yes		src/characters/hotdog.lua	100	hotdog
-Yes		src/characters/king_fetus.lua	90	king_fetus
+Yes		src/characters/king_fetus.lua	106	king_fetus
 Yes		src/characters/liz.lua	125	liz
 Yes		src/characters/shirin.lua	200	shirin
 Yes		src/characters/wizard.lua	218	wizard
@@ -490,9 +490,9 @@ No		src/characters/anais.lua	84	anais
 No		src/characters/business_fish.lua	112	business_fish
 No		src/characters/cool_fish.lua	119	cool_fish
 No		src/characters/dog.lua	90	dog
-No		src/characters/guy.lua	121	guy
+No		src/characters/guy.lua	105	guy
 No		src/characters/hotdog.lua	101	hotdog
-No		src/characters/king_fetus.lua	91	king_fetus
+No		src/characters/king_fetus.lua	107	king_fetus
 No		src/characters/liz.lua	126	liz
 No		src/characters/shirin.lua	201	shirin
 No		src/characters/wizard.lua	219	wizard

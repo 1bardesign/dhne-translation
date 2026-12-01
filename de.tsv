@@ -99,13 +99,12 @@ src/characters/god.lua:302		you are never getting out of here	du kommst hier nie
 src/characters/god.lua:349		i always believed in you	ich habe immer an dich geglaubt
 src/characters/guy.lua:2		Guy	Typ
 src/characters/guy.lua:46		Eye Wide Open	Auge Weit Offen
-src/characters/guy.lua:53		Lil Bro	Kleiner Brudi
-src/characters/guy.lua:85	dialogue	Reach level 7 to break free!	Erreich Level 7, um dich zu befreien!
-src/characters/guy.lua:87	dialogue	Reach level 10 to break free!	Erreich Level 10, um dich zu befreien!
-src/characters/guy.lua:115	dialogue	Keep riding?	Weiterreiten?
-src/characters/guy.lua:117	dialogue	I'll revive you for $cost ¤ and one passive item	Ich belebe dich für $cost ¤ und einen Glücksbringer wieder
-src/characters/guy.lua:123	dialogue	Live your truth	Lebe aufrecht
-src/characters/guy.lua:136	dialogue	Ride on	Lass dich nicht aufhalten
+src/characters/guy.lua:69	dialogue	Reach level 7 to break free!	Erreich Level 7, um dich zu befreien!
+src/characters/guy.lua:71	dialogue	Reach level 10 to break free!	Erreich Level 10, um dich zu befreien!
+src/characters/guy.lua:99	dialogue	Keep riding?	Weiterreiten?
+src/characters/guy.lua:101	dialogue	I'll revive you for $cost ¤ and one passive item	Ich belebe dich für $cost ¤ und einen Glücksbringer wieder
+src/characters/guy.lua:107	dialogue	Live your truth	Lebe aufrecht
+src/characters/guy.lua:120	dialogue	Ride on	Lass dich nicht aufhalten
 src/characters/hotdog.lua:2		Hot Dawg	Hotdog
 src/characters/hotdog.lua:53		Jalapeno	Jalapeño
 src/characters/hotdog.lua:95	dialogue	Hungry for more?	Hast du noch Hunger?
@@ -114,12 +113,13 @@ src/characters/hotdog.lua:103	dialogue	More for me	Bleibt mehr für mich übrig
 src/characters/hotdog.lua:114	dialogue	Chew carefully	Langsam kauen
 src/characters/king_fetus.lua:2		King Foetus	König Fötus
 src/characters/king_fetus.lua:38		Princess	Prinzessin
-src/characters/king_fetus.lua:62	dialogue	Reach level 7 to escape!	Erreiche Level 7, um zu entkommen!
-src/characters/king_fetus.lua:63 (+1 others)	dialogue	goo goo gaa gaa	gu gu ga ga
-src/characters/king_fetus.lua:65	dialogue	Reach level 10 to escape!	Erreiche Level 10, um zu entkommen!
-src/characters/king_fetus.lua:85	dialogue	go more?	noch mehr?
-src/characters/king_fetus.lua:87	dialogue	revive for $cost ¤ and 1 max bust	wiederbeleben für $cost ¤ und 1 max bust
-src/characters/king_fetus.lua:106	dialogue	glob gob	glub glub
+src/characters/king_fetus.lua:45		Lil Bro	Kleiner Brudi
+src/characters/king_fetus.lua:78	dialogue	Reach level 7 to escape!	Erreiche Level 7, um zu entkommen!
+src/characters/king_fetus.lua:79 (+1 others)	dialogue	goo goo gaa gaa	gu gu ga ga
+src/characters/king_fetus.lua:81	dialogue	Reach level 10 to escape!	Erreiche Level 10, um zu entkommen!
+src/characters/king_fetus.lua:101	dialogue	go more?	noch mehr?
+src/characters/king_fetus.lua:103	dialogue	revive for $cost ¤ and 1 max bust	wiederbeleben für $cost ¤ und 1 max bust
+src/characters/king_fetus.lua:122	dialogue	glob gob	glub glub
 src/characters/liz.lua:2 (+1 others)		Liz	Liz
 src/characters/liz.lua:30		Off Duty	Rausgegangen
 src/characters/liz.lua:37		Halo	Heiligenschein
@@ -344,8 +344,8 @@ src/entities/die_baby.lua:13		Scores x	Wertet x
 src/entities/dupe_baby.lua:7		Dupe Baby	Dupli-Baby
 src/entities/dupe_baby.lua:59		Duplicated!	Dupliziert!
 src/entities/encounter_timeline.lua:136		Goal Reached	Ziel Erreicht
-src/entities/encounter_timeline.lua:437		GOAL REACHED	ZIEL ERREICHT
-src/entities/encounter_timeline.lua:438		${to_go} TO GO	${to_go} ÜBRIG
+src/entities/encounter_timeline.lua:443		GOAL REACHED	ZIEL ERREICHT
+src/entities/encounter_timeline.lua:444		${to_go} TO GO	${to_go} ÜBRIG
 src/entities/eye_baby.lua:7		Eye Baby	Augen-Baby
 src/entities/fish_spawner.lua:215		Cool Fish Available	Cooler Fisch Verfügbar
 src/entities/god_shop.lua:68		CHOOSE	WÄHLE
@@ -625,457 +625,458 @@ src/items.lua:1245		Spawn a ghost clone of this die	Erzeugt einen Geist-Klon des
 src/items.lua:1290		Cloned!	Geklont!
 src/items.lua:1295		Eye	Auge
 src/items.lua:1296		Add 1 pip to the shown side	Fügt 1 Auge der Seite hinzu
-src/items.lua:1319		Bonus Puke	Bonus-Kotze
-src/items.lua:1339		Mult Puke	Multi-Kotze
-src/items.lua:1354		Mult Side Added	Multi-Seite Hinzugefügt
-src/items.lua:1359		Debust Puke	Debust-Kotze
-src/items.lua:1379		Pig Puke	Schweine-Kotze
-src/items.lua:1399		Power Puke	Power-Kotze
-src/items.lua:1420		Stuck Puke	Klebrige Kotze
-src/items.lua:1421		Add 1 Stuck side	Fügt 1 Klebrige Seite hinzu
-src/items.lua:1435		Stuck Side Added	Klebrige Seite Hinzugefügt
-src/items.lua:1440		Money Puke	Geld-Kotze
-src/items.lua:1455		Golden Side Added	Goldene Seite Hinzugefügt
-src/items.lua:1460		Skip Puke	Skip-Kotze
-src/items.lua:1480		Mirror Puke	Spiegel-Kotze
-src/items.lua:1481		Add 1 Mirror side	Fügt 1 Spiegel-Seite hinzu
-src/items.lua:1495		Mirror Side Added	Spiegel-Seite Hinzugefügt
-src/items.lua:1500		Cracked Puke	Brüchige Kotze
-src/items.lua:1501		Add 1 Cracked side	Fügt 1 Brüchige Seite hinzu
-src/items.lua:1515 (+2 others)		Cracked Side Added	Brüchige Seite Hinzugefügt
-src/items.lua:1520		Hardy Puke	Zähe Kotze
-src/items.lua:1521		Add 1 Hardy side	Fügt 1 Zähe Seite hinzu
-src/items.lua:1535		Hardy Side Added	Zähe Seite Hinzugefügt
-src/items.lua:1540		Doom Puke	Unheil-Kotze
-src/items.lua:1541		Add 1 Doom side	Fügt 1 Unheil-Seite hinzu
-src/items.lua:1555 (+2 others)		Doom Side Added	Unheil-Seite Hinzugefügt
-src/items.lua:1560		Bust Puke	Bust-Kotze
-src/items.lua:1561		Add 1 Bust side	Fügt 1 Bust-Seite hinzu
-src/items.lua:1575 (+2 others)		Bust Side Added	Bust-Seite Hinzugefügt
-src/items.lua:1580		Finger	Finger
-src/items.lua:1581		Puke a special effect out	Kotzt einen Seiten-Effekt aus
-src/items.lua:1605		Emetique (TM)	Emetique (TM)
-src/items.lua:1606		Puke all special effects out	Kotzt alle Seiten-Effekte aus
-src/items.lua:1646		Pig Run	Schweinelauf
-src/items.lua:1649		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	Schweine-Seiten werten\n+${dynamic} Punkte, +5 pro Schwein, das diesen Zug neu geworfen wurde
-src/items.lua:1673		pig bonus +${amount}!	schweine-bonus +${amount}!
-src/items.lua:1678		Thurible	Thuribulum
-src/items.lua:1681		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic} Multi, bekommt +1 Multi jedes Mal, wenn ein Würfel zerstört wird
-src/items.lua:1695 (+1 others)		+1 mult	+1 multi
-src/items.lua:1708		Aging Baby	Alterndes Baby
-src/items.lua:1711		+${dynamic} Points, loses 10 each time it activates	+${dynamic} Punkte, -10 Punkte bei jeder Aktivierung
-src/items.lua:1734		Growing Baby	Wachsendes Baby
-src/items.lua:1737		+${dynamic} Points, gains +1 for each die rolled	+${dynamic} Punkte, wächst +1 für jeden geworfenen Würfel
-src/items.lua:1753		+${amount} pts!	+${amount} pkt!
-src/items.lua:1764		Bleeding Baby	Blutendes Baby
-src/items.lua:1767		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	+${dynamic} Multi, bekommt +1 Multi bei jedem Bust. Setzt sich bei Wipe zurück.
-src/items.lua:1797		Grudge Baby	Groll Baby
-src/items.lua:1800		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic} Multi, -1 Multi jedes Mal, wenn die Bank benutzt wird
-src/items.lua:1816		-1 mult	-1 multi
-src/items.lua:1828		Glass Gecko	Glas-Gecko
-src/items.lua:1829		+10 Mult, destroyed on Bust	+10 Multi, zerspringt bei Bust
-src/items.lua:1846		Belly	Bäuchlein
-src/items.lua:1849		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic} Multi, +0,1 Multi jedes Mal, wenn ein Snack gegessen wird
-src/items.lua:1864		+0.1 mult	+0,1 multi
-src/items.lua:1882		Worm	Wurm
-src/items.lua:1885		+2 Mult	+2 Multi
-src/items.lua:1896		Mahjong Tile	Mahjong-Stein
-src/items.lua:1899		+4 Mult	+4 Multi
-src/items.lua:1911		Clam	Muschel
-src/items.lua:1914		+50 Points	+50 Punkte
-src/items.lua:1926		CD	CD
-src/items.lua:1929		+10 Mult, -2 Mult for each die scored	+10 Multi, -2 Multi für jeden gewerteten Würfel
-src/items.lua:1946		Papa	Papa
-src/items.lua:1949		+1 Mult per die scored	+1 Multi pro gewertetem Würfel
-src/items.lua:1965		Powered Claw	Kraftklaue
-src/items.lua:1968		+5 Mult, uses 1 Power	+5 Multi,\nverbraucht 1 Power
-src/items.lua:1983		POY SIAN	POY SIAN
-src/items.lua:1986		+40 Points for each unrolled 4	+40 Punkte beim Wurf für jede bereits liegende 4
-src/items.lua:2004		Hold The Ones	Augenzähler
-src/items.lua:2007		+1 Mult for each unrolled 1	+1 Multi beim Wurf für jede bereits liegende 1
-src/items.lua:2028		Zero Bust Turbo	Null-Bust-Turbo
-src/items.lua:2031		Banking with no Busts starts next turn with 10 Momentum	Eine Bank-Einzahlung ohne Busts startet den nächsten Zug mit 10 Momentum
-src/items.lua:2046		10 momentum!	10 momentum!
-src/items.lua:2053		Mushieltador	Brauner Schildling
-src/items.lua:2056		Gain a Bust Shield when banking if your last combo was any Straight	Bekomme ein Bust-Schild bei Bank-Einzahlung, wenn deine letzte Combo irgendeine Straße war
-src/items.lua:2082		Survival Instinct	Überlebensinstinkt
-src/items.lua:2085		x2 Mult on 1 turn left	x2 Multi, wenn nur noch 1 Zug übrig ist
-src/items.lua:2116		Mandarin Peel	Mandarinenschale
-src/items.lua:2119		+5 Mult for your first scored combo each turn	+5 Multi für die erste Combo, die in jedem Zug gewertet wird
-src/items.lua:2140		Octopus Ting	Oktopus-Ding
-src/items.lua:2143		x3 Mult for your first scored combo each level	x3 Multi für die erste Combo, die in jedem Level gewertet wird
-src/items.lua:2168		Four Legged Star	Vierbeiniger Stern
-src/items.lua:2171		+300 Points for a combo containing Four Of A Kind	+300 Punkte für eine Combo, die einen Viererpasch beinhaltet
-src/items.lua:2190		Minnesota Fats	Minnesota Fats
-src/items.lua:2193		+200 Points for any Straight	+200 Punkte für jegliche Straße
-src/items.lua:2206		Bimber	Bimber
-src/items.lua:2209		+200 Points for a Full House	+200 Punkte für ein Full House
-src/items.lua:2223		Kind Berry Three	Dreibeerstrauch
-src/items.lua:2226		+200 Points for Three Of A Kind	+200 Punkte für einen Dreierpasch
-src/items.lua:2240		Two Pair Cat	Zwei-Paar-Katze
-src/items.lua:2243		+200 Points for a combo containing Two Pair	+200 Punkte für eine Combo, die zwei Paare beinhaltet
-src/items.lua:2257		Just A Pair	Nur Ein Paar
-src/items.lua:2260		+100 Points for a Pair	+100 Punkte für ein Paar
-src/items.lua:2278		Fifteen Sum	Fünfzehnäuger
-src/items.lua:2281		x3 Mult if the scored dice sum to 15	x3 Multi, wenn die gewerteten Würfel in Summe 15 Augen zeigen
-src/items.lua:2301		Sumush	Summenpilz
-src/items.lua:2304		x2 Mult if the scored dice sum to 10	x2 Multi, wenn die gewerteten Würfel in Summe 10 Augen zeigen
-src/items.lua:2323		Lil' Choy	Kleiner Choy
-src/items.lua:2326		x2 Mult when scoring 3 or fewer dice	x2 Multi, wenn 3 oder weniger Würfel gewertet werden
-src/items.lua:2344		Toad Hut	Kröten-Häuschen
-src/items.lua:2347		x2 Mult for a combo containing Four Of A Kind	x2 Multi für eine Combo, die einen Viererpasch beinhaltet
-src/items.lua:2369		Pink Top	Pinkhut
-src/items.lua:2372		x2 Mult for any Straight	x2 Multi für jegliche Straße
-src/items.lua:2387		Absinthe	Absinth
-src/items.lua:2390		x2 Mult for a Full House	x2 Multi für ein Full House
-src/items.lua:2405		Three Legged Pirate	Dreibeiniger Pirat
-src/items.lua:2408		x2 Mult for Three Of A Kind	x2 Multi für einen Dreierpasch
-src/items.lua:2424		Two Pair Fat Cat	Zwei-Paar-Fette-Katze
-src/items.lua:2427		x1.5 Mult for a combo containing Two Pair	x1,5 Multi für eine Combo, die zwei Paare beinhaltet
-src/items.lua:2443		Pair Mult Dog	Paar-Multi-Hund
-src/items.lua:2446		x1.5 Mult for Pair, Two Pair and Three Pair	x1,5 Multi für Paar, Zwei Paare und Drei Paare
-src/items.lua:2463		Poppy	Mohnblume
-src/items.lua:2466		x2 Mult for a combo containing three 6s	x2 Multi für eine Combo, die drei 6en beinhaltet
-src/items.lua:2482		Sunnies	Sonnenbrille
-src/items.lua:2485		+0.5x Mult for each scored 2	+0,5x Multi pro gewerteter 2
-src/items.lua:2503		Cactus	Kaktus
-src/items.lua:2506		+0.5x Mult per scored die	+0,5x Multi pro gewertetem Würfel
-src/items.lua:2524		Yolk	Eidotter
-src/items.lua:2527		Flipping a single coin +5 Mult	+5 Multi, wenn eine einzelne Münze geworfen wird
-src/items.lua:2543		Lucky Leaf	Glücksblatt
-src/items.lua:2546		x2 Mult if a coin is scored	x2 Multi, wenn eine Münze gewertet wird
-src/items.lua:2563		Soy Fish	Soja-Fisch
-src/items.lua:2566		+1 Mult per scored coin	+1 Multi pro gewerteter Münze
-src/items.lua:2577 (+1 others)		+${amount} mult	+${amount} multi
-src/items.lua:2584		Sardine	Sardine
-src/items.lua:2587		+50 Points per scored coin	+50 Punkte pro gewerteter Münze
-src/items.lua:2598		+${amount} pts	+${amount} pkt
-src/items.lua:2607		Snake Hold	Ouroboros
-src/items.lua:2610		Snake Eyes hold score	Die Wertung eines 1er-Paars wird zurückgehalten
-src/items.lua:2627		The Mask	Die Maske
-src/items.lua:2630		Combos with 6s hold score	Combos mit 6en halten die Wertung zurück
-src/items.lua:2648		Black Eye	Das Schwarze Auge
-src/items.lua:2651		Spawn a Black Eyed Pea on Bust	Erzeugt eine Schwarzaugebohne, wenn ein Bust geworfen wird
-src/items.lua:2659		Pea!	Bohne!
-src/items.lua:2665		Pain Tolerance	Schmerztoleranz
-src/items.lua:2668		+1 Mult on Bust	+1 Multi, wenn ein Bust geworfen wird
-src/items.lua:2676		+1 Mult	+1 Multi
-src/items.lua:2682		Masochist Rock	Masochistenstein
-src/items.lua:2685		x2 Mult on Bust	x2 Multi, wenn ein Bust geworfen wird
-src/items.lua:2694		x2 Mult	x2 Multi
-src/items.lua:2700		Palosanto	Palo Santo
-src/items.lua:2703		If Mult is over 10: +5 Mult	+5 Multi, wenn Multi über 10 ist
-src/items.lua:2716		Chestnut	Kastanie
-src/items.lua:2719		+50 Points when any item triggers	+50 Punkte, wenn ein anderes Item triggert
-src/items.lua:2732		Dolphin	Delphin
-src/items.lua:2735		Spawns a random snack each level	Erzeugt jedes Level einen zufälligen Snack
-src/items.lua:2759 (+1 others)		Snack!	Snack!
-src/items.lua:2765		Lemonade Stand	Limonadenstand
-src/items.lua:2768		Spawns a citrus slice each turn	Erzeugt jedes Level eine Zitrusscheibe
-src/items.lua:2785		Crowd Pleaser	Publikumshit
-src/items.lua:2788		+50 Points per trinket on board	+50 Punkte pro Glücksbringer im Spiel
-src/items.lua:2805		Double Down	Draufgänger
-src/items.lua:2808		Flipping a single coin x2 Mult	x2 Multi, wenn eine einzelne Münze geworfen wird
-src/items.lua:2833		Just An Anxious Guy	Angsthase
-src/items.lua:2836		+4 Mult for Four Of A Kind	+4 Multi für einen Viererpasch
-src/items.lua:2850		Double Three Blibber	Doppeldrei Blibber
-src/items.lua:2853		+3 Mult for Three Of A Kind	+3 Multi für einen Dreierpasch
-src/items.lua:2866		Two Pair Mult Cat	Zwei-Paar-Multi-Katze
-src/items.lua:2869		+4 Mult for Two Pair	+4 Multi für Zwei Paare
-src/items.lua:2882		Pair Cat	Paarkatze
-src/items.lua:2885		+2 Mult for Pair, Two Pair and Three Pair	+2 Multi für Paar, Zwei Paare und Drei Paare
-src/items.lua:2902		Threes Gobber	Dreiäugiger Gobber
-src/items.lua:2905		+100 Points for a combo containing Three Of A Kind	+100 Punkte für eine Combo, die einen Dreierpasch beinhaltet
-src/items.lua:2938		Gay Moth	Queere Motte
-src/items.lua:2941		+60 Points for rerolling a 6	+60 Punkte, wenn eine 6 neu geworfen wird
-src/items.lua:2960		Mini Goob	Mini Goob
-src/items.lua:2963		+0.1 Mult per die rolled	+0,1 Multi pro geworfenem Würfel
-src/items.lua:2978		Faster	Schneller
-src/items.lua:2981		+1 Momentum	+1 Momentum
-src/items.lua:2989 (+1 others)		+1 momentum	+1 momentum
-src/items.lua:2994		Spite	Bosheit
-src/items.lua:2997		On Bust, gain +1 Momentum	+1 Momentum, wenn ein Bust geworfen wird
-src/items.lua:3012		Shortbread Biscuit	Butterkeks
-src/items.lua:3015		+100 Points for rolling a single die	+100 Punkte, wenn ein einzelner Würfel geworfen wird
-src/items.lua:3073		Banksia	Banksie
-src/items.lua:3076		Rerolling a Pair recharges Power	Power lädt auf, wenn ein Paar neu geworfen wird
-src/items.lua:3088 (+4 others)		Power Recharged	Power Aufgeladen
-src/items.lua:3095		Lycheye	Litschauge
-src/items.lua:3096		Two Pair recharges Power	Power lädt auf, wenn eine 'Zwei Paare'-Combo gewertet wird
-src/items.lua:3115		Bump Jug	Bump Jug
-src/items.lua:3118		Scoring a Full House recharges Power	Power lädt auf, wenn ein Full House gewertet wird
-src/items.lua:3135		Full Send	Volle Kraft Voraus
-src/items.lua:3138		Rolling 5 or more dice recharges Power	Power lädt auf, wenn 5 oder mehr Würfel geworfen werden
-src/items.lua:3155		God Give Me Strength	Gott Gib Mir Kraft
-src/items.lua:3158		Rolling a single die recharges Power	Power lädt auf, wenn ein einzelner Würfel geworfen wird
-src/items.lua:3179		High Roller	Hochwurf
-src/items.lua:3182		+1 Mult for each 6 scored	+1 Multi für jede\ngewertete 6
-src/items.lua:3197		Low Ball	Flachwurf
-src/items.lua:3200		x2 Mult if all scored dice are 3 or under	x2 Multi, wenn alle gewerteten Würfel 3 oder niedriger sind
-src/items.lua:3223		Even Now	Gerade Jetzt
-src/items.lua:3226		+50 Points per scored even die	+50 Punkte pro gewertetem Würfel mit gerader Augenzahl
-src/items.lua:3243		Flesh Ring	Fleischring
-src/items.lua:3246		+1 Mult per scored odd die	+1 Multi pro gewertetem Würfel mit ungerader Augenzahl
-src/items.lua:3262		Goldfish	Goldfisch
-src/items.lua:3265		+2 Mult for each scored 5	+2 Multi für jede gewertete 5
-src/items.lua:3280		Antler	Geweih
-src/items.lua:3283		+2 Mult for each scored 2	+2 Multi für jede gewertete 2
-src/items.lua:3298		Evil Eye	Der Böse Blick
-src/items.lua:3301		+1 Mult for each scored 1	+1 Multi für jede gewertete 1
-src/items.lua:3316		Lil Buddy	Kleiner Kumpel
-src/items.lua:3319		+60 Points for each scored 6	+60 Punkte für jede gewertete 6
-src/items.lua:3334		Eagle's Claw	Adlerklaue
-src/items.lua:3337		+100 Points for each scored 1	+100 Punkte für jede gewertete 1
-src/items.lua:3352		Fast Glasses	Schnelle Brille
-src/items.lua:3355		+100 Points for each scored 2	+100 Punkte für jede gewertete 2
-src/items.lua:3370		Shard	Splitter
-src/items.lua:3373		+1 Mult for each scored 3	+1 Multi für jede gewertete 3
-src/items.lua:3388		Shrimp	Garnele
-src/items.lua:3391		+40 Points for each scored 4	+40 Punkte für jede gewertete 4
-src/items.lua:3429		Stuck Bonus	Klebrig-Bonus
-src/items.lua:3432		Each Stuck side scored gives +100 Points	+100 Punkte für jede gewertete Klebrige Seite
-src/items.lua:3451		Bonus Bonus	Bonus-Bonus
-src/items.lua:3454		Each Bonus side scored gives +100 Points	+100 Punkte für jede gewertete Bonus-Seite
-src/items.lua:3473		Power Bonus	Power-Bonus
-src/items.lua:3476		Each Power side scored gives +100 Points	+100 Punkte für jede gewertete Power-Seite
-src/items.lua:3519		Stuck Mult	Klebrig-Multi
-src/items.lua:3522		Each Stuck side scored gives +4 Mult	+4 Multi für jede gewertete Klebrige Seite
-src/items.lua:3541		Bonus Mult	Bonus-Multi
-src/items.lua:3544		Each Bonus side scored gives +3 Mult	+3 Multi für jede gewertete Bonus-Seite
-src/items.lua:3562		Power Mult	Power-Multi
-src/items.lua:3565		Each Power side scored gives +2 Mult	+2 Multi für jede gewertete Power-Seite
-src/items.lua:3602		Rowan	Eberesche
-src/items.lua:3605		+5 Mult if the combo contains at least three 1s	+5 Multi für eine Combo, die mindestens drei 1en beinhaltet
-src/items.lua:3729		House Stamp	Haus-Briefmarke
-src/items.lua:3732		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	Einen Dreierpasch neu zu werfen verbessert Full House für den Run. Verblasst nach Benutzung.
-src/items.lua:3747 (+1 others)		Faded	Verblasst
-src/items.lua:3761		Full House Upgraded	Full House Verbessert
-src/items.lua:3769		Stamp	Briefmarke
-src/items.lua:3772		Rerolling a combo upgrades it permanently. Fades with use.	Eine Combo neu zu werfen verbessert sie für den Run. Verblasst nach Benutzung.
-src/items.lua:3776		On Roll	Bei Wurf
-src/items.lua:3804		${combo} Upgraded	${combo} Verbessert
-src/items.lua:3817		Gouda	Gouda
-src/items.lua:3820		Rerolling a Three Of A Kind gives 2¥	+2¥, wenn ein Dreierpasch neu geworfen wird
-src/items.lua:3842		Pearl	Perle
-src/items.lua:3845		+1¥ for every two scored 1s	+1¥ je zwei gemeinsam gewerteten 1en
-src/items.lua:3868		Queen's Jug	Königinnenkrug
-src/items.lua:3871		+1¥ for a Full House	+1¥ für ein Full House
-src/items.lua:3888		Star Biscuit	Sternkeks
-src/items.lua:3891		Rolling 2+ dice while at 1 Bust gives 2¥	+2¥, wenn nur 1 Bust übrig ist und 2 oder mehr Würfel geworfen werden
-src/items.lua:3916		Overtime Star	Überstunden-Stern
-src/items.lua:3919		Gain a Bust Shield for scoring Star Bonanza	Bekomme ein Bust-Schild bei Wertung einer Sternenbonanza
-src/items.lua:3932		Already shielded	Schild bereits aktiv
-src/items.lua:3939		Trotter	Spitzbein
-src/items.lua:3942		Pig Points x2	Schweine-Punkte x2
-src/items.lua:3957		Piglet	Schweinchen
-src/items.lua:3960		+3 Mult for rerolling 3 or more Pig sides	+3 Multi, wenn 3 oder mehr Schweine-Seiten neu geworfen werden
-src/items.lua:3979		Chew Toy	Schweineohr
-src/items.lua:3982		1 in 6 chance to spawn a coin when rerolling a Pig side	1 zu 6 Chance, eine Münze zu erzeugen, wenn eine Schweine-Seite neu geworfen wird
-src/items.lua:4037		Paw	Pfote
-src/items.lua:4040		Rolling a single die adds +2 Mult	+2 Multi, wenn ein einzelner Würfel neu geworfen wird
-src/items.lua:4053		Incel	Incel
-src/items.lua:4056		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	+100 Punkte und +1 Multi, wenn eine Combo, die ein Paar beinhaltet, neu geworfen wird
-src/items.lua:4086		Scoring a Full House spawns a ghost die	Erzeugt einen Geisterwürfel, wenn ein Full House gewertet wird
-src/items.lua:4100 (+5 others)		Ghost!	Geist!
-src/items.lua:4106		Ghostanza	Geistanza
-src/items.lua:4109		Scoring a Star Bonanza spawns 4 ghost dice	Erzeugt 4 Geisterwürfel, wenn eine Stern-Bonanza gewertet wird
-src/items.lua:4129		Ghost Biscuit	Gruselkeks
-src/items.lua:4132		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	Erzeugt einen Geisterwürfel, wenn ein einzelner Würfel geworfen wird und auf 5 oder 6 landet
-src/items.lua:4152		Coin Biscuit	Münzkeks
-src/items.lua:4155		Roll exactly 1 die - if it's a 2, +1¥	+1¥, wenn ein einzelner Würfel geworfen wird und auf 2 landet
-src/items.lua:4176		Mult Biscuit	Multikeks
-src/items.lua:4179		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	+1 Multi, wenn ein einzelner Würfel geworfen wird und auf 3 oder 4 landet
-src/items.lua:4197		Flask Of Ghost	Geisterflasche
-src/items.lua:4200		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	Erzeugt 2 Geisterwürfel, wenn eine Combo, die einen Dreierpasch beinhaltet, neu geworfen wird
-src/items.lua:4222		Bone	Knochen
-src/items.lua:4225		Combos containing a ghost die score +100 Points	+100 Punkte für eine Combo, die einen Geisterwürfel beinhaltet
-src/items.lua:4243		Razor	Rasierklinge
-src/items.lua:4246		1 in 3 chance to spawn a ghost die on Bust	1 zu 3 Chance, einen Geisterwürfel zu erstellen, wenn ein Bust geworfen wird
-src/items.lua:4269		Scared Straight	Geistersträßler
-src/items.lua:4272		Scoring a Straight spawns a ghost die	Erzeugt einen Geisterwürfel, wenn eine Straße gewertet wird
-src/items.lua:4295		Cell	Zelle
-src/items.lua:4298		Start each turn with a Bust Shield	Beginne jeden Zug mit einem Bust-Schild
-src/items.lua:4309		shield!	schild!
-src/items.lua:4318		Jade Bracelet	Jade-Reif
-src/items.lua:4321		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	3 zu 4 Chance, einen Instant Wipe zu blockieren.\nNoch ${dynamic} mal.
-src/items.lua:4344		Shattered!	Zerbrochen!
-src/items.lua:4359		Four Cell	Viererzelle
-src/items.lua:4362		If you would bust, each unrolled 4 gives a 20% chance to cancel it	Jede bereits liegende 4 hat eine 20% Chance, einen Bust zu verhindern
-src/items.lua:4389		Candle	Kerze
-src/items.lua:4390		1 in 2 chance to turn an instant wipe into a single Bust	1 zu 2 Chance, einen Instant Wipe in einen einzelnen Bust zu verwandeln
-src/items.lua:4401		oof	uff
-src/items.lua:4413		Reduced!	Reduziert!
-src/items.lua:4425		Anis Star	Sternanis
-src/items.lua:4428		Bust Limit +1	+1 Bust-Limit
-src/items.lua:4502		Soft Wipes	Wipe-Wächter
-src/items.lua:4505		Wiping doesn't clear dice or score	Würfel und Punktzahl werden bei Wipe nicht zurückgesetzt
-src/items.lua:4524		Taro Jelly	Taro-Gelee
-src/items.lua:4527		Scoring 5s flips them to 6s	5en kippen nach Wertung auf 6
-src/items.lua:4541		Osmanthus Jelly	Osmanthus-Gelee
-src/items.lua:4544		Scoring 1s flips them to 3s	1en kippen nach Wertung auf 3
-src/items.lua:4560		Sludge Jelly	Schleim-Gelee
-src/items.lua:4563		2s always reroll into 3s	2en landen bei einem Neuwurf immer auf 3
-src/items.lua:4588		Bubblegum Jelly	Kaugummi-Gelee
-src/items.lua:4591		3s always reroll into 5s	3en landen bei einem Neuwurf immer auf 5
-src/items.lua:4616		Flip Flop	Flip-Flop-Gelee
-src/items.lua:4620		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	Ungerade Würfel landen bei einem Neuwurf immer auf einer geraden Seite, und andersherum
-src/items.lua:4648		Second Chance Jelly	Zweite-Chance-Gelee
-src/items.lua:4652		1s can't reroll into 1s\nDoesn't affect coins.	1en landen bei einem Neuwurf nie auf 1
-src/items.lua:4680		Knucklebone	Knöchel
-src/items.lua:4683		+1 Bust Limit, -1 Turn Limit 	+1 Bust-Limit, -1 Zug-Limit
-src/items.lua:4706		Turn Plus Bust Minus	Urne
-src/items.lua:4709		-1 Bust Limit, +1 Turn Limit 	-1 Bust-Limit, +1 Zug-Limit
-src/items.lua:4732		Loopongo	Kreisverkehrer
-src/items.lua:4735		Straights can loop	Straßen verlaufen in einer Schleife
-src/items.lua:4773		Lotus Loan	Kreditlotus
-src/items.lua:4776		Free money?	Kostenloses Geld?
-src/items.lua:4843 (+2 others)		Even Bad	Schlechte Gerade
-src/items.lua:4844		-50 Points per scored even die	-50 Punkte pro gewertetem Würfel mit gerader Augenzahl
-src/items.lua:4863 (+2 others)		Odd Bad	Schlechte Ungerade
-src/items.lua:4864		-1 Mult per scored odd die	-1 Multi pro gewertetem Würfel mit ungerader Augenzahl
-src/items.lua:4883		-150 Points per scored even die	-150 Punkte pro gewertetem Würfel mit gerader Augenzahl
-src/items.lua:4902		-3 Mult per scored odd die	-3 Multi pro gewertetem Würfel mit ungerader Augenzahl
-src/items.lua:4921 (+1 others)		-200 Points per scored even die	-200 Punkte pro gewertetem Würfel mit gerader Augenzahl
-src/items.lua:4940 (+1 others)		-5 Mult per scored odd die	-5 Multi pro gewertetem Würfel mit ungerader Augenzahl
-src/items.lua:4958		Points -100	Punkte -100
-src/items.lua:4959 (+1 others)		-100 Points	-100 Punkte
-src/items.lua:4973		Points -150	Punkte -150
-src/items.lua:4974		-150 Points	-150 Punkte
-src/items.lua:4987		Points -250	Punkte -250
-src/items.lua:4988		-250 Points	-250 Punkte
-src/items.lua:5001		Mult -1	Multi -1
-src/items.lua:5002		-1 Mult	-1 Multi
-src/items.lua:5015		Mult -2	Multi -2
-src/items.lua:5016		-2 Mult	-2 Multi
-src/items.lua:5029		Mult -4	Multi -4
-src/items.lua:5030		-4 Mult	-4 Multi
-src/items.lua:5043		Half Points	Halbe Punkte
-src/items.lua:5044		Halves the Points	Halbiert Punkte
-src/items.lua:5059		Half Mult	Halbe Multi
-src/items.lua:5060		Halves the Mult	Halbiert Multi
-src/items.lua:5075 (+1 others)		Bad Momentum	Schlechtes Momentum
-src/items.lua:5076		Start each turn with -2 Momentum	Jeder Zug startet mit -2 Momentum
-src/items.lua:5086		-2 Momentum	-2 Momentum
-src/items.lua:5092		-1 Momentum on score	-1 Momentum bei Wertung
-src/items.lua:5102		-1 Momentum	-1 Momentum
-src/items.lua:5107		Sore Loser	Schlechter Verlierer
-src/items.lua:5108		Bust resets Momentum	Busts setzen Momentum zurück
-src/items.lua:5124		Two Left Feet	Zwei Linke Füße
-src/items.lua:5125		-100 Points for rolling exactly 2 dice	-100 Punkte, wenn genau zwei Würfel geworfen werden
-src/items.lua:5141		6s and 4s to 1s	6 und 4 zu 1
-src/items.lua:5142		6s and 4s always reroll into 1s	6en und 4en landen bei einem Neuwurf immer auf 1
-src/items.lua:5172		6s to 1s	6 zu 1
-src/items.lua:5173		6s always reroll into 1s	6en landen bei einem Neuwurf immer auf 1
-src/items.lua:5204		Minus Max Bust	Weniger Busts
-src/items.lua:5205		Bust Limit -1	-1 Bust-Limit
-src/items.lua:5222		Turn Down Power Up	Weniger Zug Mehr Power
-src/items.lua:5223		Turn Limit -1, Power Limit +2	-1 Zug-Limit, +2 Power Limit
-src/items.lua:5248 (+1 others)		Cursed Score	Verfluchte Punkte
-src/items.lua:5254 (+1 others)		Feels bad for you	Fühlt sich schlecht an
-src/items.lua:5255		Each time you score, 1 random die takes damage	Bei jeder Wertung nimmt 1 zufälliger Würfel Schaden
-src/items.lua:5272 (+1 others)		cursed!	verflucht!
-src/items.lua:5284		Each time you bank, 5 random dice take damage	Bei jeder Bank-Nutzung nehmen 5 zufällige Würfel Schaden
-src/items.lua:5311		Small Minded	Kleinkariert
-src/items.lua:5312		Combos above 4 dice give no score	Combos mit mehr als 4 Würfeln werten keine Punkte
-src/items.lua:5350		Bad Threes	Schlechte Dreier
-src/items.lua:5351		-3 Mult per scored 3	-3 Multi pro gewerteter 3
-src/items.lua:5368		Bad Fours	Schlechte Vierer
-src/items.lua:5369		-4 Mult per scored 4	-4 Multi pro gewerteter 4
-src/items.lua:5386		Bad Sixes	Schlechte Sechser
-src/items.lua:5387		-6 Mult per scored 6	-6 Multi pro gewerteter 6
-src/items.lua:5405		Pair Aversion	Bindungsangst
-src/items.lua:5406		Combos containing a Pair -3 Mult	-3 Multi für eine Combo, die ein Paar beinhaltet
-src/items.lua:5426		Triple Trouble	Dreiecksdrama
-src/items.lua:5427		Combos containing Three Of A Kind -4 Mult	-4 Multi für eine Combo, die einen Dreierpasch beinhaltet
-src/items.lua:5451		No Four Kind	Vier Verliert
-src/items.lua:5452		Four Of A Kind gives no score	Viererpasche werten keine Punkte
-src/items.lua:5477		Empty House	Leeres Haus
-src/items.lua:5478		Full House gives no score	Full House wertet keine Punkte
-src/items.lua:5504		No Bonanza	Bonanza-Flaute
-src/items.lua:5505		Star Bonanza gives no score	Stern-Bonanza wertet keine Punkte
-src/items.lua:5531		Slippery 6s	Schüchterne Sechser
-src/items.lua:5532		Auto-reroll dice that show a 6	Würfel, die auf 6 landen, werden automatisch neu geworfen
-src/items.lua:5550		Stupid Dice	Blöde Würfel
-src/items.lua:5551		Dice randomly reroll on their own.	Würfel werfen sich zufällig selbst neu
-src/items.lua:5641		Slippery Threes	Schüchterne Dreier
-src/items.lua:5642		Auto-reroll dice that show a 3, score 33 Points for each	Würfel, die auf 3 landen, werden automatisch neu geworfen und geben +33 Punkte
-src/items.lua:5663 (+4 others)		Bad Tooth	Fauler Zahn
-src/items.lua:5664		-3 Mult	-3 Multi
-src/items.lua:5692		Dice Limit -1	-1 Würfel-Limit
-src/items.lua:5753 (+12 others)		Dues	Schulden
-src/items.lua:5754		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf alle Würfel und Münzen neu geworfen werden
-src/items.lua:5775		Rerolled!	Neu geworfen!
-src/items.lua:5781		Rerolls a single random coin.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf eine einzelne Münze neu geworfen wird
-src/items.lua:5803		Coin rerolled!	Münze neu geworfen!
-src/items.lua:5809		All dice roll 1s.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf alle Würfel auf 1 landen
-src/items.lua:5836		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf 4 Schaden auf zufällige Würfel verteilt wird
-src/items.lua:5853 (+1 others)		No dice!	Keine Würfel!
-src/items.lua:5862		Cursed!	Verflucht!
-src/items.lua:5869		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf alle Würfel 1 Schaden nehmen
-src/items.lua:5893		Damaged!	Beschädigt!
-src/items.lua:5899		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf ein Würfel deiner Wahl 2 Schaden nimmt
-src/items.lua:5921 (+4 others)		Select 1 die	Wähle 1 Würfel
-src/items.lua:5931		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf ein Würfel deiner Wahl 1 Bust-Seite bekommt
-src/items.lua:5964 (+2 others)		No free side	Keine freie Seite
-src/items.lua:5975		Destroy the selected die.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf ein Würfel deiner Wahl zerstört wird
-src/items.lua:6007		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf ein Würfel deiner Wahl 1 Brüchige Seite bekommt
-src/items.lua:6051		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf ein Würfel deiner Wahl 1 Unheil-Seite bekommt
-src/items.lua:6095		+1 Bust.\n5% chance to activate on dice rolls.	5% Chance, dass du bei Würfelwurf +1 Bust bekommst
-src/items.lua:6111		+1 Bust	+1 Bust
-src/items.lua:6122		+3 Bust.\n5% chance to activate on dice rolls.	5% Chance, dass du bei Würfelwurf +3 Bust bekommst
-src/items.lua:6138		+3 Bust	+3 Bust
-src/items.lua:6149		-1 Turn.\n5% chance to activate on dice rolls.	5% Chance, dass du bei Würfelwurf -1 Zug bekommst
-src/items.lua:6166		-1 Turn	-1 Zug
-src/items.lua:6179		Fish Bucket	Angeleimer
-src/items.lua:6189		No fish power!	Keine Fisch-Power!
-src/items.lua:6199		+15 Fish!	+15 Fische!
-src/items.lua:6204		Fish Offering	Fisch-Angebot
-src/items.lua:6205		-10 §, -5% difficulty	-10 §, -5% Schwierigkeit
-src/items.lua:6214		Need 10 fish!	Braucht 10 Fische!
-src/items.lua:6221		-5% difficulty!	-5% Schwierigkeit!
-src/items.lua:6226		Option Call	Kaufoption
-src/items.lua:6236		Need 20 fish!	Braucht 20 Fische!
-src/items.lua:6252		Pump	Pump
-src/items.lua:6253		+10 § price at the next market	+10 §-Preis beim nächsten Markt
-src/items.lua:6263		Price pumped!	Preis gepumpt!
-src/items.lua:6268		Dump	Dump
-src/items.lua:6269		-10 § price at the next market	-10 §-Preis beim nächsten Markt
-src/items.lua:6279		Price dumped!	Preis gedumpt!
-src/items.lua:6286		Roe	Rogen
-src/items.lua:6287		+3 § at the start of each level	+3 § am Anfang jedes Levels
-src/items.lua:6308		Whale Oil	Waltran
-src/items.lua:6309		+1 Points per § on score	+1 Punkt pro § bei Wertung
-src/items.lua:6323		Carp Aspic	Karpfen In Aspik
-src/items.lua:6324		+1 Mult per 5 § spent this level	+1 Multi pro 5 § die in diesem Level ausgegeben wurden
-src/items.lua:6332		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT} Multi, bekommt +1 Multi pro 5 § die in diesem Level ausgegeben wurden
-src/items.lua:6355		Piranha	Piranha
-src/items.lua:6356		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5 Multi.\nFrisst 10 § am Anfang jedes Levels.\nHast du nicht genug §, frisst er stattdessen einen Würfel.
-src/items.lua:6377		Ate a die!	Würfel gefressen!
-src/items.lua:6379		Hungry!	Hungrig!
-src/items.lua:6389		Barnacle	Seepocke
-src/items.lua:6390		+1 § per 10 § held at the start of each level	+1 § pro 10 § am Anfang jedes Levels
-src/items.lua:6413		Ball Gag	Ballknebel
-src/items.lua:6414		Dice pip becomes 1	Würfelauge wird 1
-src/items.lua:6432		Peanut	Erdnuss
-src/items.lua:6433		Dice pip becomes 2	Würfelauge wird 2
-src/items.lua:6451		Wood Sorrel	Sauerklee
-src/items.lua:6452		Dice pip becomes 3	Würfelauge wird 3
-src/items.lua:6470		Picture Frame	Bilderrahmen
-src/items.lua:6471		Dice pip becomes 4	Würfelauge wird 4
-src/items.lua:6489		Paper Star	Papierstern
-src/items.lua:6490		Dice pip becomes 5	Würfelauge wird 5
-src/items.lua:6508		Honeycomb	Bienenwabe
-src/items.lua:6509		Dice pip becomes 6	Würfelauge wird 6
-src/items.lua:6528		Scrambled Eggs	Rührei
-src/items.lua:6529		Dice pip becomes ???	Würfelauge wird ???
-src/items.lua:6556		Maths Test	Mathetest
-src/items.lua:6559		Spawn 0-6 random numeracy foods	Erzeugt 0-6 zufällige Rechnen-Snacks
-src/items.lua:6589		Result: $grade / $total	Ergebnis: $grade / $total
-src/items.lua:6600		Clown Shoes	Clown-Schuhe
-src/items.lua:6603		Nudge all dice either -1 or +3 pips	Kippt alle Würfel entweder -1 oder +3 Augen
-src/items.lua:6612 (+1 others)		roll dice first	keine geworfenen würfel
-src/items.lua:6630		Bamboozle	Austricksen
-src/items.lua:6633		Nudge all dice individually between +0 and +2 pips.	Kippt jeden Würfel einzeln von +0 bis +2 Augen
+src/items.lua:1310		not rolled?	
+src/items.lua:1323		Bonus Puke	Bonus-Kotze
+src/items.lua:1343		Mult Puke	Multi-Kotze
+src/items.lua:1358		Mult Side Added	Multi-Seite Hinzugefügt
+src/items.lua:1363		Debust Puke	Debust-Kotze
+src/items.lua:1383		Pig Puke	Schweine-Kotze
+src/items.lua:1403		Power Puke	Power-Kotze
+src/items.lua:1424		Stuck Puke	Klebrige Kotze
+src/items.lua:1425		Add 1 Stuck side	Fügt 1 Klebrige Seite hinzu
+src/items.lua:1439		Stuck Side Added	Klebrige Seite Hinzugefügt
+src/items.lua:1444		Money Puke	Geld-Kotze
+src/items.lua:1459		Golden Side Added	Goldene Seite Hinzugefügt
+src/items.lua:1464		Skip Puke	Skip-Kotze
+src/items.lua:1484		Mirror Puke	Spiegel-Kotze
+src/items.lua:1485		Add 1 Mirror side	Fügt 1 Spiegel-Seite hinzu
+src/items.lua:1499		Mirror Side Added	Spiegel-Seite Hinzugefügt
+src/items.lua:1504		Cracked Puke	Brüchige Kotze
+src/items.lua:1505		Add 1 Cracked side	Fügt 1 Brüchige Seite hinzu
+src/items.lua:1519 (+2 others)		Cracked Side Added	Brüchige Seite Hinzugefügt
+src/items.lua:1524		Hardy Puke	Zähe Kotze
+src/items.lua:1525		Add 1 Hardy side	Fügt 1 Zähe Seite hinzu
+src/items.lua:1539		Hardy Side Added	Zähe Seite Hinzugefügt
+src/items.lua:1544		Doom Puke	Unheil-Kotze
+src/items.lua:1545		Add 1 Doom side	Fügt 1 Unheil-Seite hinzu
+src/items.lua:1559 (+2 others)		Doom Side Added	Unheil-Seite Hinzugefügt
+src/items.lua:1564		Bust Puke	Bust-Kotze
+src/items.lua:1565		Add 1 Bust side	Fügt 1 Bust-Seite hinzu
+src/items.lua:1579 (+2 others)		Bust Side Added	Bust-Seite Hinzugefügt
+src/items.lua:1584		Finger	Finger
+src/items.lua:1585		Puke a special effect out	Kotzt einen Seiten-Effekt aus
+src/items.lua:1609		Emetique (TM)	Emetique (TM)
+src/items.lua:1610		Puke all special effects out	Kotzt alle Seiten-Effekte aus
+src/items.lua:1650		Pig Run	Schweinelauf
+src/items.lua:1653		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	Schweine-Seiten werten\n+${dynamic} Punkte, +5 pro Schwein, das diesen Zug neu geworfen wurde
+src/items.lua:1677		pig bonus +${amount}!	schweine-bonus +${amount}!
+src/items.lua:1682		Thurible	Thuribulum
+src/items.lua:1685		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic} Multi, bekommt +1 Multi jedes Mal, wenn ein Würfel zerstört wird
+src/items.lua:1699 (+1 others)		+1 mult	+1 multi
+src/items.lua:1712		Aging Baby	Alterndes Baby
+src/items.lua:1715		+${dynamic} Points, loses 10 each time it activates	+${dynamic} Punkte, -10 Punkte bei jeder Aktivierung
+src/items.lua:1738		Growing Baby	Wachsendes Baby
+src/items.lua:1741		+${dynamic} Points, gains +1 for each die rolled	+${dynamic} Punkte, wächst +1 für jeden geworfenen Würfel
+src/items.lua:1757		+${amount} pts!	+${amount} pkt!
+src/items.lua:1768		Bleeding Baby	Blutendes Baby
+src/items.lua:1771		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	+${dynamic} Multi, bekommt +1 Multi bei jedem Bust. Setzt sich bei Wipe zurück.
+src/items.lua:1801		Grudge Baby	Groll Baby
+src/items.lua:1804		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic} Multi, -1 Multi jedes Mal, wenn die Bank benutzt wird
+src/items.lua:1820		-1 mult	-1 multi
+src/items.lua:1832		Glass Gecko	Glas-Gecko
+src/items.lua:1833		+10 Mult, destroyed on Bust	+10 Multi, zerspringt bei Bust
+src/items.lua:1850		Belly	Bäuchlein
+src/items.lua:1853		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic} Multi, +0,1 Multi jedes Mal, wenn ein Snack gegessen wird
+src/items.lua:1868		+0.1 mult	+0,1 multi
+src/items.lua:1886		Worm	Wurm
+src/items.lua:1889		+2 Mult	+2 Multi
+src/items.lua:1900		Mahjong Tile	Mahjong-Stein
+src/items.lua:1903		+4 Mult	+4 Multi
+src/items.lua:1915		Clam	Muschel
+src/items.lua:1918		+50 Points	+50 Punkte
+src/items.lua:1930		CD	CD
+src/items.lua:1933		+10 Mult, -2 Mult for each die scored	+10 Multi, -2 Multi für jeden gewerteten Würfel
+src/items.lua:1950		Papa	Papa
+src/items.lua:1953		+1 Mult per die scored	+1 Multi pro gewertetem Würfel
+src/items.lua:1969		Powered Claw	Kraftklaue
+src/items.lua:1972		+5 Mult, uses 1 Power	+5 Multi,\nverbraucht 1 Power
+src/items.lua:1987		POY SIAN	POY SIAN
+src/items.lua:1990		+40 Points for each unrolled 4	+40 Punkte beim Wurf für jede bereits liegende 4
+src/items.lua:2008		Hold The Ones	Augenzähler
+src/items.lua:2011		+1 Mult for each unrolled 1	+1 Multi beim Wurf für jede bereits liegende 1
+src/items.lua:2032		Zero Bust Turbo	Null-Bust-Turbo
+src/items.lua:2035		Banking with no Busts starts next turn with 10 Momentum	Eine Bank-Einzahlung ohne Busts startet den nächsten Zug mit 10 Momentum
+src/items.lua:2050		10 momentum!	10 momentum!
+src/items.lua:2057		Mushieltador	Brauner Schildling
+src/items.lua:2060		Gain a Bust Shield when banking if your last combo was any Straight	Bekomme ein Bust-Schild bei Bank-Einzahlung, wenn deine letzte Combo irgendeine Straße war
+src/items.lua:2086		Survival Instinct	Überlebensinstinkt
+src/items.lua:2089		x2 Mult on 1 turn left	x2 Multi, wenn nur noch 1 Zug übrig ist
+src/items.lua:2120		Mandarin Peel	Mandarinenschale
+src/items.lua:2123		+5 Mult for your first scored combo each turn	+5 Multi für die erste Combo, die in jedem Zug gewertet wird
+src/items.lua:2144		Octopus Ting	Oktopus-Ding
+src/items.lua:2147		x3 Mult for your first scored combo each level	x3 Multi für die erste Combo, die in jedem Level gewertet wird
+src/items.lua:2172		Four Legged Star	Vierbeiniger Stern
+src/items.lua:2175		+300 Points for a combo containing Four Of A Kind	+300 Punkte für eine Combo, die einen Viererpasch beinhaltet
+src/items.lua:2194		Minnesota Fats	Minnesota Fats
+src/items.lua:2197		+200 Points for any Straight	+200 Punkte für jegliche Straße
+src/items.lua:2210		Bimber	Bimber
+src/items.lua:2213		+200 Points for a Full House	+200 Punkte für ein Full House
+src/items.lua:2227		Kind Berry Three	Dreibeerstrauch
+src/items.lua:2230		+200 Points for Three Of A Kind	+200 Punkte für einen Dreierpasch
+src/items.lua:2244		Two Pair Cat	Zwei-Paar-Katze
+src/items.lua:2247		+200 Points for a combo containing Two Pair	+200 Punkte für eine Combo, die zwei Paare beinhaltet
+src/items.lua:2261		Just A Pair	Nur Ein Paar
+src/items.lua:2264		+100 Points for a Pair	+100 Punkte für ein Paar
+src/items.lua:2282		Fifteen Sum	Fünfzehnäuger
+src/items.lua:2285		x3 Mult if the scored dice sum to 15	x3 Multi, wenn die gewerteten Würfel in Summe 15 Augen zeigen
+src/items.lua:2305		Sumush	Summenpilz
+src/items.lua:2308		x2 Mult if the scored dice sum to 10	x2 Multi, wenn die gewerteten Würfel in Summe 10 Augen zeigen
+src/items.lua:2327		Lil' Choy	Kleiner Choy
+src/items.lua:2330		x2 Mult when scoring 3 or fewer dice	x2 Multi, wenn 3 oder weniger Würfel gewertet werden
+src/items.lua:2348		Toad Hut	Kröten-Häuschen
+src/items.lua:2351		x2 Mult for a combo containing Four Of A Kind	x2 Multi für eine Combo, die einen Viererpasch beinhaltet
+src/items.lua:2373		Pink Top	Pinkhut
+src/items.lua:2376		x2 Mult for any Straight	x2 Multi für jegliche Straße
+src/items.lua:2391		Absinthe	Absinth
+src/items.lua:2394		x2 Mult for a Full House	x2 Multi für ein Full House
+src/items.lua:2409		Three Legged Pirate	Dreibeiniger Pirat
+src/items.lua:2412		x2 Mult for Three Of A Kind	x2 Multi für einen Dreierpasch
+src/items.lua:2428		Two Pair Fat Cat	Zwei-Paar-Fette-Katze
+src/items.lua:2431		x1.5 Mult for a combo containing Two Pair	x1,5 Multi für eine Combo, die zwei Paare beinhaltet
+src/items.lua:2447		Pair Mult Dog	Paar-Multi-Hund
+src/items.lua:2450		x1.5 Mult for Pair, Two Pair and Three Pair	x1,5 Multi für Paar, Zwei Paare und Drei Paare
+src/items.lua:2467		Poppy	Mohnblume
+src/items.lua:2470		x2 Mult for a combo containing three 6s	x2 Multi für eine Combo, die drei 6en beinhaltet
+src/items.lua:2486		Sunnies	Sonnenbrille
+src/items.lua:2489		+0.5x Mult for each scored 2	+0,5x Multi pro gewerteter 2
+src/items.lua:2507		Cactus	Kaktus
+src/items.lua:2510		+0.5x Mult per scored die	+0,5x Multi pro gewertetem Würfel
+src/items.lua:2528		Yolk	Eidotter
+src/items.lua:2531		Flipping a single coin +5 Mult	+5 Multi, wenn eine einzelne Münze geworfen wird
+src/items.lua:2547		Lucky Leaf	Glücksblatt
+src/items.lua:2550		x2 Mult if a coin is scored	x2 Multi, wenn eine Münze gewertet wird
+src/items.lua:2567		Soy Fish	Soja-Fisch
+src/items.lua:2570		+1 Mult per scored coin	+1 Multi pro gewerteter Münze
+src/items.lua:2581 (+1 others)		+${amount} mult	+${amount} multi
+src/items.lua:2588		Sardine	Sardine
+src/items.lua:2591		+50 Points per scored coin	+50 Punkte pro gewerteter Münze
+src/items.lua:2602		+${amount} pts	+${amount} pkt
+src/items.lua:2611		Snake Hold	Ouroboros
+src/items.lua:2614		Snake Eyes hold score	Die Wertung eines 1er-Paars wird zurückgehalten
+src/items.lua:2631		The Mask	Die Maske
+src/items.lua:2634		Combos with 6s hold score	Combos mit 6en halten die Wertung zurück
+src/items.lua:2652		Black Eye	Das Schwarze Auge
+src/items.lua:2655		Spawn a Black Eyed Pea on Bust	Erzeugt eine Schwarzaugebohne, wenn ein Bust geworfen wird
+src/items.lua:2663		Pea!	Bohne!
+src/items.lua:2669		Pain Tolerance	Schmerztoleranz
+src/items.lua:2672		+1 Mult on Bust	+1 Multi, wenn ein Bust geworfen wird
+src/items.lua:2680		+1 Mult	+1 Multi
+src/items.lua:2686		Masochist Rock	Masochistenstein
+src/items.lua:2689		x2 Mult on Bust	x2 Multi, wenn ein Bust geworfen wird
+src/items.lua:2698		x2 Mult	x2 Multi
+src/items.lua:2704		Palosanto	Palo Santo
+src/items.lua:2707		If Mult is over 10: +5 Mult	+5 Multi, wenn Multi über 10 ist
+src/items.lua:2720		Chestnut	Kastanie
+src/items.lua:2723		+50 Points when any item triggers	+50 Punkte, wenn ein anderes Item triggert
+src/items.lua:2736		Dolphin	Delphin
+src/items.lua:2739		Spawns a random snack each level	Erzeugt jedes Level einen zufälligen Snack
+src/items.lua:2763 (+1 others)		Snack!	Snack!
+src/items.lua:2769		Lemonade Stand	Limonadenstand
+src/items.lua:2772		Spawns a citrus slice each turn	Erzeugt jedes Level eine Zitrusscheibe
+src/items.lua:2789		Crowd Pleaser	Publikumshit
+src/items.lua:2792		+50 Points per trinket on board	+50 Punkte pro Glücksbringer im Spiel
+src/items.lua:2809		Double Down	Draufgänger
+src/items.lua:2812		Flipping a single coin x2 Mult	x2 Multi, wenn eine einzelne Münze geworfen wird
+src/items.lua:2837		Just An Anxious Guy	Angsthase
+src/items.lua:2840		+4 Mult for Four Of A Kind	+4 Multi für einen Viererpasch
+src/items.lua:2854		Double Three Blibber	Doppeldrei Blibber
+src/items.lua:2857		+3 Mult for Three Of A Kind	+3 Multi für einen Dreierpasch
+src/items.lua:2870		Two Pair Mult Cat	Zwei-Paar-Multi-Katze
+src/items.lua:2873		+4 Mult for Two Pair	+4 Multi für Zwei Paare
+src/items.lua:2886		Pair Cat	Paarkatze
+src/items.lua:2889		+2 Mult for Pair, Two Pair and Three Pair	+2 Multi für Paar, Zwei Paare und Drei Paare
+src/items.lua:2906		Threes Gobber	Dreiäugiger Gobber
+src/items.lua:2909		+100 Points for a combo containing Three Of A Kind	+100 Punkte für eine Combo, die einen Dreierpasch beinhaltet
+src/items.lua:2942		Gay Moth	Queere Motte
+src/items.lua:2945		+60 Points for rerolling a 6	+60 Punkte, wenn eine 6 neu geworfen wird
+src/items.lua:2964		Mini Goob	Mini Goob
+src/items.lua:2967		+0.1 Mult per die rolled	+0,1 Multi pro geworfenem Würfel
+src/items.lua:2982		Faster	Schneller
+src/items.lua:2985		+1 Momentum	+1 Momentum
+src/items.lua:2993 (+1 others)		+1 momentum	+1 momentum
+src/items.lua:2998		Spite	Bosheit
+src/items.lua:3001		On Bust, gain +1 Momentum	+1 Momentum, wenn ein Bust geworfen wird
+src/items.lua:3016		Shortbread Biscuit	Butterkeks
+src/items.lua:3019		+100 Points for rolling a single die	+100 Punkte, wenn ein einzelner Würfel geworfen wird
+src/items.lua:3077		Banksia	Banksie
+src/items.lua:3080		Rerolling a Pair recharges Power	Power lädt auf, wenn ein Paar neu geworfen wird
+src/items.lua:3092 (+4 others)		Power Recharged	Power Aufgeladen
+src/items.lua:3099		Lycheye	Litschauge
+src/items.lua:3100		Two Pair recharges Power	Power lädt auf, wenn eine 'Zwei Paare'-Combo gewertet wird
+src/items.lua:3119		Bump Jug	Bump Jug
+src/items.lua:3122		Scoring a Full House recharges Power	Power lädt auf, wenn ein Full House gewertet wird
+src/items.lua:3139		Full Send	Volle Kraft Voraus
+src/items.lua:3142		Rolling 5 or more dice recharges Power	Power lädt auf, wenn 5 oder mehr Würfel geworfen werden
+src/items.lua:3159		God Give Me Strength	Gott Gib Mir Kraft
+src/items.lua:3162		Rolling a single die recharges Power	Power lädt auf, wenn ein einzelner Würfel geworfen wird
+src/items.lua:3183		High Roller	Hochwurf
+src/items.lua:3186		+1 Mult for each 6 scored	+1 Multi für jede\ngewertete 6
+src/items.lua:3201		Low Ball	Flachwurf
+src/items.lua:3204		x2 Mult if all scored dice are 3 or under	x2 Multi, wenn alle gewerteten Würfel 3 oder niedriger sind
+src/items.lua:3227		Even Now	Gerade Jetzt
+src/items.lua:3230		+50 Points per scored even die	+50 Punkte pro gewertetem Würfel mit gerader Augenzahl
+src/items.lua:3247		Flesh Ring	Fleischring
+src/items.lua:3250		+1 Mult per scored odd die	+1 Multi pro gewertetem Würfel mit ungerader Augenzahl
+src/items.lua:3266		Goldfish	Goldfisch
+src/items.lua:3269		+2 Mult for each scored 5	+2 Multi für jede gewertete 5
+src/items.lua:3284		Antler	Geweih
+src/items.lua:3287		+2 Mult for each scored 2	+2 Multi für jede gewertete 2
+src/items.lua:3302		Evil Eye	Der Böse Blick
+src/items.lua:3305		+1 Mult for each scored 1	+1 Multi für jede gewertete 1
+src/items.lua:3320		Lil Buddy	Kleiner Kumpel
+src/items.lua:3323		+60 Points for each scored 6	+60 Punkte für jede gewertete 6
+src/items.lua:3338		Eagle's Claw	Adlerklaue
+src/items.lua:3341		+100 Points for each scored 1	+100 Punkte für jede gewertete 1
+src/items.lua:3356		Fast Glasses	Schnelle Brille
+src/items.lua:3359		+100 Points for each scored 2	+100 Punkte für jede gewertete 2
+src/items.lua:3374		Shard	Splitter
+src/items.lua:3377		+1 Mult for each scored 3	+1 Multi für jede gewertete 3
+src/items.lua:3392		Shrimp	Garnele
+src/items.lua:3395		+40 Points for each scored 4	+40 Punkte für jede gewertete 4
+src/items.lua:3433		Stuck Bonus	Klebrig-Bonus
+src/items.lua:3436		Each Stuck side scored gives +100 Points	+100 Punkte für jede gewertete Klebrige Seite
+src/items.lua:3455		Bonus Bonus	Bonus-Bonus
+src/items.lua:3458		Each Bonus side scored gives +100 Points	+100 Punkte für jede gewertete Bonus-Seite
+src/items.lua:3477		Power Bonus	Power-Bonus
+src/items.lua:3480		Each Power side scored gives +100 Points	+100 Punkte für jede gewertete Power-Seite
+src/items.lua:3523		Stuck Mult	Klebrig-Multi
+src/items.lua:3526		Each Stuck side scored gives +4 Mult	+4 Multi für jede gewertete Klebrige Seite
+src/items.lua:3545		Bonus Mult	Bonus-Multi
+src/items.lua:3548		Each Bonus side scored gives +3 Mult	+3 Multi für jede gewertete Bonus-Seite
+src/items.lua:3566		Power Mult	Power-Multi
+src/items.lua:3569		Each Power side scored gives +2 Mult	+2 Multi für jede gewertete Power-Seite
+src/items.lua:3606		Rowan	Eberesche
+src/items.lua:3609		+5 Mult if the combo contains at least three 1s	+5 Multi für eine Combo, die mindestens drei 1en beinhaltet
+src/items.lua:3733		House Stamp	Haus-Briefmarke
+src/items.lua:3736		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	Einen Dreierpasch neu zu werfen verbessert Full House für den Run. Verblasst nach Benutzung.
+src/items.lua:3751 (+1 others)		Faded	Verblasst
+src/items.lua:3765		Full House Upgraded	Full House Verbessert
+src/items.lua:3773		Stamp	Briefmarke
+src/items.lua:3776		Rerolling a combo upgrades it permanently. Fades with use.	Eine Combo neu zu werfen verbessert sie für den Run. Verblasst nach Benutzung.
+src/items.lua:3780		On Roll	Bei Wurf
+src/items.lua:3808		${combo} Upgraded	${combo} Verbessert
+src/items.lua:3821		Gouda	Gouda
+src/items.lua:3824		Rerolling a Three Of A Kind gives 2¥	+2¥, wenn ein Dreierpasch neu geworfen wird
+src/items.lua:3846		Pearl	Perle
+src/items.lua:3849		+1¥ for every two scored 1s	+1¥ je zwei gemeinsam gewerteten 1en
+src/items.lua:3872		Queen's Jug	Königinnenkrug
+src/items.lua:3875		+1¥ for a Full House	+1¥ für ein Full House
+src/items.lua:3892		Star Biscuit	Sternkeks
+src/items.lua:3895		Rolling 2+ dice while at 1 Bust gives 2¥	+2¥, wenn nur 1 Bust übrig ist und 2 oder mehr Würfel geworfen werden
+src/items.lua:3920		Overtime Star	Überstunden-Stern
+src/items.lua:3923		Gain a Bust Shield for scoring Star Bonanza	Bekomme ein Bust-Schild bei Wertung einer Sternenbonanza
+src/items.lua:3936		Already shielded	Schild bereits aktiv
+src/items.lua:3943		Trotter	Spitzbein
+src/items.lua:3946		Pig Points x2	Schweine-Punkte x2
+src/items.lua:3961		Piglet	Schweinchen
+src/items.lua:3964		+3 Mult for rerolling 3 or more Pig sides	+3 Multi, wenn 3 oder mehr Schweine-Seiten neu geworfen werden
+src/items.lua:3983		Chew Toy	Schweineohr
+src/items.lua:3986		1 in 6 chance to spawn a coin when rerolling a Pig side	1 zu 6 Chance, eine Münze zu erzeugen, wenn eine Schweine-Seite neu geworfen wird
+src/items.lua:4041		Paw	Pfote
+src/items.lua:4044		Rolling a single die adds +2 Mult	+2 Multi, wenn ein einzelner Würfel neu geworfen wird
+src/items.lua:4057		Incel	Incel
+src/items.lua:4060		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	+100 Punkte und +1 Multi, wenn eine Combo, die ein Paar beinhaltet, neu geworfen wird
+src/items.lua:4090		Scoring a Full House spawns a ghost die	Erzeugt einen Geisterwürfel, wenn ein Full House gewertet wird
+src/items.lua:4104 (+5 others)		Ghost!	Geist!
+src/items.lua:4110		Ghostanza	Geistanza
+src/items.lua:4113		Scoring a Star Bonanza spawns 4 ghost dice	Erzeugt 4 Geisterwürfel, wenn eine Stern-Bonanza gewertet wird
+src/items.lua:4133		Ghost Biscuit	Gruselkeks
+src/items.lua:4136		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	Erzeugt einen Geisterwürfel, wenn ein einzelner Würfel geworfen wird und auf 5 oder 6 landet
+src/items.lua:4156		Coin Biscuit	Münzkeks
+src/items.lua:4159		Roll exactly 1 die - if it's a 2, +1¥	+1¥, wenn ein einzelner Würfel geworfen wird und auf 2 landet
+src/items.lua:4180		Mult Biscuit	Multikeks
+src/items.lua:4183		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	+1 Multi, wenn ein einzelner Würfel geworfen wird und auf 3 oder 4 landet
+src/items.lua:4201		Flask Of Ghost	Geisterflasche
+src/items.lua:4204		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	Erzeugt 2 Geisterwürfel, wenn eine Combo, die einen Dreierpasch beinhaltet, neu geworfen wird
+src/items.lua:4226		Bone	Knochen
+src/items.lua:4229		Combos containing a ghost die score +100 Points	+100 Punkte für eine Combo, die einen Geisterwürfel beinhaltet
+src/items.lua:4247		Razor	Rasierklinge
+src/items.lua:4250		1 in 3 chance to spawn a ghost die on Bust	1 zu 3 Chance, einen Geisterwürfel zu erstellen, wenn ein Bust geworfen wird
+src/items.lua:4273		Scared Straight	Geistersträßler
+src/items.lua:4276		Scoring a Straight spawns a ghost die	Erzeugt einen Geisterwürfel, wenn eine Straße gewertet wird
+src/items.lua:4299		Cell	Zelle
+src/items.lua:4302		Start each turn with a Bust Shield	Beginne jeden Zug mit einem Bust-Schild
+src/items.lua:4313		shield!	schild!
+src/items.lua:4322		Jade Bracelet	Jade-Reif
+src/items.lua:4325		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	3 zu 4 Chance, einen Instant Wipe zu blockieren.\nNoch ${dynamic} mal.
+src/items.lua:4348		Shattered!	Zerbrochen!
+src/items.lua:4363		Four Cell	Viererzelle
+src/items.lua:4366		If you would bust, each unrolled 4 gives a 20% chance to cancel it	Jede bereits liegende 4 hat eine 20% Chance, einen Bust zu verhindern
+src/items.lua:4393		Candle	Kerze
+src/items.lua:4394		1 in 2 chance to turn an instant wipe into a single Bust	1 zu 2 Chance, einen Instant Wipe in einen einzelnen Bust zu verwandeln
+src/items.lua:4405		oof	uff
+src/items.lua:4417		Reduced!	Reduziert!
+src/items.lua:4429		Anis Star	Sternanis
+src/items.lua:4432		Bust Limit +1	+1 Bust-Limit
+src/items.lua:4506		Soft Wipes	Wipe-Wächter
+src/items.lua:4509		Wiping doesn't clear dice or score	Würfel und Punktzahl werden bei Wipe nicht zurückgesetzt
+src/items.lua:4528		Taro Jelly	Taro-Gelee
+src/items.lua:4531		Scoring 5s flips them to 6s	5en kippen nach Wertung auf 6
+src/items.lua:4545		Osmanthus Jelly	Osmanthus-Gelee
+src/items.lua:4548		Scoring 1s flips them to 3s	1en kippen nach Wertung auf 3
+src/items.lua:4564		Sludge Jelly	Schleim-Gelee
+src/items.lua:4567		2s always reroll into 3s	2en landen bei einem Neuwurf immer auf 3
+src/items.lua:4592		Bubblegum Jelly	Kaugummi-Gelee
+src/items.lua:4595		3s always reroll into 5s	3en landen bei einem Neuwurf immer auf 5
+src/items.lua:4620		Flip Flop	Flip-Flop-Gelee
+src/items.lua:4624		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	Ungerade Würfel landen bei einem Neuwurf immer auf einer geraden Seite, und andersherum
+src/items.lua:4652		Second Chance Jelly	Zweite-Chance-Gelee
+src/items.lua:4656		1s can't reroll into 1s\nDoesn't affect coins.	1en landen bei einem Neuwurf nie auf 1
+src/items.lua:4684		Knucklebone	Knöchel
+src/items.lua:4687		+1 Bust Limit, -1 Turn Limit 	+1 Bust-Limit, -1 Zug-Limit
+src/items.lua:4710		Turn Plus Bust Minus	Urne
+src/items.lua:4713		-1 Bust Limit, +1 Turn Limit 	-1 Bust-Limit, +1 Zug-Limit
+src/items.lua:4736		Loopongo	Kreisverkehrer
+src/items.lua:4739		Straights can loop	Straßen verlaufen in einer Schleife
+src/items.lua:4777		Lotus Loan	Kreditlotus
+src/items.lua:4780		Free money?	Kostenloses Geld?
+src/items.lua:4847 (+2 others)		Even Bad	Schlechte Gerade
+src/items.lua:4848		-50 Points per scored even die	-50 Punkte pro gewertetem Würfel mit gerader Augenzahl
+src/items.lua:4867 (+2 others)		Odd Bad	Schlechte Ungerade
+src/items.lua:4868		-1 Mult per scored odd die	-1 Multi pro gewertetem Würfel mit ungerader Augenzahl
+src/items.lua:4887		-150 Points per scored even die	-150 Punkte pro gewertetem Würfel mit gerader Augenzahl
+src/items.lua:4906		-3 Mult per scored odd die	-3 Multi pro gewertetem Würfel mit ungerader Augenzahl
+src/items.lua:4925 (+1 others)		-200 Points per scored even die	-200 Punkte pro gewertetem Würfel mit gerader Augenzahl
+src/items.lua:4944 (+1 others)		-5 Mult per scored odd die	-5 Multi pro gewertetem Würfel mit ungerader Augenzahl
+src/items.lua:4962		Points -100	Punkte -100
+src/items.lua:4963 (+1 others)		-100 Points	-100 Punkte
+src/items.lua:4977		Points -150	Punkte -150
+src/items.lua:4978		-150 Points	-150 Punkte
+src/items.lua:4991		Points -250	Punkte -250
+src/items.lua:4992		-250 Points	-250 Punkte
+src/items.lua:5005		Mult -1	Multi -1
+src/items.lua:5006		-1 Mult	-1 Multi
+src/items.lua:5019		Mult -2	Multi -2
+src/items.lua:5020		-2 Mult	-2 Multi
+src/items.lua:5033		Mult -4	Multi -4
+src/items.lua:5034		-4 Mult	-4 Multi
+src/items.lua:5047		Half Points	Halbe Punkte
+src/items.lua:5048		Halves the Points	Halbiert Punkte
+src/items.lua:5063		Half Mult	Halbe Multi
+src/items.lua:5064		Halves the Mult	Halbiert Multi
+src/items.lua:5079 (+1 others)		Bad Momentum	Schlechtes Momentum
+src/items.lua:5080		Start each turn with -2 Momentum	Jeder Zug startet mit -2 Momentum
+src/items.lua:5090		-2 Momentum	-2 Momentum
+src/items.lua:5096		-1 Momentum on score	-1 Momentum bei Wertung
+src/items.lua:5106		-1 Momentum	-1 Momentum
+src/items.lua:5111		Sore Loser	Schlechter Verlierer
+src/items.lua:5112		Bust resets Momentum	Busts setzen Momentum zurück
+src/items.lua:5128		Two Left Feet	Zwei Linke Füße
+src/items.lua:5129		-100 Points for rolling exactly 2 dice	-100 Punkte, wenn genau zwei Würfel geworfen werden
+src/items.lua:5145		6s and 4s to 1s	6 und 4 zu 1
+src/items.lua:5146		6s and 4s always reroll into 1s	6en und 4en landen bei einem Neuwurf immer auf 1
+src/items.lua:5176		6s to 1s	6 zu 1
+src/items.lua:5177		6s always reroll into 1s	6en landen bei einem Neuwurf immer auf 1
+src/items.lua:5208		Minus Max Bust	Weniger Busts
+src/items.lua:5209		Bust Limit -1	-1 Bust-Limit
+src/items.lua:5226		Turn Down Power Up	Weniger Zug Mehr Power
+src/items.lua:5227		Turn Limit -1, Power Limit +2	-1 Zug-Limit, +2 Power Limit
+src/items.lua:5252 (+1 others)		Cursed Score	Verfluchte Punkte
+src/items.lua:5258 (+1 others)		Feels bad for you	Fühlt sich schlecht an
+src/items.lua:5259		Each time you score, 1 random die takes damage	Bei jeder Wertung nimmt 1 zufälliger Würfel Schaden
+src/items.lua:5276 (+1 others)		cursed!	verflucht!
+src/items.lua:5288		Each time you bank, 5 random dice take damage	Bei jeder Bank-Nutzung nehmen 5 zufällige Würfel Schaden
+src/items.lua:5315		Small Minded	Kleinkariert
+src/items.lua:5316		Combos above 4 dice give no score	Combos mit mehr als 4 Würfeln werten keine Punkte
+src/items.lua:5354		Bad Threes	Schlechte Dreier
+src/items.lua:5355		-3 Mult per scored 3	-3 Multi pro gewerteter 3
+src/items.lua:5372		Bad Fours	Schlechte Vierer
+src/items.lua:5373		-4 Mult per scored 4	-4 Multi pro gewerteter 4
+src/items.lua:5390		Bad Sixes	Schlechte Sechser
+src/items.lua:5391		-6 Mult per scored 6	-6 Multi pro gewerteter 6
+src/items.lua:5409		Pair Aversion	Bindungsangst
+src/items.lua:5410		Combos containing a Pair -3 Mult	-3 Multi für eine Combo, die ein Paar beinhaltet
+src/items.lua:5430		Triple Trouble	Dreiecksdrama
+src/items.lua:5431		Combos containing Three Of A Kind -4 Mult	-4 Multi für eine Combo, die einen Dreierpasch beinhaltet
+src/items.lua:5455		No Four Kind	Vier Verliert
+src/items.lua:5456		Four Of A Kind gives no score	Viererpasche werten keine Punkte
+src/items.lua:5481		Empty House	Leeres Haus
+src/items.lua:5482		Full House gives no score	Full House wertet keine Punkte
+src/items.lua:5508		No Bonanza	Bonanza-Flaute
+src/items.lua:5509		Star Bonanza gives no score	Stern-Bonanza wertet keine Punkte
+src/items.lua:5535		Slippery 6s	Schüchterne Sechser
+src/items.lua:5536		Auto-reroll dice that show a 6	Würfel, die auf 6 landen, werden automatisch neu geworfen
+src/items.lua:5554		Stupid Dice	Blöde Würfel
+src/items.lua:5555		Dice randomly reroll on their own.	Würfel werfen sich zufällig selbst neu
+src/items.lua:5645		Slippery Threes	Schüchterne Dreier
+src/items.lua:5646		Auto-reroll dice that show a 3, score 33 Points for each	Würfel, die auf 3 landen, werden automatisch neu geworfen und geben +33 Punkte
+src/items.lua:5667 (+4 others)		Bad Tooth	Fauler Zahn
+src/items.lua:5668		-3 Mult	-3 Multi
+src/items.lua:5696		Dice Limit -1	-1 Würfel-Limit
+src/items.lua:5757 (+12 others)		Dues	Schulden
+src/items.lua:5758		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf alle Würfel und Münzen neu geworfen werden
+src/items.lua:5779		Rerolled!	Neu geworfen!
+src/items.lua:5785		Rerolls a single random coin.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf eine einzelne Münze neu geworfen wird
+src/items.lua:5807		Coin rerolled!	Münze neu geworfen!
+src/items.lua:5813		All dice roll 1s.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf alle Würfel auf 1 landen
+src/items.lua:5840		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf 4 Schaden auf zufällige Würfel verteilt wird
+src/items.lua:5857 (+1 others)		No dice!	Keine Würfel!
+src/items.lua:5866		Cursed!	Verflucht!
+src/items.lua:5873		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf alle Würfel 1 Schaden nehmen
+src/items.lua:5897		Damaged!	Beschädigt!
+src/items.lua:5903		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf ein Würfel deiner Wahl 2 Schaden nimmt
+src/items.lua:5925 (+4 others)		Select 1 die	Wähle 1 Würfel
+src/items.lua:5935		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf ein Würfel deiner Wahl 1 Bust-Seite bekommt
+src/items.lua:5968 (+2 others)		No free side	Keine freie Seite
+src/items.lua:5979		Destroy the selected die.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf ein Würfel deiner Wahl zerstört wird
+src/items.lua:6011		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf ein Würfel deiner Wahl 1 Brüchige Seite bekommt
+src/items.lua:6055		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	5% Chance, dass bei Würfelwurf ein Würfel deiner Wahl 1 Unheil-Seite bekommt
+src/items.lua:6099		+1 Bust.\n5% chance to activate on dice rolls.	5% Chance, dass du bei Würfelwurf +1 Bust bekommst
+src/items.lua:6115		+1 Bust	+1 Bust
+src/items.lua:6126		+3 Bust.\n5% chance to activate on dice rolls.	5% Chance, dass du bei Würfelwurf +3 Bust bekommst
+src/items.lua:6142		+3 Bust	+3 Bust
+src/items.lua:6153		-1 Turn.\n5% chance to activate on dice rolls.	5% Chance, dass du bei Würfelwurf -1 Zug bekommst
+src/items.lua:6170		-1 Turn	-1 Zug
+src/items.lua:6183		Fish Bucket	Angeleimer
+src/items.lua:6193		No fish power!	Keine Fisch-Power!
+src/items.lua:6203		+15 Fish!	+15 Fische!
+src/items.lua:6208		Fish Offering	Fisch-Angebot
+src/items.lua:6209		-10 §, -5% difficulty	-10 §, -5% Schwierigkeit
+src/items.lua:6218		Need 10 fish!	Braucht 10 Fische!
+src/items.lua:6225		-5% difficulty!	-5% Schwierigkeit!
+src/items.lua:6230		Option Call	Kaufoption
+src/items.lua:6240		Need 20 fish!	Braucht 20 Fische!
+src/items.lua:6256		Pump	Pump
+src/items.lua:6257		+10 § price at the next market	+10 §-Preis beim nächsten Markt
+src/items.lua:6267		Price pumped!	Preis gepumpt!
+src/items.lua:6272		Dump	Dump
+src/items.lua:6273		-10 § price at the next market	-10 §-Preis beim nächsten Markt
+src/items.lua:6283		Price dumped!	Preis gedumpt!
+src/items.lua:6290		Roe	Rogen
+src/items.lua:6291		+3 § at the start of each level	+3 § am Anfang jedes Levels
+src/items.lua:6312		Whale Oil	Waltran
+src/items.lua:6313		+1 Points per § on score	+1 Punkt pro § bei Wertung
+src/items.lua:6327		Carp Aspic	Karpfen In Aspik
+src/items.lua:6328		+1 Mult per 5 § spent this level	+1 Multi pro 5 § die in diesem Level ausgegeben wurden
+src/items.lua:6336		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT} Multi, bekommt +1 Multi pro 5 § die in diesem Level ausgegeben wurden
+src/items.lua:6359		Piranha	Piranha
+src/items.lua:6360		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5 Multi.\nFrisst 10 § am Anfang jedes Levels.\nHast du nicht genug §, frisst er stattdessen einen Würfel.
+src/items.lua:6381		Ate a die!	Würfel gefressen!
+src/items.lua:6383		Hungry!	Hungrig!
+src/items.lua:6393		Barnacle	Seepocke
+src/items.lua:6394		+1 § per 10 § held at the start of each level	+1 § pro 10 § am Anfang jedes Levels
+src/items.lua:6417		Ball Gag	Ballknebel
+src/items.lua:6418		Dice pip becomes 1	Würfelauge wird 1
+src/items.lua:6436		Peanut	Erdnuss
+src/items.lua:6437		Dice pip becomes 2	Würfelauge wird 2
+src/items.lua:6455		Wood Sorrel	Sauerklee
+src/items.lua:6456		Dice pip becomes 3	Würfelauge wird 3
+src/items.lua:6474		Picture Frame	Bilderrahmen
+src/items.lua:6475		Dice pip becomes 4	Würfelauge wird 4
+src/items.lua:6493		Paper Star	Papierstern
+src/items.lua:6494		Dice pip becomes 5	Würfelauge wird 5
+src/items.lua:6512		Honeycomb	Bienenwabe
+src/items.lua:6513		Dice pip becomes 6	Würfelauge wird 6
+src/items.lua:6532		Scrambled Eggs	Rührei
+src/items.lua:6533		Dice pip becomes ???	Würfelauge wird ???
+src/items.lua:6560		Maths Test	Mathetest
+src/items.lua:6563		Spawn 0-6 random numeracy foods	Erzeugt 0-6 zufällige Rechnen-Snacks
+src/items.lua:6593		Result: $grade / $total	Ergebnis: $grade / $total
+src/items.lua:6604		Clown Shoes	Clown-Schuhe
+src/items.lua:6607		Nudge all dice either -1 or +3 pips	Kippt alle Würfel entweder -1 oder +3 Augen
+src/items.lua:6616 (+1 others)		roll dice first	keine geworfenen würfel
+src/items.lua:6634		Bamboozle	Austricksen
+src/items.lua:6637		Nudge all dice individually between +0 and +2 pips.	Kippt jeden Würfel einzeln von +0 bis +2 Augen
 src/keybinds.lua:3 (+2 others)		Roll	Würfeln
 src/keybinds.lua:4 (+2 others)		Score	Werten
 src/keybinds.lua:5 (+1 others)		BANK	BANK
@@ -1412,20 +1413,20 @@ src/states/outside.lua:19		this was a game about waking up	dieses spiel drehte i
 src/states/scoreboard.lua:40		Steam Offline!	Steam ist offline!
 src/states/scoreboard.lua:46		Scoreboards need to be connected to Steam to function! Restarting the game through steam while online should fix this <3\n\n(Press any key to go back)	Scoreboards benötigen eine Verbindung zu Steam, um zu funktionieren!\nEin Neustart über Steam, während du online bist, sollte das Problem beheben <3\n\n(Drücke eine beliebige Taste, um zurück zu gehen)
 src/states/scoreboard.lua:73		Loading Scores...	Lädt Punkte...
-src/states/scoreboard.lua:150		# player	# spieler
-src/states/scoreboard.lua:167		lemme try	lass mich ran
-src/states/scoreboard.lua:236		Your Luck	Dein Glück
-src/states/scoreboard.lua:241		luckier than ${percent}%	glücklicher als ${percent}%
-src/states/scoreboard.lua:249		need more rolls	braucht mehr würfe
-src/states/scoreboard.lua:257		rolls	würfe
-src/states/scoreboard.lua:261		busts	busts
-src/states/scoreboard.lua:265		your bust rate	deine bust-rate
-src/states/scoreboard.lua:269		expected	erwartet
-src/states/scoreboard.lua:273		player average	spieler-durschnitt
-src/states/scoreboard.lua:278		Guts Completion	Sternereien-Fortschritt
-src/states/scoreboard.lua:288		runs played	runs gespielt
-src/states/scoreboard.lua:292		runs won	runs gewonnen
-src/states/scoreboard.lua:296		achievements	erfolge
+src/states/scoreboard.lua:151		# player	# spieler
+src/states/scoreboard.lua:168		lemme try	lass mich ran
+src/states/scoreboard.lua:237		Your Luck	Dein Glück
+src/states/scoreboard.lua:242		luckier than ${percent}%	glücklicher als ${percent}%
+src/states/scoreboard.lua:250		need more rolls	braucht mehr würfe
+src/states/scoreboard.lua:258		rolls	würfe
+src/states/scoreboard.lua:262		busts	busts
+src/states/scoreboard.lua:266		your bust rate	deine bust-rate
+src/states/scoreboard.lua:270		expected	erwartet
+src/states/scoreboard.lua:274		player average	spieler-durschnitt
+src/states/scoreboard.lua:279		Guts Completion	Sternereien-Fortschritt
+src/states/scoreboard.lua:289		runs played	runs gespielt
+src/states/scoreboard.lua:293		runs won	runs gewonnen
+src/states/scoreboard.lua:297		achievements	erfolge
 src/states/tax_audit.lua:43		--  TAX AUDIT  --	-- STEUERPRÜFUNG --
 src/states/tax_audit.lua:79		You haven't paid your debt.\nPay ${debt} § or bribe your way out.	Du hast unbezahlte Schulden.\nBezahle ${debt} § oder versuche es mit Schmiergeld.
 src/states/tax_audit.lua:102		Pay ${debt} §	Bezahle ${debt} §
@@ -1493,7 +1494,7 @@ src/sync_scoreboards.lua:115		The End Any%	Das Ende Any%
 src/sync_scoreboards.lua:120		runs	runs
 src/sync_scoreboards.lua:144		luck	Glück
 src/sync_scoreboards.lua:183		999. you	999. du
-src/sync_scoreboards.lua:206 (+1 others)	dialogue	you	du
+src/sync_scoreboards.lua:215 (+1 others)	dialogue	you	du
 src/ui/character_body.lua:306 (+2 others)	ui	LOCKED	GESPERRT
 src/ui/combination_table.lua:34 (+1 others)	ui	flush	flush
 src/ui/combination_table.lua:51	ui	Combinations	Kombinationen
@@ -1506,22 +1507,22 @@ src/ui/game_setup_options.lua:28	ui	hard wager	schwierige wette
 src/ui/game_setup_options.lua:29	ui	increase difficulty by 3	schwierigkeit um 3 erhöhen
 src/ui/help_screen.lua:18	ui	HELP ME!	HILFE!
 src/ui/help_screen.lua:74	ui	INFO DUMP :)	INFO DUMP :)
-src/ui/help_screen.lua:119	ui	BUST	BUST
-src/ui/help_screen.lua:120	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	Jeder Würfel hat eine rote Bust Seite.\nEinen Bust zu werfen reduziert dein Bust-Meter.\n\nWenn dein Bust-Meter bei 0 ankommt, Wipest du.\nAlle Punkte außerhalb der Bank gehen verloren, und dein Zug endet.
-src/ui/help_screen.lua:123	ui	ALL BUST - INSTANT WIPE	ALLES BUSTS - INSTANT WIPE
-src/ui/help_screen.lua:124	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	Jetzt wird es spannend!\n\nWenn alle Würfel Bust werfen,\nWipest du sofort, unabhängig vom Bust-Meter.\n\nBeispiel: 3 von 3 Würfeln werfen Bust
-src/ui/help_screen.lua:127	ui	BANKING	BANK
-src/ui/help_screen.lua:128	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	Zahle Punkte in die Bank ein um sie zu behalten und dein Bust-Meter aufzufüllen.\nJede Bank-Einzahlung beendet deinen Zug.
-src/ui/help_screen.lua:131	ui	TURN	ZUG
-src/ui/help_screen.lua:132	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	In jedem Level hast du eine begrenzte Anzahl an Zügen.\nZüge enden mit der Bank oder einem Wipe.\nWenn du keine Züge mehr hast, ist das Spiel vorbei.\nDein Bust-Meter und deine Power werden jeden Zug wieder aufgefüllt.
-src/ui/help_screen.lua:137	ui	SCORING	WERTUNG
-src/ui/help_screen.lua:138	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	Wähle Würfel die zusammen eine Combo ergeben und werte sie.\nPunkte x Multi = Wert.\nGrößere Combos werten exponentiell höher.\nWerte mehrere Combos in einem Zug um Momentum aufzubauen, was extra Punkte und Multi gibt.
-src/ui/help_screen.lua:141	ui	TRINKETS, SPELLS & SNACKS	GLÜCKSBRINGER, ZAUBER & SNACKS
-src/ui/help_screen.lua:142	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- Glücksbringer sind passiv, ihre Effekte werden automatisch ausgelöst.\n- Zauber können nur einmal benutzt werden!\n- Snacks zieht man auf geworfene Würfel, um ihre Effekte auszulösen.
-src/ui/help_screen.lua:145	ui	CHARACTER POWER	CHARAKTER POWER
-src/ui/help_screen.lua:146	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	Jeder Charakter hat eine einzigartige Power. Benutze sie um Würfel zu manipulieren, Risiko zu mindern und bessere Combos zu werten.\n\nPower wird jeden Zug, so wie mit Würfel-Effekten und Items wieder aufgefüllt.
-src/ui/help_screen.lua:149	ui	BASIC TACTICS	EINFACHE TAKTIKEN
-src/ui/help_screen.lua:150	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	Je mehr Würfel du wirfst, desto höher die Chance auf einen Bust, aber desto niedriger die Chance auf einen Instant Wipe.\n\nEinzelne Würfel werfen ist mutig! Wirf erstmal deine blanken Würfel. Eine einzelne große Combo ist besser als kleine Paare.
+src/ui/help_screen.lua:118	ui	BUST	BUST
+src/ui/help_screen.lua:119	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	Jeder Würfel hat eine rote Bust Seite.\nEinen Bust zu werfen reduziert dein Bust-Meter.\n\nWenn dein Bust-Meter bei 0 ankommt, Wipest du.\nAlle Punkte außerhalb der Bank gehen verloren, und dein Zug endet.
+src/ui/help_screen.lua:122	ui	ALL BUST - INSTANT WIPE	ALLES BUSTS - INSTANT WIPE
+src/ui/help_screen.lua:123	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	Jetzt wird es spannend!\n\nWenn alle Würfel Bust werfen,\nWipest du sofort, unabhängig vom Bust-Meter.\n\nBeispiel: 3 von 3 Würfeln werfen Bust
+src/ui/help_screen.lua:126	ui	BANKING	BANK
+src/ui/help_screen.lua:127	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	Zahle Punkte in die Bank ein um sie zu behalten und dein Bust-Meter aufzufüllen.\nJede Bank-Einzahlung beendet deinen Zug.
+src/ui/help_screen.lua:130	ui	TURN	ZUG
+src/ui/help_screen.lua:131	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	In jedem Level hast du eine begrenzte Anzahl an Zügen.\nZüge enden mit der Bank oder einem Wipe.\nWenn du keine Züge mehr hast, ist das Spiel vorbei.\nDein Bust-Meter und deine Power werden jeden Zug wieder aufgefüllt.
+src/ui/help_screen.lua:136	ui	SCORING	WERTUNG
+src/ui/help_screen.lua:137	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	Wähle Würfel die zusammen eine Combo ergeben und werte sie.\nPunkte x Multi = Wert.\nGrößere Combos werten exponentiell höher.\nWerte mehrere Combos in einem Zug um Momentum aufzubauen, was extra Punkte und Multi gibt.
+src/ui/help_screen.lua:140	ui	TRINKETS, SPELLS & SNACKS	GLÜCKSBRINGER, ZAUBER & SNACKS
+src/ui/help_screen.lua:141	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- Glücksbringer sind passiv, ihre Effekte werden automatisch ausgelöst.\n- Zauber können nur einmal benutzt werden!\n- Snacks zieht man auf geworfene Würfel, um ihre Effekte auszulösen.
+src/ui/help_screen.lua:144	ui	CHARACTER POWER	CHARAKTER POWER
+src/ui/help_screen.lua:145	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	Jeder Charakter hat eine einzigartige Power. Benutze sie um Würfel zu manipulieren, Risiko zu mindern und bessere Combos zu werten.\n\nPower wird jeden Zug, so wie mit Würfel-Effekten und Items wieder aufgefüllt.
+src/ui/help_screen.lua:148	ui	BASIC TACTICS	EINFACHE TAKTIKEN
+src/ui/help_screen.lua:149	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	Je mehr Würfel du wirfst, desto höher die Chance auf einen Bust, aber desto niedriger die Chance auf einen Instant Wipe.\n\nEinzelne Würfel werfen ist mutig! Wirf erstmal deine blanken Würfel. Eine einzelne große Combo ist besser als kleine Paare.
 src/ui/item_hover.lua:76 (+4 others)	ui	SPELL	ZAUBER
 src/ui/level_map.lua:65	ui	LEVEL MAP	LEVEL KARTE
 src/ui/level_map.lua:165		Level ${level}	Level ${level}

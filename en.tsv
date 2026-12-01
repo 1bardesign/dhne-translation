@@ -99,13 +99,12 @@ src/characters/god.lua:302		you are never getting out of here
 src/characters/god.lua:349		i always believed in you	
 src/characters/guy.lua:2		Guy	
 src/characters/guy.lua:46		Eye Wide Open	
-src/characters/guy.lua:53		Lil Bro	
-src/characters/guy.lua:85	dialogue	Reach level 7 to break free!	
-src/characters/guy.lua:87	dialogue	Reach level 10 to break free!	
-src/characters/guy.lua:115	dialogue	Keep riding?	
-src/characters/guy.lua:117	dialogue	I'll revive you for $cost ¤ and one passive item	
-src/characters/guy.lua:123	dialogue	Live your truth	
-src/characters/guy.lua:136	dialogue	Ride on	
+src/characters/guy.lua:69	dialogue	Reach level 7 to break free!	
+src/characters/guy.lua:71	dialogue	Reach level 10 to break free!	
+src/characters/guy.lua:99	dialogue	Keep riding?	
+src/characters/guy.lua:101	dialogue	I'll revive you for $cost ¤ and one passive item	
+src/characters/guy.lua:107	dialogue	Live your truth	
+src/characters/guy.lua:120	dialogue	Ride on	
 src/characters/hotdog.lua:2		Hot Dawg	
 src/characters/hotdog.lua:53		Jalapeno	
 src/characters/hotdog.lua:95	dialogue	Hungry for more?	
@@ -114,12 +113,13 @@ src/characters/hotdog.lua:103	dialogue	More for me
 src/characters/hotdog.lua:114	dialogue	Chew carefully	
 src/characters/king_fetus.lua:2		King Foetus	
 src/characters/king_fetus.lua:38		Princess	
-src/characters/king_fetus.lua:62	dialogue	Reach level 7 to escape!	
-src/characters/king_fetus.lua:63 (+1 others)	dialogue	goo goo gaa gaa	
-src/characters/king_fetus.lua:65	dialogue	Reach level 10 to escape!	
-src/characters/king_fetus.lua:85	dialogue	go more?	
-src/characters/king_fetus.lua:87	dialogue	revive for $cost ¤ and 1 max bust	
-src/characters/king_fetus.lua:106	dialogue	glob gob	
+src/characters/king_fetus.lua:45		Lil Bro	
+src/characters/king_fetus.lua:78	dialogue	Reach level 7 to escape!	
+src/characters/king_fetus.lua:79 (+1 others)	dialogue	goo goo gaa gaa	
+src/characters/king_fetus.lua:81	dialogue	Reach level 10 to escape!	
+src/characters/king_fetus.lua:101	dialogue	go more?	
+src/characters/king_fetus.lua:103	dialogue	revive for $cost ¤ and 1 max bust	
+src/characters/king_fetus.lua:122	dialogue	glob gob	
 src/characters/liz.lua:2 (+1 others)		Liz	
 src/characters/liz.lua:30		Off Duty	
 src/characters/liz.lua:37		Halo	
@@ -344,8 +344,8 @@ src/entities/die_baby.lua:13		Scores x
 src/entities/dupe_baby.lua:7		Dupe Baby	
 src/entities/dupe_baby.lua:59		Duplicated!	
 src/entities/encounter_timeline.lua:136		Goal Reached	
-src/entities/encounter_timeline.lua:437		GOAL REACHED	
-src/entities/encounter_timeline.lua:438		${to_go} TO GO	
+src/entities/encounter_timeline.lua:443		GOAL REACHED	
+src/entities/encounter_timeline.lua:444		${to_go} TO GO	
 src/entities/eye_baby.lua:7		Eye Baby	
 src/entities/fish_spawner.lua:215		Cool Fish Available	
 src/entities/god_shop.lua:68		CHOOSE	
@@ -625,457 +625,458 @@ src/items.lua:1245		Spawn a ghost clone of this die
 src/items.lua:1290		Cloned!	
 src/items.lua:1295		Eye	
 src/items.lua:1296		Add 1 pip to the shown side	
-src/items.lua:1319		Bonus Puke	
-src/items.lua:1339		Mult Puke	
-src/items.lua:1354		Mult Side Added	
-src/items.lua:1359		Debust Puke	
-src/items.lua:1379		Pig Puke	
-src/items.lua:1399		Power Puke	
-src/items.lua:1420		Stuck Puke	
-src/items.lua:1421		Add 1 Stuck side	
-src/items.lua:1435		Stuck Side Added	
-src/items.lua:1440		Money Puke	
-src/items.lua:1455		Golden Side Added	
-src/items.lua:1460		Skip Puke	
-src/items.lua:1480		Mirror Puke	
-src/items.lua:1481		Add 1 Mirror side	
-src/items.lua:1495		Mirror Side Added	
-src/items.lua:1500		Cracked Puke	
-src/items.lua:1501		Add 1 Cracked side	
-src/items.lua:1515 (+2 others)		Cracked Side Added	
-src/items.lua:1520		Hardy Puke	
-src/items.lua:1521		Add 1 Hardy side	
-src/items.lua:1535		Hardy Side Added	
-src/items.lua:1540		Doom Puke	
-src/items.lua:1541		Add 1 Doom side	
-src/items.lua:1555 (+2 others)		Doom Side Added	
-src/items.lua:1560		Bust Puke	
-src/items.lua:1561		Add 1 Bust side	
-src/items.lua:1575 (+2 others)		Bust Side Added	
-src/items.lua:1580		Finger	
-src/items.lua:1581		Puke a special effect out	
-src/items.lua:1605		Emetique (TM)	
-src/items.lua:1606		Puke all special effects out	
-src/items.lua:1646		Pig Run	
-src/items.lua:1649		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	
-src/items.lua:1673		pig bonus +${amount}!	
-src/items.lua:1678		Thurible	
-src/items.lua:1681		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	
-src/items.lua:1695 (+1 others)		+1 mult	
-src/items.lua:1708		Aging Baby	
-src/items.lua:1711		+${dynamic} Points, loses 10 each time it activates	
-src/items.lua:1734		Growing Baby	
-src/items.lua:1737		+${dynamic} Points, gains +1 for each die rolled	
-src/items.lua:1753		+${amount} pts!	
-src/items.lua:1764		Bleeding Baby	
-src/items.lua:1767		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	
-src/items.lua:1797		Grudge Baby	
-src/items.lua:1800		+${dynamic} Mult, loses 1 Mult each time you bank	
-src/items.lua:1816		-1 mult	
-src/items.lua:1828		Glass Gecko	
-src/items.lua:1829		+10 Mult, destroyed on Bust	
-src/items.lua:1846		Belly	
-src/items.lua:1849		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	
-src/items.lua:1864		+0.1 mult	
-src/items.lua:1882		Worm	
-src/items.lua:1885		+2 Mult	
-src/items.lua:1896		Mahjong Tile	
-src/items.lua:1899		+4 Mult	
-src/items.lua:1911		Clam	
-src/items.lua:1914		+50 Points	
-src/items.lua:1926		CD	
-src/items.lua:1929		+10 Mult, -2 Mult for each die scored	
-src/items.lua:1946		Papa	
-src/items.lua:1949		+1 Mult per die scored	
-src/items.lua:1965		Powered Claw	
-src/items.lua:1968		+5 Mult, uses 1 Power	
-src/items.lua:1983		POY SIAN	
-src/items.lua:1986		+40 Points for each unrolled 4	
-src/items.lua:2004		Hold The Ones	
-src/items.lua:2007		+1 Mult for each unrolled 1	
-src/items.lua:2028		Zero Bust Turbo	
-src/items.lua:2031		Banking with no Busts starts next turn with 10 Momentum	
-src/items.lua:2046		10 momentum!	
-src/items.lua:2053		Mushieltador	
-src/items.lua:2056		Gain a Bust Shield when banking if your last combo was any Straight	
-src/items.lua:2082		Survival Instinct	
-src/items.lua:2085		x2 Mult on 1 turn left	
-src/items.lua:2116		Mandarin Peel	
-src/items.lua:2119		+5 Mult for your first scored combo each turn	
-src/items.lua:2140		Octopus Ting	
-src/items.lua:2143		x3 Mult for your first scored combo each level	
-src/items.lua:2168		Four Legged Star	
-src/items.lua:2171		+300 Points for a combo containing Four Of A Kind	
-src/items.lua:2190		Minnesota Fats	
-src/items.lua:2193		+200 Points for any Straight	
-src/items.lua:2206		Bimber	
-src/items.lua:2209		+200 Points for a Full House	
-src/items.lua:2223		Kind Berry Three	
-src/items.lua:2226		+200 Points for Three Of A Kind	
-src/items.lua:2240		Two Pair Cat	
-src/items.lua:2243		+200 Points for a combo containing Two Pair	
-src/items.lua:2257		Just A Pair	
-src/items.lua:2260		+100 Points for a Pair	
-src/items.lua:2278		Fifteen Sum	
-src/items.lua:2281		x3 Mult if the scored dice sum to 15	
-src/items.lua:2301		Sumush	
-src/items.lua:2304		x2 Mult if the scored dice sum to 10	
-src/items.lua:2323		Lil' Choy	
-src/items.lua:2326		x2 Mult when scoring 3 or fewer dice	
-src/items.lua:2344		Toad Hut	
-src/items.lua:2347		x2 Mult for a combo containing Four Of A Kind	
-src/items.lua:2369		Pink Top	
-src/items.lua:2372		x2 Mult for any Straight	
-src/items.lua:2387		Absinthe	
-src/items.lua:2390		x2 Mult for a Full House	
-src/items.lua:2405		Three Legged Pirate	
-src/items.lua:2408		x2 Mult for Three Of A Kind	
-src/items.lua:2424		Two Pair Fat Cat	
-src/items.lua:2427		x1.5 Mult for a combo containing Two Pair	
-src/items.lua:2443		Pair Mult Dog	
-src/items.lua:2446		x1.5 Mult for Pair, Two Pair and Three Pair	
-src/items.lua:2463		Poppy	
-src/items.lua:2466		x2 Mult for a combo containing three 6s	
-src/items.lua:2482		Sunnies	
-src/items.lua:2485		+0.5x Mult for each scored 2	
-src/items.lua:2503		Cactus	
-src/items.lua:2506		+0.5x Mult per scored die	
-src/items.lua:2524		Yolk	
-src/items.lua:2527		Flipping a single coin +5 Mult	
-src/items.lua:2543		Lucky Leaf	
-src/items.lua:2546		x2 Mult if a coin is scored	
-src/items.lua:2563		Soy Fish	
-src/items.lua:2566		+1 Mult per scored coin	
-src/items.lua:2577 (+1 others)		+${amount} mult	
-src/items.lua:2584		Sardine	
-src/items.lua:2587		+50 Points per scored coin	
-src/items.lua:2598		+${amount} pts	
-src/items.lua:2607		Snake Hold	
-src/items.lua:2610		Snake Eyes hold score	
-src/items.lua:2627		The Mask	
-src/items.lua:2630		Combos with 6s hold score	
-src/items.lua:2648		Black Eye	
-src/items.lua:2651		Spawn a Black Eyed Pea on Bust	
-src/items.lua:2659		Pea!	
-src/items.lua:2665		Pain Tolerance	
-src/items.lua:2668		+1 Mult on Bust	
-src/items.lua:2676		+1 Mult	
-src/items.lua:2682		Masochist Rock	
-src/items.lua:2685		x2 Mult on Bust	
-src/items.lua:2694		x2 Mult	
-src/items.lua:2700		Palosanto	
-src/items.lua:2703		If Mult is over 10: +5 Mult	
-src/items.lua:2716		Chestnut	
-src/items.lua:2719		+50 Points when any item triggers	
-src/items.lua:2732		Dolphin	
-src/items.lua:2735		Spawns a random snack each level	
-src/items.lua:2759 (+1 others)		Snack!	
-src/items.lua:2765		Lemonade Stand	
-src/items.lua:2768		Spawns a citrus slice each turn	
-src/items.lua:2785		Crowd Pleaser	
-src/items.lua:2788		+50 Points per trinket on board	
-src/items.lua:2805		Double Down	
-src/items.lua:2808		Flipping a single coin x2 Mult	
-src/items.lua:2833		Just An Anxious Guy	
-src/items.lua:2836		+4 Mult for Four Of A Kind	
-src/items.lua:2850		Double Three Blibber	
-src/items.lua:2853		+3 Mult for Three Of A Kind	
-src/items.lua:2866		Two Pair Mult Cat	
-src/items.lua:2869		+4 Mult for Two Pair	
-src/items.lua:2882		Pair Cat	
-src/items.lua:2885		+2 Mult for Pair, Two Pair and Three Pair	
-src/items.lua:2902		Threes Gobber	
-src/items.lua:2905		+100 Points for a combo containing Three Of A Kind	
-src/items.lua:2938		Gay Moth	
-src/items.lua:2941		+60 Points for rerolling a 6	
-src/items.lua:2960		Mini Goob	
-src/items.lua:2963		+0.1 Mult per die rolled	
-src/items.lua:2978		Faster	
-src/items.lua:2981		+1 Momentum	
-src/items.lua:2989 (+1 others)		+1 momentum	
-src/items.lua:2994		Spite	
-src/items.lua:2997		On Bust, gain +1 Momentum	
-src/items.lua:3012		Shortbread Biscuit	
-src/items.lua:3015		+100 Points for rolling a single die	
-src/items.lua:3073		Banksia	
-src/items.lua:3076		Rerolling a Pair recharges Power	
-src/items.lua:3088 (+4 others)		Power Recharged	
-src/items.lua:3095		Lycheye	
-src/items.lua:3096		Two Pair recharges Power	
-src/items.lua:3115		Bump Jug	
-src/items.lua:3118		Scoring a Full House recharges Power	
-src/items.lua:3135		Full Send	
-src/items.lua:3138		Rolling 5 or more dice recharges Power	
-src/items.lua:3155		God Give Me Strength	
-src/items.lua:3158		Rolling a single die recharges Power	
-src/items.lua:3179		High Roller	
-src/items.lua:3182		+1 Mult for each 6 scored	
-src/items.lua:3197		Low Ball	
-src/items.lua:3200		x2 Mult if all scored dice are 3 or under	
-src/items.lua:3223		Even Now	
-src/items.lua:3226		+50 Points per scored even die	
-src/items.lua:3243		Flesh Ring	
-src/items.lua:3246		+1 Mult per scored odd die	
-src/items.lua:3262		Goldfish	
-src/items.lua:3265		+2 Mult for each scored 5	
-src/items.lua:3280		Antler	
-src/items.lua:3283		+2 Mult for each scored 2	
-src/items.lua:3298		Evil Eye	
-src/items.lua:3301		+1 Mult for each scored 1	
-src/items.lua:3316		Lil Buddy	
-src/items.lua:3319		+60 Points for each scored 6	
-src/items.lua:3334		Eagle's Claw	
-src/items.lua:3337		+100 Points for each scored 1	
-src/items.lua:3352		Fast Glasses	
-src/items.lua:3355		+100 Points for each scored 2	
-src/items.lua:3370		Shard	
-src/items.lua:3373		+1 Mult for each scored 3	
-src/items.lua:3388		Shrimp	
-src/items.lua:3391		+40 Points for each scored 4	
-src/items.lua:3429		Stuck Bonus	
-src/items.lua:3432		Each Stuck side scored gives +100 Points	
-src/items.lua:3451		Bonus Bonus	
-src/items.lua:3454		Each Bonus side scored gives +100 Points	
-src/items.lua:3473		Power Bonus	
-src/items.lua:3476		Each Power side scored gives +100 Points	
-src/items.lua:3519		Stuck Mult	
-src/items.lua:3522		Each Stuck side scored gives +4 Mult	
-src/items.lua:3541		Bonus Mult	
-src/items.lua:3544		Each Bonus side scored gives +3 Mult	
-src/items.lua:3562		Power Mult	
-src/items.lua:3565		Each Power side scored gives +2 Mult	
-src/items.lua:3602		Rowan	
-src/items.lua:3605		+5 Mult if the combo contains at least three 1s	
-src/items.lua:3729		House Stamp	
-src/items.lua:3732		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	
-src/items.lua:3747 (+1 others)		Faded	
-src/items.lua:3761		Full House Upgraded	
-src/items.lua:3769		Stamp	
-src/items.lua:3772		Rerolling a combo upgrades it permanently. Fades with use.	
-src/items.lua:3776		On Roll	
-src/items.lua:3804		${combo} Upgraded	
-src/items.lua:3817		Gouda	
-src/items.lua:3820		Rerolling a Three Of A Kind gives 2¥	
-src/items.lua:3842		Pearl	
-src/items.lua:3845		+1¥ for every two scored 1s	
-src/items.lua:3868		Queen's Jug	
-src/items.lua:3871		+1¥ for a Full House	
-src/items.lua:3888		Star Biscuit	
-src/items.lua:3891		Rolling 2+ dice while at 1 Bust gives 2¥	
-src/items.lua:3916		Overtime Star	
-src/items.lua:3919		Gain a Bust Shield for scoring Star Bonanza	
-src/items.lua:3932		Already shielded	
-src/items.lua:3939		Trotter	
-src/items.lua:3942		Pig Points x2	
-src/items.lua:3957		Piglet	
-src/items.lua:3960		+3 Mult for rerolling 3 or more Pig sides	
-src/items.lua:3979		Chew Toy	
-src/items.lua:3982		1 in 6 chance to spawn a coin when rerolling a Pig side	
-src/items.lua:4037		Paw	
-src/items.lua:4040		Rolling a single die adds +2 Mult	
-src/items.lua:4053		Incel	
-src/items.lua:4056		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	
-src/items.lua:4086		Scoring a Full House spawns a ghost die	
-src/items.lua:4100 (+5 others)		Ghost!	
-src/items.lua:4106		Ghostanza	
-src/items.lua:4109		Scoring a Star Bonanza spawns 4 ghost dice	
-src/items.lua:4129		Ghost Biscuit	
-src/items.lua:4132		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	
-src/items.lua:4152		Coin Biscuit	
-src/items.lua:4155		Roll exactly 1 die - if it's a 2, +1¥	
-src/items.lua:4176		Mult Biscuit	
-src/items.lua:4179		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	
-src/items.lua:4197		Flask Of Ghost	
-src/items.lua:4200		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	
-src/items.lua:4222		Bone	
-src/items.lua:4225		Combos containing a ghost die score +100 Points	
-src/items.lua:4243		Razor	
-src/items.lua:4246		1 in 3 chance to spawn a ghost die on Bust	
-src/items.lua:4269		Scared Straight	
-src/items.lua:4272		Scoring a Straight spawns a ghost die	
-src/items.lua:4295		Cell	
-src/items.lua:4298		Start each turn with a Bust Shield	
-src/items.lua:4309		shield!	
-src/items.lua:4318		Jade Bracelet	
-src/items.lua:4321		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	
-src/items.lua:4344		Shattered!	
-src/items.lua:4359		Four Cell	
-src/items.lua:4362		If you would bust, each unrolled 4 gives a 20% chance to cancel it	
-src/items.lua:4389		Candle	
-src/items.lua:4390		1 in 2 chance to turn an instant wipe into a single Bust	
-src/items.lua:4401		oof	
-src/items.lua:4413		Reduced!	
-src/items.lua:4425		Anis Star	
-src/items.lua:4428		Bust Limit +1	
-src/items.lua:4502		Soft Wipes	
-src/items.lua:4505		Wiping doesn't clear dice or score	
-src/items.lua:4524		Taro Jelly	
-src/items.lua:4527		Scoring 5s flips them to 6s	
-src/items.lua:4541		Osmanthus Jelly	
-src/items.lua:4544		Scoring 1s flips them to 3s	
-src/items.lua:4560		Sludge Jelly	
-src/items.lua:4563		2s always reroll into 3s	
-src/items.lua:4588		Bubblegum Jelly	
-src/items.lua:4591		3s always reroll into 5s	
-src/items.lua:4616		Flip Flop	
-src/items.lua:4620		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	
-src/items.lua:4648		Second Chance Jelly	
-src/items.lua:4652		1s can't reroll into 1s\nDoesn't affect coins.	
-src/items.lua:4680		Knucklebone	
-src/items.lua:4683		+1 Bust Limit, -1 Turn Limit 	
-src/items.lua:4706		Turn Plus Bust Minus	
-src/items.lua:4709		-1 Bust Limit, +1 Turn Limit 	
-src/items.lua:4732		Loopongo	
-src/items.lua:4735		Straights can loop	
-src/items.lua:4773		Lotus Loan	
-src/items.lua:4776		Free money?	
-src/items.lua:4843 (+2 others)		Even Bad	
-src/items.lua:4844		-50 Points per scored even die	
-src/items.lua:4863 (+2 others)		Odd Bad	
-src/items.lua:4864		-1 Mult per scored odd die	
-src/items.lua:4883		-150 Points per scored even die	
-src/items.lua:4902		-3 Mult per scored odd die	
-src/items.lua:4921 (+1 others)		-200 Points per scored even die	
-src/items.lua:4940 (+1 others)		-5 Mult per scored odd die	
-src/items.lua:4958		Points -100	
-src/items.lua:4959 (+1 others)		-100 Points	
-src/items.lua:4973		Points -150	
-src/items.lua:4974		-150 Points	
-src/items.lua:4987		Points -250	
-src/items.lua:4988		-250 Points	
-src/items.lua:5001		Mult -1	
-src/items.lua:5002		-1 Mult	
-src/items.lua:5015		Mult -2	
-src/items.lua:5016		-2 Mult	
-src/items.lua:5029		Mult -4	
-src/items.lua:5030		-4 Mult	
-src/items.lua:5043		Half Points	
-src/items.lua:5044		Halves the Points	
-src/items.lua:5059		Half Mult	
-src/items.lua:5060		Halves the Mult	
-src/items.lua:5075 (+1 others)		Bad Momentum	
-src/items.lua:5076		Start each turn with -2 Momentum	
-src/items.lua:5086		-2 Momentum	
-src/items.lua:5092		-1 Momentum on score	
-src/items.lua:5102		-1 Momentum	
-src/items.lua:5107		Sore Loser	
-src/items.lua:5108		Bust resets Momentum	
-src/items.lua:5124		Two Left Feet	
-src/items.lua:5125		-100 Points for rolling exactly 2 dice	
-src/items.lua:5141		6s and 4s to 1s	
-src/items.lua:5142		6s and 4s always reroll into 1s	
-src/items.lua:5172		6s to 1s	
-src/items.lua:5173		6s always reroll into 1s	
-src/items.lua:5204		Minus Max Bust	
-src/items.lua:5205		Bust Limit -1	
-src/items.lua:5222		Turn Down Power Up	
-src/items.lua:5223		Turn Limit -1, Power Limit +2	
-src/items.lua:5248 (+1 others)		Cursed Score	
-src/items.lua:5254 (+1 others)		Feels bad for you	
-src/items.lua:5255		Each time you score, 1 random die takes damage	
-src/items.lua:5272 (+1 others)		cursed!	
-src/items.lua:5284		Each time you bank, 5 random dice take damage	
-src/items.lua:5311		Small Minded	
-src/items.lua:5312		Combos above 4 dice give no score	
-src/items.lua:5350		Bad Threes	
-src/items.lua:5351		-3 Mult per scored 3	
-src/items.lua:5368		Bad Fours	
-src/items.lua:5369		-4 Mult per scored 4	
-src/items.lua:5386		Bad Sixes	
-src/items.lua:5387		-6 Mult per scored 6	
-src/items.lua:5405		Pair Aversion	
-src/items.lua:5406		Combos containing a Pair -3 Mult	
-src/items.lua:5426		Triple Trouble	
-src/items.lua:5427		Combos containing Three Of A Kind -4 Mult	
-src/items.lua:5451		No Four Kind	
-src/items.lua:5452		Four Of A Kind gives no score	
-src/items.lua:5477		Empty House	
-src/items.lua:5478		Full House gives no score	
-src/items.lua:5504		No Bonanza	
-src/items.lua:5505		Star Bonanza gives no score	
-src/items.lua:5531		Slippery 6s	
-src/items.lua:5532		Auto-reroll dice that show a 6	
-src/items.lua:5550		Stupid Dice	
-src/items.lua:5551		Dice randomly reroll on their own.	
-src/items.lua:5641		Slippery Threes	
-src/items.lua:5642		Auto-reroll dice that show a 3, score 33 Points for each	
-src/items.lua:5663 (+4 others)		Bad Tooth	
-src/items.lua:5664		-3 Mult	
-src/items.lua:5692		Dice Limit -1	
-src/items.lua:5753 (+12 others)		Dues	
-src/items.lua:5754		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	
-src/items.lua:5775		Rerolled!	
-src/items.lua:5781		Rerolls a single random coin.\n5% chance to activate on dice rolls.	
-src/items.lua:5803		Coin rerolled!	
-src/items.lua:5809		All dice roll 1s.\n5% chance to activate on dice rolls.	
-src/items.lua:5836		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	
-src/items.lua:5853 (+1 others)		No dice!	
-src/items.lua:5862		Cursed!	
-src/items.lua:5869		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	
-src/items.lua:5893		Damaged!	
-src/items.lua:5899		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	
-src/items.lua:5921 (+4 others)		Select 1 die	
-src/items.lua:5931		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	
-src/items.lua:5964 (+2 others)		No free side	
-src/items.lua:5975		Destroy the selected die.\n5% chance to activate on dice rolls.	
-src/items.lua:6007		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	
-src/items.lua:6051		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	
-src/items.lua:6095		+1 Bust.\n5% chance to activate on dice rolls.	
-src/items.lua:6111		+1 Bust	
-src/items.lua:6122		+3 Bust.\n5% chance to activate on dice rolls.	
-src/items.lua:6138		+3 Bust	
-src/items.lua:6149		-1 Turn.\n5% chance to activate on dice rolls.	
-src/items.lua:6166		-1 Turn	
-src/items.lua:6179		Fish Bucket	
-src/items.lua:6189		No fish power!	
-src/items.lua:6199		+15 Fish!	
-src/items.lua:6204		Fish Offering	
-src/items.lua:6205		-10 §, -5% difficulty	
-src/items.lua:6214		Need 10 fish!	
-src/items.lua:6221		-5% difficulty!	
-src/items.lua:6226		Option Call	
-src/items.lua:6236		Need 20 fish!	
-src/items.lua:6252		Pump	
-src/items.lua:6253		+10 § price at the next market	
-src/items.lua:6263		Price pumped!	
-src/items.lua:6268		Dump	
-src/items.lua:6269		-10 § price at the next market	
-src/items.lua:6279		Price dumped!	
-src/items.lua:6286		Roe	
-src/items.lua:6287		+3 § at the start of each level	
-src/items.lua:6308		Whale Oil	
-src/items.lua:6309		+1 Points per § on score	
-src/items.lua:6323		Carp Aspic	
-src/items.lua:6324		+1 Mult per 5 § spent this level	
-src/items.lua:6332		+${MULT} Mult, gains +1 per 5 § spent this level	
-src/items.lua:6355		Piranha	
-src/items.lua:6356		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	
-src/items.lua:6377		Ate a die!	
-src/items.lua:6379		Hungry!	
-src/items.lua:6389		Barnacle	
-src/items.lua:6390		+1 § per 10 § held at the start of each level	
-src/items.lua:6413		Ball Gag	
-src/items.lua:6414		Dice pip becomes 1	
-src/items.lua:6432		Peanut	
-src/items.lua:6433		Dice pip becomes 2	
-src/items.lua:6451		Wood Sorrel	
-src/items.lua:6452		Dice pip becomes 3	
-src/items.lua:6470		Picture Frame	
-src/items.lua:6471		Dice pip becomes 4	
-src/items.lua:6489		Paper Star	
-src/items.lua:6490		Dice pip becomes 5	
-src/items.lua:6508		Honeycomb	
-src/items.lua:6509		Dice pip becomes 6	
-src/items.lua:6528		Scrambled Eggs	
-src/items.lua:6529		Dice pip becomes ???	
-src/items.lua:6556		Maths Test	
-src/items.lua:6559		Spawn 0-6 random numeracy foods	
-src/items.lua:6589		Result: $grade / $total	
-src/items.lua:6600		Clown Shoes	
-src/items.lua:6603		Nudge all dice either -1 or +3 pips	
-src/items.lua:6612 (+1 others)		roll dice first	
-src/items.lua:6630		Bamboozle	
-src/items.lua:6633		Nudge all dice individually between +0 and +2 pips.	
+src/items.lua:1310		not rolled?	
+src/items.lua:1323		Bonus Puke	
+src/items.lua:1343		Mult Puke	
+src/items.lua:1358		Mult Side Added	
+src/items.lua:1363		Debust Puke	
+src/items.lua:1383		Pig Puke	
+src/items.lua:1403		Power Puke	
+src/items.lua:1424		Stuck Puke	
+src/items.lua:1425		Add 1 Stuck side	
+src/items.lua:1439		Stuck Side Added	
+src/items.lua:1444		Money Puke	
+src/items.lua:1459		Golden Side Added	
+src/items.lua:1464		Skip Puke	
+src/items.lua:1484		Mirror Puke	
+src/items.lua:1485		Add 1 Mirror side	
+src/items.lua:1499		Mirror Side Added	
+src/items.lua:1504		Cracked Puke	
+src/items.lua:1505		Add 1 Cracked side	
+src/items.lua:1519 (+2 others)		Cracked Side Added	
+src/items.lua:1524		Hardy Puke	
+src/items.lua:1525		Add 1 Hardy side	
+src/items.lua:1539		Hardy Side Added	
+src/items.lua:1544		Doom Puke	
+src/items.lua:1545		Add 1 Doom side	
+src/items.lua:1559 (+2 others)		Doom Side Added	
+src/items.lua:1564		Bust Puke	
+src/items.lua:1565		Add 1 Bust side	
+src/items.lua:1579 (+2 others)		Bust Side Added	
+src/items.lua:1584		Finger	
+src/items.lua:1585		Puke a special effect out	
+src/items.lua:1609		Emetique (TM)	
+src/items.lua:1610		Puke all special effects out	
+src/items.lua:1650		Pig Run	
+src/items.lua:1653		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	
+src/items.lua:1677		pig bonus +${amount}!	
+src/items.lua:1682		Thurible	
+src/items.lua:1685		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	
+src/items.lua:1699 (+1 others)		+1 mult	
+src/items.lua:1712		Aging Baby	
+src/items.lua:1715		+${dynamic} Points, loses 10 each time it activates	
+src/items.lua:1738		Growing Baby	
+src/items.lua:1741		+${dynamic} Points, gains +1 for each die rolled	
+src/items.lua:1757		+${amount} pts!	
+src/items.lua:1768		Bleeding Baby	
+src/items.lua:1771		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	
+src/items.lua:1801		Grudge Baby	
+src/items.lua:1804		+${dynamic} Mult, loses 1 Mult each time you bank	
+src/items.lua:1820		-1 mult	
+src/items.lua:1832		Glass Gecko	
+src/items.lua:1833		+10 Mult, destroyed on Bust	
+src/items.lua:1850		Belly	
+src/items.lua:1853		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	
+src/items.lua:1868		+0.1 mult	
+src/items.lua:1886		Worm	
+src/items.lua:1889		+2 Mult	
+src/items.lua:1900		Mahjong Tile	
+src/items.lua:1903		+4 Mult	
+src/items.lua:1915		Clam	
+src/items.lua:1918		+50 Points	
+src/items.lua:1930		CD	
+src/items.lua:1933		+10 Mult, -2 Mult for each die scored	
+src/items.lua:1950		Papa	
+src/items.lua:1953		+1 Mult per die scored	
+src/items.lua:1969		Powered Claw	
+src/items.lua:1972		+5 Mult, uses 1 Power	
+src/items.lua:1987		POY SIAN	
+src/items.lua:1990		+40 Points for each unrolled 4	
+src/items.lua:2008		Hold The Ones	
+src/items.lua:2011		+1 Mult for each unrolled 1	
+src/items.lua:2032		Zero Bust Turbo	
+src/items.lua:2035		Banking with no Busts starts next turn with 10 Momentum	
+src/items.lua:2050		10 momentum!	
+src/items.lua:2057		Mushieltador	
+src/items.lua:2060		Gain a Bust Shield when banking if your last combo was any Straight	
+src/items.lua:2086		Survival Instinct	
+src/items.lua:2089		x2 Mult on 1 turn left	
+src/items.lua:2120		Mandarin Peel	
+src/items.lua:2123		+5 Mult for your first scored combo each turn	
+src/items.lua:2144		Octopus Ting	
+src/items.lua:2147		x3 Mult for your first scored combo each level	
+src/items.lua:2172		Four Legged Star	
+src/items.lua:2175		+300 Points for a combo containing Four Of A Kind	
+src/items.lua:2194		Minnesota Fats	
+src/items.lua:2197		+200 Points for any Straight	
+src/items.lua:2210		Bimber	
+src/items.lua:2213		+200 Points for a Full House	
+src/items.lua:2227		Kind Berry Three	
+src/items.lua:2230		+200 Points for Three Of A Kind	
+src/items.lua:2244		Two Pair Cat	
+src/items.lua:2247		+200 Points for a combo containing Two Pair	
+src/items.lua:2261		Just A Pair	
+src/items.lua:2264		+100 Points for a Pair	
+src/items.lua:2282		Fifteen Sum	
+src/items.lua:2285		x3 Mult if the scored dice sum to 15	
+src/items.lua:2305		Sumush	
+src/items.lua:2308		x2 Mult if the scored dice sum to 10	
+src/items.lua:2327		Lil' Choy	
+src/items.lua:2330		x2 Mult when scoring 3 or fewer dice	
+src/items.lua:2348		Toad Hut	
+src/items.lua:2351		x2 Mult for a combo containing Four Of A Kind	
+src/items.lua:2373		Pink Top	
+src/items.lua:2376		x2 Mult for any Straight	
+src/items.lua:2391		Absinthe	
+src/items.lua:2394		x2 Mult for a Full House	
+src/items.lua:2409		Three Legged Pirate	
+src/items.lua:2412		x2 Mult for Three Of A Kind	
+src/items.lua:2428		Two Pair Fat Cat	
+src/items.lua:2431		x1.5 Mult for a combo containing Two Pair	
+src/items.lua:2447		Pair Mult Dog	
+src/items.lua:2450		x1.5 Mult for Pair, Two Pair and Three Pair	
+src/items.lua:2467		Poppy	
+src/items.lua:2470		x2 Mult for a combo containing three 6s	
+src/items.lua:2486		Sunnies	
+src/items.lua:2489		+0.5x Mult for each scored 2	
+src/items.lua:2507		Cactus	
+src/items.lua:2510		+0.5x Mult per scored die	
+src/items.lua:2528		Yolk	
+src/items.lua:2531		Flipping a single coin +5 Mult	
+src/items.lua:2547		Lucky Leaf	
+src/items.lua:2550		x2 Mult if a coin is scored	
+src/items.lua:2567		Soy Fish	
+src/items.lua:2570		+1 Mult per scored coin	
+src/items.lua:2581 (+1 others)		+${amount} mult	
+src/items.lua:2588		Sardine	
+src/items.lua:2591		+50 Points per scored coin	
+src/items.lua:2602		+${amount} pts	
+src/items.lua:2611		Snake Hold	
+src/items.lua:2614		Snake Eyes hold score	
+src/items.lua:2631		The Mask	
+src/items.lua:2634		Combos with 6s hold score	
+src/items.lua:2652		Black Eye	
+src/items.lua:2655		Spawn a Black Eyed Pea on Bust	
+src/items.lua:2663		Pea!	
+src/items.lua:2669		Pain Tolerance	
+src/items.lua:2672		+1 Mult on Bust	
+src/items.lua:2680		+1 Mult	
+src/items.lua:2686		Masochist Rock	
+src/items.lua:2689		x2 Mult on Bust	
+src/items.lua:2698		x2 Mult	
+src/items.lua:2704		Palosanto	
+src/items.lua:2707		If Mult is over 10: +5 Mult	
+src/items.lua:2720		Chestnut	
+src/items.lua:2723		+50 Points when any item triggers	
+src/items.lua:2736		Dolphin	
+src/items.lua:2739		Spawns a random snack each level	
+src/items.lua:2763 (+1 others)		Snack!	
+src/items.lua:2769		Lemonade Stand	
+src/items.lua:2772		Spawns a citrus slice each turn	
+src/items.lua:2789		Crowd Pleaser	
+src/items.lua:2792		+50 Points per trinket on board	
+src/items.lua:2809		Double Down	
+src/items.lua:2812		Flipping a single coin x2 Mult	
+src/items.lua:2837		Just An Anxious Guy	
+src/items.lua:2840		+4 Mult for Four Of A Kind	
+src/items.lua:2854		Double Three Blibber	
+src/items.lua:2857		+3 Mult for Three Of A Kind	
+src/items.lua:2870		Two Pair Mult Cat	
+src/items.lua:2873		+4 Mult for Two Pair	
+src/items.lua:2886		Pair Cat	
+src/items.lua:2889		+2 Mult for Pair, Two Pair and Three Pair	
+src/items.lua:2906		Threes Gobber	
+src/items.lua:2909		+100 Points for a combo containing Three Of A Kind	
+src/items.lua:2942		Gay Moth	
+src/items.lua:2945		+60 Points for rerolling a 6	
+src/items.lua:2964		Mini Goob	
+src/items.lua:2967		+0.1 Mult per die rolled	
+src/items.lua:2982		Faster	
+src/items.lua:2985		+1 Momentum	
+src/items.lua:2993 (+1 others)		+1 momentum	
+src/items.lua:2998		Spite	
+src/items.lua:3001		On Bust, gain +1 Momentum	
+src/items.lua:3016		Shortbread Biscuit	
+src/items.lua:3019		+100 Points for rolling a single die	
+src/items.lua:3077		Banksia	
+src/items.lua:3080		Rerolling a Pair recharges Power	
+src/items.lua:3092 (+4 others)		Power Recharged	
+src/items.lua:3099		Lycheye	
+src/items.lua:3100		Two Pair recharges Power	
+src/items.lua:3119		Bump Jug	
+src/items.lua:3122		Scoring a Full House recharges Power	
+src/items.lua:3139		Full Send	
+src/items.lua:3142		Rolling 5 or more dice recharges Power	
+src/items.lua:3159		God Give Me Strength	
+src/items.lua:3162		Rolling a single die recharges Power	
+src/items.lua:3183		High Roller	
+src/items.lua:3186		+1 Mult for each 6 scored	
+src/items.lua:3201		Low Ball	
+src/items.lua:3204		x2 Mult if all scored dice are 3 or under	
+src/items.lua:3227		Even Now	
+src/items.lua:3230		+50 Points per scored even die	
+src/items.lua:3247		Flesh Ring	
+src/items.lua:3250		+1 Mult per scored odd die	
+src/items.lua:3266		Goldfish	
+src/items.lua:3269		+2 Mult for each scored 5	
+src/items.lua:3284		Antler	
+src/items.lua:3287		+2 Mult for each scored 2	
+src/items.lua:3302		Evil Eye	
+src/items.lua:3305		+1 Mult for each scored 1	
+src/items.lua:3320		Lil Buddy	
+src/items.lua:3323		+60 Points for each scored 6	
+src/items.lua:3338		Eagle's Claw	
+src/items.lua:3341		+100 Points for each scored 1	
+src/items.lua:3356		Fast Glasses	
+src/items.lua:3359		+100 Points for each scored 2	
+src/items.lua:3374		Shard	
+src/items.lua:3377		+1 Mult for each scored 3	
+src/items.lua:3392		Shrimp	
+src/items.lua:3395		+40 Points for each scored 4	
+src/items.lua:3433		Stuck Bonus	
+src/items.lua:3436		Each Stuck side scored gives +100 Points	
+src/items.lua:3455		Bonus Bonus	
+src/items.lua:3458		Each Bonus side scored gives +100 Points	
+src/items.lua:3477		Power Bonus	
+src/items.lua:3480		Each Power side scored gives +100 Points	
+src/items.lua:3523		Stuck Mult	
+src/items.lua:3526		Each Stuck side scored gives +4 Mult	
+src/items.lua:3545		Bonus Mult	
+src/items.lua:3548		Each Bonus side scored gives +3 Mult	
+src/items.lua:3566		Power Mult	
+src/items.lua:3569		Each Power side scored gives +2 Mult	
+src/items.lua:3606		Rowan	
+src/items.lua:3609		+5 Mult if the combo contains at least three 1s	
+src/items.lua:3733		House Stamp	
+src/items.lua:3736		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	
+src/items.lua:3751 (+1 others)		Faded	
+src/items.lua:3765		Full House Upgraded	
+src/items.lua:3773		Stamp	
+src/items.lua:3776		Rerolling a combo upgrades it permanently. Fades with use.	
+src/items.lua:3780		On Roll	
+src/items.lua:3808		${combo} Upgraded	
+src/items.lua:3821		Gouda	
+src/items.lua:3824		Rerolling a Three Of A Kind gives 2¥	
+src/items.lua:3846		Pearl	
+src/items.lua:3849		+1¥ for every two scored 1s	
+src/items.lua:3872		Queen's Jug	
+src/items.lua:3875		+1¥ for a Full House	
+src/items.lua:3892		Star Biscuit	
+src/items.lua:3895		Rolling 2+ dice while at 1 Bust gives 2¥	
+src/items.lua:3920		Overtime Star	
+src/items.lua:3923		Gain a Bust Shield for scoring Star Bonanza	
+src/items.lua:3936		Already shielded	
+src/items.lua:3943		Trotter	
+src/items.lua:3946		Pig Points x2	
+src/items.lua:3961		Piglet	
+src/items.lua:3964		+3 Mult for rerolling 3 or more Pig sides	
+src/items.lua:3983		Chew Toy	
+src/items.lua:3986		1 in 6 chance to spawn a coin when rerolling a Pig side	
+src/items.lua:4041		Paw	
+src/items.lua:4044		Rolling a single die adds +2 Mult	
+src/items.lua:4057		Incel	
+src/items.lua:4060		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	
+src/items.lua:4090		Scoring a Full House spawns a ghost die	
+src/items.lua:4104 (+5 others)		Ghost!	
+src/items.lua:4110		Ghostanza	
+src/items.lua:4113		Scoring a Star Bonanza spawns 4 ghost dice	
+src/items.lua:4133		Ghost Biscuit	
+src/items.lua:4136		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	
+src/items.lua:4156		Coin Biscuit	
+src/items.lua:4159		Roll exactly 1 die - if it's a 2, +1¥	
+src/items.lua:4180		Mult Biscuit	
+src/items.lua:4183		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	
+src/items.lua:4201		Flask Of Ghost	
+src/items.lua:4204		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	
+src/items.lua:4226		Bone	
+src/items.lua:4229		Combos containing a ghost die score +100 Points	
+src/items.lua:4247		Razor	
+src/items.lua:4250		1 in 3 chance to spawn a ghost die on Bust	
+src/items.lua:4273		Scared Straight	
+src/items.lua:4276		Scoring a Straight spawns a ghost die	
+src/items.lua:4299		Cell	
+src/items.lua:4302		Start each turn with a Bust Shield	
+src/items.lua:4313		shield!	
+src/items.lua:4322		Jade Bracelet	
+src/items.lua:4325		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	
+src/items.lua:4348		Shattered!	
+src/items.lua:4363		Four Cell	
+src/items.lua:4366		If you would bust, each unrolled 4 gives a 20% chance to cancel it	
+src/items.lua:4393		Candle	
+src/items.lua:4394		1 in 2 chance to turn an instant wipe into a single Bust	
+src/items.lua:4405		oof	
+src/items.lua:4417		Reduced!	
+src/items.lua:4429		Anis Star	
+src/items.lua:4432		Bust Limit +1	
+src/items.lua:4506		Soft Wipes	
+src/items.lua:4509		Wiping doesn't clear dice or score	
+src/items.lua:4528		Taro Jelly	
+src/items.lua:4531		Scoring 5s flips them to 6s	
+src/items.lua:4545		Osmanthus Jelly	
+src/items.lua:4548		Scoring 1s flips them to 3s	
+src/items.lua:4564		Sludge Jelly	
+src/items.lua:4567		2s always reroll into 3s	
+src/items.lua:4592		Bubblegum Jelly	
+src/items.lua:4595		3s always reroll into 5s	
+src/items.lua:4620		Flip Flop	
+src/items.lua:4624		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	
+src/items.lua:4652		Second Chance Jelly	
+src/items.lua:4656		1s can't reroll into 1s\nDoesn't affect coins.	
+src/items.lua:4684		Knucklebone	
+src/items.lua:4687		+1 Bust Limit, -1 Turn Limit 	
+src/items.lua:4710		Turn Plus Bust Minus	
+src/items.lua:4713		-1 Bust Limit, +1 Turn Limit 	
+src/items.lua:4736		Loopongo	
+src/items.lua:4739		Straights can loop	
+src/items.lua:4777		Lotus Loan	
+src/items.lua:4780		Free money?	
+src/items.lua:4847 (+2 others)		Even Bad	
+src/items.lua:4848		-50 Points per scored even die	
+src/items.lua:4867 (+2 others)		Odd Bad	
+src/items.lua:4868		-1 Mult per scored odd die	
+src/items.lua:4887		-150 Points per scored even die	
+src/items.lua:4906		-3 Mult per scored odd die	
+src/items.lua:4925 (+1 others)		-200 Points per scored even die	
+src/items.lua:4944 (+1 others)		-5 Mult per scored odd die	
+src/items.lua:4962		Points -100	
+src/items.lua:4963 (+1 others)		-100 Points	
+src/items.lua:4977		Points -150	
+src/items.lua:4978		-150 Points	
+src/items.lua:4991		Points -250	
+src/items.lua:4992		-250 Points	
+src/items.lua:5005		Mult -1	
+src/items.lua:5006		-1 Mult	
+src/items.lua:5019		Mult -2	
+src/items.lua:5020		-2 Mult	
+src/items.lua:5033		Mult -4	
+src/items.lua:5034		-4 Mult	
+src/items.lua:5047		Half Points	
+src/items.lua:5048		Halves the Points	
+src/items.lua:5063		Half Mult	
+src/items.lua:5064		Halves the Mult	
+src/items.lua:5079 (+1 others)		Bad Momentum	
+src/items.lua:5080		Start each turn with -2 Momentum	
+src/items.lua:5090		-2 Momentum	
+src/items.lua:5096		-1 Momentum on score	
+src/items.lua:5106		-1 Momentum	
+src/items.lua:5111		Sore Loser	
+src/items.lua:5112		Bust resets Momentum	
+src/items.lua:5128		Two Left Feet	
+src/items.lua:5129		-100 Points for rolling exactly 2 dice	
+src/items.lua:5145		6s and 4s to 1s	
+src/items.lua:5146		6s and 4s always reroll into 1s	
+src/items.lua:5176		6s to 1s	
+src/items.lua:5177		6s always reroll into 1s	
+src/items.lua:5208		Minus Max Bust	
+src/items.lua:5209		Bust Limit -1	
+src/items.lua:5226		Turn Down Power Up	
+src/items.lua:5227		Turn Limit -1, Power Limit +2	
+src/items.lua:5252 (+1 others)		Cursed Score	
+src/items.lua:5258 (+1 others)		Feels bad for you	
+src/items.lua:5259		Each time you score, 1 random die takes damage	
+src/items.lua:5276 (+1 others)		cursed!	
+src/items.lua:5288		Each time you bank, 5 random dice take damage	
+src/items.lua:5315		Small Minded	
+src/items.lua:5316		Combos above 4 dice give no score	
+src/items.lua:5354		Bad Threes	
+src/items.lua:5355		-3 Mult per scored 3	
+src/items.lua:5372		Bad Fours	
+src/items.lua:5373		-4 Mult per scored 4	
+src/items.lua:5390		Bad Sixes	
+src/items.lua:5391		-6 Mult per scored 6	
+src/items.lua:5409		Pair Aversion	
+src/items.lua:5410		Combos containing a Pair -3 Mult	
+src/items.lua:5430		Triple Trouble	
+src/items.lua:5431		Combos containing Three Of A Kind -4 Mult	
+src/items.lua:5455		No Four Kind	
+src/items.lua:5456		Four Of A Kind gives no score	
+src/items.lua:5481		Empty House	
+src/items.lua:5482		Full House gives no score	
+src/items.lua:5508		No Bonanza	
+src/items.lua:5509		Star Bonanza gives no score	
+src/items.lua:5535		Slippery 6s	
+src/items.lua:5536		Auto-reroll dice that show a 6	
+src/items.lua:5554		Stupid Dice	
+src/items.lua:5555		Dice randomly reroll on their own.	
+src/items.lua:5645		Slippery Threes	
+src/items.lua:5646		Auto-reroll dice that show a 3, score 33 Points for each	
+src/items.lua:5667 (+4 others)		Bad Tooth	
+src/items.lua:5668		-3 Mult	
+src/items.lua:5696		Dice Limit -1	
+src/items.lua:5757 (+12 others)		Dues	
+src/items.lua:5758		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	
+src/items.lua:5779		Rerolled!	
+src/items.lua:5785		Rerolls a single random coin.\n5% chance to activate on dice rolls.	
+src/items.lua:5807		Coin rerolled!	
+src/items.lua:5813		All dice roll 1s.\n5% chance to activate on dice rolls.	
+src/items.lua:5840		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	
+src/items.lua:5857 (+1 others)		No dice!	
+src/items.lua:5866		Cursed!	
+src/items.lua:5873		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	
+src/items.lua:5897		Damaged!	
+src/items.lua:5903		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	
+src/items.lua:5925 (+4 others)		Select 1 die	
+src/items.lua:5935		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	
+src/items.lua:5968 (+2 others)		No free side	
+src/items.lua:5979		Destroy the selected die.\n5% chance to activate on dice rolls.	
+src/items.lua:6011		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	
+src/items.lua:6055		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	
+src/items.lua:6099		+1 Bust.\n5% chance to activate on dice rolls.	
+src/items.lua:6115		+1 Bust	
+src/items.lua:6126		+3 Bust.\n5% chance to activate on dice rolls.	
+src/items.lua:6142		+3 Bust	
+src/items.lua:6153		-1 Turn.\n5% chance to activate on dice rolls.	
+src/items.lua:6170		-1 Turn	
+src/items.lua:6183		Fish Bucket	
+src/items.lua:6193		No fish power!	
+src/items.lua:6203		+15 Fish!	
+src/items.lua:6208		Fish Offering	
+src/items.lua:6209		-10 §, -5% difficulty	
+src/items.lua:6218		Need 10 fish!	
+src/items.lua:6225		-5% difficulty!	
+src/items.lua:6230		Option Call	
+src/items.lua:6240		Need 20 fish!	
+src/items.lua:6256		Pump	
+src/items.lua:6257		+10 § price at the next market	
+src/items.lua:6267		Price pumped!	
+src/items.lua:6272		Dump	
+src/items.lua:6273		-10 § price at the next market	
+src/items.lua:6283		Price dumped!	
+src/items.lua:6290		Roe	
+src/items.lua:6291		+3 § at the start of each level	
+src/items.lua:6312		Whale Oil	
+src/items.lua:6313		+1 Points per § on score	
+src/items.lua:6327		Carp Aspic	
+src/items.lua:6328		+1 Mult per 5 § spent this level	
+src/items.lua:6336		+${MULT} Mult, gains +1 per 5 § spent this level	
+src/items.lua:6359		Piranha	
+src/items.lua:6360		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	
+src/items.lua:6381		Ate a die!	
+src/items.lua:6383		Hungry!	
+src/items.lua:6393		Barnacle	
+src/items.lua:6394		+1 § per 10 § held at the start of each level	
+src/items.lua:6417		Ball Gag	
+src/items.lua:6418		Dice pip becomes 1	
+src/items.lua:6436		Peanut	
+src/items.lua:6437		Dice pip becomes 2	
+src/items.lua:6455		Wood Sorrel	
+src/items.lua:6456		Dice pip becomes 3	
+src/items.lua:6474		Picture Frame	
+src/items.lua:6475		Dice pip becomes 4	
+src/items.lua:6493		Paper Star	
+src/items.lua:6494		Dice pip becomes 5	
+src/items.lua:6512		Honeycomb	
+src/items.lua:6513		Dice pip becomes 6	
+src/items.lua:6532		Scrambled Eggs	
+src/items.lua:6533		Dice pip becomes ???	
+src/items.lua:6560		Maths Test	
+src/items.lua:6563		Spawn 0-6 random numeracy foods	
+src/items.lua:6593		Result: $grade / $total	
+src/items.lua:6604		Clown Shoes	
+src/items.lua:6607		Nudge all dice either -1 or +3 pips	
+src/items.lua:6616 (+1 others)		roll dice first	
+src/items.lua:6634		Bamboozle	
+src/items.lua:6637		Nudge all dice individually between +0 and +2 pips.	
 src/keybinds.lua:3 (+2 others)		Roll	
 src/keybinds.lua:4 (+2 others)		Score	
 src/keybinds.lua:5 (+1 others)		BANK	
@@ -1412,20 +1413,20 @@ src/states/outside.lua:19		this was a game about waking up
 src/states/scoreboard.lua:40		Steam Offline!	
 src/states/scoreboard.lua:46		Scoreboards need to be connected to Steam to function! Restarting the game through steam while online should fix this <3\n\n(Press any key to go back)	
 src/states/scoreboard.lua:73		Loading Scores...	
-src/states/scoreboard.lua:150		# player	
-src/states/scoreboard.lua:167		lemme try	
-src/states/scoreboard.lua:236		Your Luck	
-src/states/scoreboard.lua:241		luckier than ${percent}%	
-src/states/scoreboard.lua:249		need more rolls	
-src/states/scoreboard.lua:257		rolls	
-src/states/scoreboard.lua:261		busts	
-src/states/scoreboard.lua:265		your bust rate	
-src/states/scoreboard.lua:269		expected	
-src/states/scoreboard.lua:273		player average	
-src/states/scoreboard.lua:278		Guts Completion	
-src/states/scoreboard.lua:288		runs played	
-src/states/scoreboard.lua:292		runs won	
-src/states/scoreboard.lua:296		achievements	
+src/states/scoreboard.lua:151		# player	
+src/states/scoreboard.lua:168		lemme try	
+src/states/scoreboard.lua:237		Your Luck	
+src/states/scoreboard.lua:242		luckier than ${percent}%	
+src/states/scoreboard.lua:250		need more rolls	
+src/states/scoreboard.lua:258		rolls	
+src/states/scoreboard.lua:262		busts	
+src/states/scoreboard.lua:266		your bust rate	
+src/states/scoreboard.lua:270		expected	
+src/states/scoreboard.lua:274		player average	
+src/states/scoreboard.lua:279		Guts Completion	
+src/states/scoreboard.lua:289		runs played	
+src/states/scoreboard.lua:293		runs won	
+src/states/scoreboard.lua:297		achievements	
 src/states/tax_audit.lua:43		--  TAX AUDIT  --	
 src/states/tax_audit.lua:79		You haven't paid your debt.\nPay ${debt} § or bribe your way out.	
 src/states/tax_audit.lua:102		Pay ${debt} §	
@@ -1493,7 +1494,7 @@ src/sync_scoreboards.lua:115		The End Any%
 src/sync_scoreboards.lua:120		runs	
 src/sync_scoreboards.lua:144		luck	
 src/sync_scoreboards.lua:183		999. you	
-src/sync_scoreboards.lua:206 (+1 others)	dialogue	you	
+src/sync_scoreboards.lua:215 (+1 others)	dialogue	you	
 src/ui/character_body.lua:306 (+2 others)	ui	LOCKED	
 src/ui/combination_table.lua:34 (+1 others)	ui	flush	
 src/ui/combination_table.lua:51	ui	Combinations	
@@ -1506,22 +1507,22 @@ src/ui/game_setup_options.lua:28	ui	hard wager
 src/ui/game_setup_options.lua:29	ui	increase difficulty by 3	
 src/ui/help_screen.lua:18	ui	HELP ME!	
 src/ui/help_screen.lua:74	ui	INFO DUMP :)	
-src/ui/help_screen.lua:119	ui	BUST	
-src/ui/help_screen.lua:120	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	
-src/ui/help_screen.lua:123	ui	ALL BUST - INSTANT WIPE	
-src/ui/help_screen.lua:124	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	
-src/ui/help_screen.lua:127	ui	BANKING	
-src/ui/help_screen.lua:128	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	
-src/ui/help_screen.lua:131	ui	TURN	
-src/ui/help_screen.lua:132	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	
-src/ui/help_screen.lua:137	ui	SCORING	
-src/ui/help_screen.lua:138	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	
-src/ui/help_screen.lua:141	ui	TRINKETS, SPELLS & SNACKS	
-src/ui/help_screen.lua:142	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	
-src/ui/help_screen.lua:145	ui	CHARACTER POWER	
-src/ui/help_screen.lua:146	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	
-src/ui/help_screen.lua:149	ui	BASIC TACTICS	
-src/ui/help_screen.lua:150	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	
+src/ui/help_screen.lua:118	ui	BUST	
+src/ui/help_screen.lua:119	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	
+src/ui/help_screen.lua:122	ui	ALL BUST - INSTANT WIPE	
+src/ui/help_screen.lua:123	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	
+src/ui/help_screen.lua:126	ui	BANKING	
+src/ui/help_screen.lua:127	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	
+src/ui/help_screen.lua:130	ui	TURN	
+src/ui/help_screen.lua:131	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	
+src/ui/help_screen.lua:136	ui	SCORING	
+src/ui/help_screen.lua:137	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	
+src/ui/help_screen.lua:140	ui	TRINKETS, SPELLS & SNACKS	
+src/ui/help_screen.lua:141	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	
+src/ui/help_screen.lua:144	ui	CHARACTER POWER	
+src/ui/help_screen.lua:145	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	
+src/ui/help_screen.lua:148	ui	BASIC TACTICS	
+src/ui/help_screen.lua:149	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	
 src/ui/item_hover.lua:76 (+4 others)	ui	SPELL	
 src/ui/level_map.lua:65	ui	LEVEL MAP	
 src/ui/level_map.lua:165		Level ${level}	

@@ -99,13 +99,12 @@ src/characters/god.lua:302		you are never getting out of here	ты отсюда 
 src/characters/god.lua:349		i always believed in you	я всегда верил в тебя
 src/characters/guy.lua:2		Guy	Чел
 src/characters/guy.lua:46		Eye Wide Open	Глаза Широко Открыты
-src/characters/guy.lua:53		Lil Bro	Братишка
-src/characters/guy.lua:85	dialogue	Reach level 7 to break free!	Достигни 7-го уровня, чтобы вырваться на свободу!
-src/characters/guy.lua:87	dialogue	Reach level 10 to break free!	Достигни 10-го уровня, чтобы вырваться на свободу!
-src/characters/guy.lua:115	dialogue	Keep riding?	Продолжишь?
-src/characters/guy.lua:117	dialogue	I'll revive you for $cost ¤ and one passive item	Я оживлю тебя за $cost ¤ и один пассивный предмет.
-src/characters/guy.lua:123	dialogue	Live your truth	Живи свою истину
-src/characters/guy.lua:136	dialogue	Ride on	Вперёд!
+src/characters/guy.lua:69	dialogue	Reach level 7 to break free!	Достигни 7-го уровня, чтобы вырваться на свободу!
+src/characters/guy.lua:71	dialogue	Reach level 10 to break free!	Достигни 10-го уровня, чтобы вырваться на свободу!
+src/characters/guy.lua:99	dialogue	Keep riding?	Продолжишь?
+src/characters/guy.lua:101	dialogue	I'll revive you for $cost ¤ and one passive item	Я оживлю тебя за $cost ¤ и один пассивный предмет.
+src/characters/guy.lua:107	dialogue	Live your truth	Живи свою истину
+src/characters/guy.lua:120	dialogue	Ride on	Вперёд!
 src/characters/hotdog.lua:2		Hot Dawg	Хот-Дог
 src/characters/hotdog.lua:53		Jalapeno	Халапеньо
 src/characters/hotdog.lua:95	dialogue	Hungry for more?	Все еще есть аппетит?
@@ -114,12 +113,13 @@ src/characters/hotdog.lua:103	dialogue	More for me	Мне же больше
 src/characters/hotdog.lua:114	dialogue	Chew carefully	Жуй осторожно
 src/characters/king_fetus.lua:2		King Foetus	Король Эмбрион
 src/characters/king_fetus.lua:38		Princess	Принцесса
-src/characters/king_fetus.lua:62	dialogue	Reach level 7 to escape!	Доберись до 7-го уровня, чтобы выбраться!
-src/characters/king_fetus.lua:63 (+1 others)	dialogue	goo goo gaa gaa	гу гу га га
-src/characters/king_fetus.lua:65	dialogue	Reach level 10 to escape!	Доберись до 10-го уровня, чтобы выбраться!
-src/characters/king_fetus.lua:85	dialogue	go more?	ещё?
-src/characters/king_fetus.lua:87	dialogue	revive for $cost ¤ and 1 max bust	воскресись за $cost ¤ и 1 лимит бастов
-src/characters/king_fetus.lua:106	dialogue	glob gob	буль буль
+src/characters/king_fetus.lua:45		Lil Bro	Братишка
+src/characters/king_fetus.lua:78	dialogue	Reach level 7 to escape!	Доберись до 7-го уровня, чтобы выбраться!
+src/characters/king_fetus.lua:79 (+1 others)	dialogue	goo goo gaa gaa	гу гу га га
+src/characters/king_fetus.lua:81	dialogue	Reach level 10 to escape!	Доберись до 10-го уровня, чтобы выбраться!
+src/characters/king_fetus.lua:101	dialogue	go more?	ещё?
+src/characters/king_fetus.lua:103	dialogue	revive for $cost ¤ and 1 max bust	воскресись за $cost ¤ и 1 лимит бастов
+src/characters/king_fetus.lua:122	dialogue	glob gob	буль буль
 src/characters/liz.lua:2 (+1 others)		Liz	Лиз
 src/characters/liz.lua:30		Off Duty	Не при исполнении
 src/characters/liz.lua:37		Halo	Нимб
@@ -344,8 +344,8 @@ src/entities/die_baby.lua:13		Scores x	Засчитывает x
 src/entities/dupe_baby.lua:7		Dupe Baby	Клон-малыш
 src/entities/dupe_baby.lua:59		Duplicated!	Дубликат!
 src/entities/encounter_timeline.lua:136		Goal Reached	Цель Достигнута
-src/entities/encounter_timeline.lua:437		GOAL REACHED	ЦЕЛЬ ДОСТИГНУТА
-src/entities/encounter_timeline.lua:438		${to_go} TO GO	ЕЩЁ ${to_go}
+src/entities/encounter_timeline.lua:443		GOAL REACHED	ЦЕЛЬ ДОСТИГНУТА
+src/entities/encounter_timeline.lua:444		${to_go} TO GO	ЕЩЁ ${to_go}
 src/entities/eye_baby.lua:7		Eye Baby	Глазастый малыш
 src/entities/fish_spawner.lua:215		Cool Fish Available	Доступна Крутая Рыба
 src/entities/god_shop.lua:68		CHOOSE	ВЫБИРАЙ
@@ -625,457 +625,458 @@ src/items.lua:1245		Spawn a ghost clone of this die	Создает призра�
 src/items.lua:1290		Cloned!	Клонирован!
 src/items.lua:1295		Eye	Глаз
 src/items.lua:1296		Add 1 pip to the shown side	Добавляет 1 точку на указанную сторону.
-src/items.lua:1319		Bonus Puke	Бонусная рвота
-src/items.lua:1339		Mult Puke	Множительная рвота
-src/items.lua:1354		Mult Side Added	Множитель добавлен
-src/items.lua:1359		Debust Puke	Дебаст-рвота
-src/items.lua:1379		Pig Puke	Свиная рвота
-src/items.lua:1399		Power Puke	Сильная рвота
-src/items.lua:1420		Stuck Puke	Липкая рвота
-src/items.lua:1421		Add 1 Stuck side	Добавляет 1 Липкую сторону
-src/items.lua:1435		Stuck Side Added	Добавлена Липкая сторона
-src/items.lua:1440		Money Puke	Денежная рвота
-src/items.lua:1455		Golden Side Added	Добавлена Золотая сторона
-src/items.lua:1460		Skip Puke	Пропускная рвота
-src/items.lua:1480		Mirror Puke	Зеркальная рвота
-src/items.lua:1481		Add 1 Mirror side	Добавляет 1 Зеркальную сторону
-src/items.lua:1495		Mirror Side Added	Добавлена Зеркальная сторона
-src/items.lua:1500		Cracked Puke	Треснувшая рвота
-src/items.lua:1501		Add 1 Cracked side	Добавляет 1 Треснувшую сторону
-src/items.lua:1515 (+2 others)		Cracked Side Added	Добавлена Треснувшая сторона
-src/items.lua:1520		Hardy Puke	Выносливая рвота
-src/items.lua:1521		Add 1 Hardy side	Добавляет 1 Выносливую сторону
-src/items.lua:1535		Hardy Side Added	Добавлена Выносливая сторона
-src/items.lua:1540		Doom Puke	Суд-рвота
-src/items.lua:1541		Add 1 Doom side	Добавляет 1 сторону Суда
-src/items.lua:1555 (+2 others)		Doom Side Added	Добавлена сторона Суда
-src/items.lua:1560		Bust Puke	Баст-рвота
-src/items.lua:1561		Add 1 Bust side	Добавляет 1 Баст сторону
-src/items.lua:1575 (+2 others)		Bust Side Added	Добавлена Баст сторона
-src/items.lua:1580		Finger	Палец
-src/items.lua:1581		Puke a special effect out	Заставляет кубик вытошнить специальный эффект
-src/items.lua:1605		Emetique (TM)	Эметик (ТМ)
-src/items.lua:1606		Puke all special effects out	Заставляет кубик вытошнить все специальные эффекты
-src/items.lua:1646		Pig Run	Свиной забег
-src/items.lua:1649		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	Свиные стороны приносят +${dynamic} Очков, получает +5 за каждую переброшенную свинью в этом ходу. Сбрасывается каждый ход.
-src/items.lua:1673		pig bonus +${amount}!	свиной бонус +${amount}!
-src/items.lua:1678		Thurible	Кадило
-src/items.lua:1681		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic} Множителя, получает +1 Множитель каждый раз, когда уничтожен кубик
-src/items.lua:1695 (+1 others)		+1 mult	+1 Множитель
-src/items.lua:1708		Aging Baby	Стареющий малыш
-src/items.lua:1711		+${dynamic} Points, loses 10 each time it activates	+${dynamic} Очков, теряет 10 при каждой активации
-src/items.lua:1734		Growing Baby	Растущий малыш
-src/items.lua:1737		+${dynamic} Points, gains +1 for each die rolled	+${dynamic} Очков, получает +1 за каждый брошенный кубик
-src/items.lua:1753		+${amount} pts!	+${amount} Очков!
-src/items.lua:1764		Bleeding Baby	Кровоточащий младенец
-src/items.lua:1767		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	+${dynamic} Множителя, получает +1 Множитель при каждом Басте, сбрасывается при Провале
-src/items.lua:1797		Grudge Baby	Младенец-обида
-src/items.lua:1800		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic} Множителя, теряет 1 Множитель при каждом Сбережении
-src/items.lua:1816		-1 mult	-1 Множитель
-src/items.lua:1828		Glass Gecko	Стеклянный геккон
-src/items.lua:1829		+10 Mult, destroyed on Bust	+10 Множителя, уничтожен на Басте
-src/items.lua:1846		Belly	Брюшко
-src/items.lua:1849		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic} Множителя, получает +0,1 Множитель каждый раз, когда съедена закуска
-src/items.lua:1864		+0.1 mult	+0,1 Множитель
-src/items.lua:1882		Worm	Червь
-src/items.lua:1885		+2 Mult	+2 Множителя
-src/items.lua:1896		Mahjong Tile	Фишка Маджонг
-src/items.lua:1899		+4 Mult	+4 Множителя
-src/items.lua:1911		Clam	Моллюск
-src/items.lua:1914		+50 Points	+50 Очков
-src/items.lua:1926		CD	CD
-src/items.lua:1929		+10 Mult, -2 Mult for each die scored	+10 Множителя, -2 Множителя за каждый засчитанный кубик
-src/items.lua:1946		Papa	Папа
-src/items.lua:1949		+1 Mult per die scored	+1 множитель за каждый засчитанный кубик
-src/items.lua:1965		Powered Claw	Механическая клешня
-src/items.lua:1968		+5 Mult, uses 1 Power	+5 к множителю, расходует 1 Силу.
-src/items.lua:1983		POY SIAN	ПОЙ СИАН
-src/items.lua:1986		+40 Points for each unrolled 4	+40 Очков за каждую не брошенную четверку
-src/items.lua:2004		Hold The Ones	Придержи единицы
-src/items.lua:2007		+1 Mult for each unrolled 1	+1 Множитель за каждую не брошенную единицу
-src/items.lua:2028		Zero Bust Turbo	Зеро Баст Турбо
-src/items.lua:2031		Banking with no Busts starts next turn with 10 Momentum	Сбережение Очков без Бастов начинает следующий ход с 10 инерции
-src/items.lua:2046		10 momentum!	10 инерции!
-src/items.lua:2053		Mushieltador	Грищитадор
-src/items.lua:2056		Gain a Bust Shield when banking if your last combo was any Straight	Дает Баст-Щит при сбережении, если последнее Комбо было любым стритом
-src/items.lua:2082		Survival Instinct	Инстинкт выживания
-src/items.lua:2085		x2 Mult on 1 turn left	х2 Множителя когда остался 1 ход
-src/items.lua:2116		Mandarin Peel	Мандариновая корка
-src/items.lua:2119		+5 Mult for your first scored combo each turn	+5 Множителя на первое засчитанное Комбо на каждом ходу
-src/items.lua:2140		Octopus Ting	Осьминог Тинг
-src/items.lua:2143		x3 Mult for your first scored combo each level	х3 Множителя на первое засчитанное Комбо на каждом уровне
-src/items.lua:2168		Four Legged Star	Четырехногая звезда
-src/items.lua:2171		+300 Points for a combo containing Four Of A Kind	+300 Очков за Комбо содержащее Каре
-src/items.lua:2190		Minnesota Fats	Миннесота Фатс
-src/items.lua:2193		+200 Points for any Straight	+200 Очков за любой Стрит
-src/items.lua:2206		Bimber	Бимбер
-src/items.lua:2209		+200 Points for a Full House	+200 Очков за Фулл-Хаус
-src/items.lua:2223		Kind Berry Three	Три добрые ягоды
-src/items.lua:2226		+200 Points for Three Of A Kind	+200 Очков за Тройку
-src/items.lua:2240		Two Pair Cat	Кот Двух Пар
-src/items.lua:2243		+200 Points for a combo containing Two Pair	+200 Очков за Комбо содержащее Две Пары
-src/items.lua:2257		Just A Pair	Просто Пара
-src/items.lua:2260		+100 Points for a Pair	+100 Очков за Пару
-src/items.lua:2278		Fifteen Sum	Пятнашка
-src/items.lua:2281		x3 Mult if the scored dice sum to 15	х3 Множителя если сумма засчитанных кубиков равна 15
-src/items.lua:2301		Sumush	Сумаш
-src/items.lua:2304		x2 Mult if the scored dice sum to 10	х2 Множителя если сумма засчитанных кубиков равна 10
-src/items.lua:2323		Lil' Choy	Лил Чой
-src/items.lua:2326		x2 Mult when scoring 3 or fewer dice	х2 Множителя при засчете трех или менее кубиков
-src/items.lua:2344		Toad Hut	Жабья хижина
-src/items.lua:2347		x2 Mult for a combo containing Four Of A Kind	х2 Множителя за Комбо содержащее Каре
-src/items.lua:2369		Pink Top	Розовый топ
-src/items.lua:2372		x2 Mult for any Straight	х2 Множителя за любой Стрит
-src/items.lua:2387		Absinthe	Абсент
-src/items.lua:2390		x2 Mult for a Full House	х2 Множителя за Фулл-Хаус
-src/items.lua:2405		Three Legged Pirate	Трехногий пират
-src/items.lua:2408		x2 Mult for Three Of A Kind	х2 Множителя за Тройку
-src/items.lua:2424		Two Pair Fat Cat	Кот Толстяк Двух Пар
-src/items.lua:2427		x1.5 Mult for a combo containing Two Pair	х1,5 Множителя за Комбо содержащее Две Пары
-src/items.lua:2443		Pair Mult Dog	Пёс Множителя Пар
-src/items.lua:2446		x1.5 Mult for Pair, Two Pair and Three Pair	х1,5 Множителя за Пару, Две Пары и Три Пары
-src/items.lua:2463		Poppy	Мак
-src/items.lua:2466		x2 Mult for a combo containing three 6s	х2 Множителя за Комбо содержащее три шестерки
-src/items.lua:2482		Sunnies	Солнышки
-src/items.lua:2485		+0.5x Mult for each scored 2	+0,5х Множителя за каждую засчитанную двойку
-src/items.lua:2503		Cactus	Кактус
-src/items.lua:2506		+0.5x Mult per scored die	+0,5х Множителя за каждый засчитанный кубик
-src/items.lua:2524		Yolk	Желток
-src/items.lua:2527		Flipping a single coin +5 Mult	Бросок одной монетки дает +5 Множителя
-src/items.lua:2543		Lucky Leaf	Счастливый лист
-src/items.lua:2546		x2 Mult if a coin is scored	х2 Множителя, если засчитана монетка
-src/items.lua:2563		Soy Fish	Соевая рыба
-src/items.lua:2566		+1 Mult per scored coin	+1 Множитель за каждую засчитанную монетку
-src/items.lua:2577 (+1 others)		+${amount} mult	+${amount} множ
-src/items.lua:2584		Sardine	Сардина
-src/items.lua:2587		+50 Points per scored coin	+50 очков за каждую засчитанную монетку
-src/items.lua:2598		+${amount} pts	+${amount} очков
-src/items.lua:2607		Snake Hold	Змеиный захват
-src/items.lua:2610		Snake Eyes hold score	Пара единиц задерживает счет
-src/items.lua:2627		The Mask	Маска
-src/items.lua:2630		Combos with 6s hold score	Комбо с шестеркой задерживают счет
-src/items.lua:2648		Black Eye	Фингал
-src/items.lua:2651		Spawn a Black Eyed Pea on Bust	Создает Черноглазый горох на Басте
-src/items.lua:2659		Pea!	Горох!
-src/items.lua:2665		Pain Tolerance	Болевой порог
-src/items.lua:2668		+1 Mult on Bust	+1 Множитель на Басте
-src/items.lua:2676		+1 Mult	+1 Множитель
-src/items.lua:2682		Masochist Rock	Мазохистский Рок
-src/items.lua:2685		x2 Mult on Bust	x2 Множителя на Басте
-src/items.lua:2694		x2 Mult	x2 множ
-src/items.lua:2700		Palosanto	Палосанто
-src/items.lua:2703		If Mult is over 10: +5 Mult	Если множитель превышает 10: +5 Множителя
-src/items.lua:2716		Chestnut	Каштан
-src/items.lua:2719		+50 Points when any item triggers	+50 Очков когда любой предмет активируется
-src/items.lua:2732		Dolphin	Дельфин
-src/items.lua:2735		Spawns a random snack each level	Создает случайную закуску на каждом уровне
-src/items.lua:2759 (+1 others)		Snack!	Закуска!
-src/items.lua:2765		Lemonade Stand	Киоск с лимонадом
-src/items.lua:2768		Spawns a citrus slice each turn	Создает цитрусовую дольку на каждом ходу
-src/items.lua:2785		Crowd Pleaser	Любимец публики
-src/items.lua:2788		+50 Points per trinket on board	+50 очков за каждую безделушку
-src/items.lua:2805		Double Down	Упорность
-src/items.lua:2808		Flipping a single coin x2 Mult	х2 Множителя при броске одной монетки
-src/items.lua:2833		Just An Anxious Guy	Просто тревожный парень
-src/items.lua:2836		+4 Mult for Four Of A Kind	+4 Множителя за Каре
-src/items.lua:2850		Double Three Blibber	Двойной Тройной Блиббер
-src/items.lua:2853		+3 Mult for Three Of A Kind	+3 Множителя за Тройку
-src/items.lua:2866		Two Pair Mult Cat	Кот Множителя Двух Пар
-src/items.lua:2869		+4 Mult for Two Pair	+4 Множителя за Две Пары
-src/items.lua:2882		Pair Cat	Кот Пара
-src/items.lua:2885		+2 Mult for Pair, Two Pair and Three Pair	+2 Множителя за Пару, Две Пары и Три Пары
-src/items.lua:2902		Threes Gobber	Пожиратель троек
-src/items.lua:2905		+100 Points for a combo containing Three Of A Kind	+100 Очков за Комбо содержащее Тройку
-src/items.lua:2938		Gay Moth	Гей Мотылёк
-src/items.lua:2941		+60 Points for rerolling a 6	+60 очков за переброс шестерки
-src/items.lua:2960		Mini Goob	Мини-Губ
-src/items.lua:2963		+0.1 Mult per die rolled	+0,1 Множителя за каждый брошенный кубик
-src/items.lua:2978		Faster	Быстрее
-src/items.lua:2981		+1 Momentum	+1 Инерция
-src/items.lua:2989 (+1 others)		+1 momentum	+1 инерция
-src/items.lua:2994		Spite	Злоба
-src/items.lua:2997		On Bust, gain +1 Momentum	При Басте +1 к Инерции
-src/items.lua:3012		Shortbread Biscuit	Песочное печенье
-src/items.lua:3015		+100 Points for rolling a single die	+100 Очков за бросок одного кубика
-src/items.lua:3073		Banksia	Банксия
-src/items.lua:3076		Rerolling a Pair recharges Power	Переброс Пары восстанавливает Силу
-src/items.lua:3088 (+4 others)		Power Recharged	Сила восстановлена
-src/items.lua:3095		Lycheye	Личай
-src/items.lua:3096		Two Pair recharges Power	Две Пары восстанавливают Силу
-src/items.lua:3115		Bump Jug	Кувшин-удар
-src/items.lua:3118		Scoring a Full House recharges Power	Засчет Фулл-Хауса восстанавливает Силу
-src/items.lua:3135		Full Send	На полную
-src/items.lua:3138		Rolling 5 or more dice recharges Power	Бросок 5 или более кубиков восстанавливает Силу
-src/items.lua:3155		God Give Me Strength	Дай мне Бог сил
-src/items.lua:3158		Rolling a single die recharges Power	Бросок ровно одного кубика восстанавливает Силу
-src/items.lua:3179		High Roller	Хайроллер
-src/items.lua:3182		+1 Mult for each 6 scored	+1 Множитель за каждую засчитанную 6
-src/items.lua:3197		Low Ball	Лоуболл
-src/items.lua:3200		x2 Mult if all scored dice are 3 or under	х2 Множителя, если все засчитанные кубики равны 3 или меньше
-src/items.lua:3223		Even Now	Даже сейчас
-src/items.lua:3226		+50 Points per scored even die	+50 Очков за каждый засчитанный четный кубик
-src/items.lua:3243		Flesh Ring	Кольцо из плоти
-src/items.lua:3246		+1 Mult per scored odd die	+1 Множитель за каждый засчитанный нечетный кубик
-src/items.lua:3262		Goldfish	Золотая рыбка
-src/items.lua:3265		+2 Mult for each scored 5	+2 Множителя за каждую засчитанную 5
-src/items.lua:3280		Antler	Рог
-src/items.lua:3283		+2 Mult for each scored 2	+2 Множителя за каждую засчитанную 2
-src/items.lua:3298		Evil Eye	Дурной глаз
-src/items.lua:3301		+1 Mult for each scored 1	+1 Множитель за каждую засчитанную 1
-src/items.lua:3316		Lil Buddy	Лил Бадди
-src/items.lua:3319		+60 Points for each scored 6	+60 Очков за каждую засчитанную 6
-src/items.lua:3334		Eagle's Claw	Клешня орла
-src/items.lua:3337		+100 Points for each scored 1	+100 Очков за каждую засчитанную 1
-src/items.lua:3352		Fast Glasses	Быстрые очки
-src/items.lua:3355		+100 Points for each scored 2	+100 Очков за каждую засчитанную 2
-src/items.lua:3370		Shard	Осколок
-src/items.lua:3373		+1 Mult for each scored 3	+1 Множитель за каждую засчитанную 3
-src/items.lua:3388		Shrimp	Креветка
-src/items.lua:3391		+40 Points for each scored 4	+40 Очков за каждую засчитанную 4
-src/items.lua:3429		Stuck Bonus	Липкий бонус
-src/items.lua:3432		Each Stuck side scored gives +100 Points	Каждая засчитанная Липкая сторона дает +100 Очков
-src/items.lua:3451		Bonus Bonus	Бонусный бонус
-src/items.lua:3454		Each Bonus side scored gives +100 Points	Каждая засчитанная Бонусная сторона дает +100 Очков
-src/items.lua:3473		Power Bonus	Бонус силы
-src/items.lua:3476		Each Power side scored gives +100 Points	Каждая засчитанная сторона Силы дает +100 Очков
-src/items.lua:3519		Stuck Mult	Липкий множитель
-src/items.lua:3522		Each Stuck side scored gives +4 Mult	Каждая засчитанная Липкая сторона дает +4 Множителя
-src/items.lua:3541		Bonus Mult	Бонусный множитель
-src/items.lua:3544		Each Bonus side scored gives +3 Mult	Каждая засчитанная Бонусная сторона дает +3 Множителя
-src/items.lua:3562		Power Mult	Множитель силы
-src/items.lua:3565		Each Power side scored gives +2 Mult	Каждая засчитанная сторона Силы дает +2 Множителя
-src/items.lua:3602		Rowan	Рябина
-src/items.lua:3605		+5 Mult if the combo contains at least three 1s	+5 Множителя, если Комбо содержит минимум три 1
-src/items.lua:3729		House Stamp	Штамп Фулл-Хауса
-src/items.lua:3732		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	Переброс Тройки навсегда улучшает Фулл-Хаус. Изнашивается при использовании.
-src/items.lua:3747 (+1 others)		Faded	Изношен
-src/items.lua:3761		Full House Upgraded	Фулл-Хаус улучшен
-src/items.lua:3769		Stamp	Штамп
-src/items.lua:3772		Rerolling a combo upgrades it permanently. Fades with use.	Переброс комбо навсегда улучшает его. Изнашивается при использовании.
-src/items.lua:3776		On Roll	При броске
-src/items.lua:3804		${combo} Upgraded	${combo} улучшено
-src/items.lua:3817		Gouda	Гауда
-src/items.lua:3820		Rerolling a Three Of A Kind gives 2¥	Переброс Тройки дает 2¥
-src/items.lua:3842		Pearl	Жемчужина
-src/items.lua:3845		+1¥ for every two scored 1s	+1¥ за каждые две засчитанные 1
-src/items.lua:3868		Queen's Jug	Кувшин королевы
-src/items.lua:3871		+1¥ for a Full House	+1¥ за Фулл-Хаус
-src/items.lua:3888		Star Biscuit	Звездное печенье
-src/items.lua:3891		Rolling 2+ dice while at 1 Bust gives 2¥	Бросок 2+ кубиков при 1 Басте дает 2¥
-src/items.lua:3916		Overtime Star	Звезда овертайма
-src/items.lua:3919		Gain a Bust Shield for scoring Star Bonanza	Получи Баст-щит за засчет Звездной Бонанзы
-src/items.lua:3932		Already shielded	Щит уже есть
-src/items.lua:3939		Trotter	Свиная ножка
-src/items.lua:3942		Pig Points x2	Свиные Очки x2
-src/items.lua:3957		Piglet	Поросёнок
-src/items.lua:3960		+3 Mult for rerolling 3 or more Pig sides	+3 Множителя за переброс 3 или более Свиных сторон
-src/items.lua:3979		Chew Toy	Жевательная игрушка
-src/items.lua:3982		1 in 6 chance to spawn a coin when rerolling a Pig side	Шанс 1 из 6 создать монетку при перебросе Свиной стороны
-src/items.lua:4037		Paw	Лапка
-src/items.lua:4040		Rolling a single die adds +2 Mult	Бросок одного кубика дает +2 Множителя
-src/items.lua:4053		Incel	Инцел
-src/items.lua:4056		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	Переброс комбо с Парой дает +100 Очков и +1 Множитель
-src/items.lua:4086		Scoring a Full House spawns a ghost die	Засчет Фулл-Хауса создает призрачный кубик
-src/items.lua:4100 (+5 others)		Ghost!	Призрак!
-src/items.lua:4106		Ghostanza	Призраканза
-src/items.lua:4109		Scoring a Star Bonanza spawns 4 ghost dice	Засчет Звездной Бонанзы создает 4 призрачных кубика
-src/items.lua:4129		Ghost Biscuit	Призрачное печенье
-src/items.lua:4132		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	Брось ровно 1 кубик — если выпадет 5 или 6, создаст призрачный кубик
-src/items.lua:4152		Coin Biscuit	Монетное печенье
-src/items.lua:4155		Roll exactly 1 die - if it's a 2, +1¥	Брось ровно 1 кубик — если выпадет 2, +1¥
-src/items.lua:4176		Mult Biscuit	Множительное печенье
-src/items.lua:4179		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	Брось ровно 1 кубик — если выпадет 3 или 4, +1 Множитель
-src/items.lua:4197		Flask Of Ghost	Фляга призрака
-src/items.lua:4200		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	Переброс комбо с Тройкой создает 2 призрачных кубика
-src/items.lua:4222		Bone	Кость
-src/items.lua:4225		Combos containing a ghost die score +100 Points	Комбо с призрачным кубиком приносят +100 Очков
-src/items.lua:4243		Razor	Бритва
-src/items.lua:4246		1 in 3 chance to spawn a ghost die on Bust	Шанс 1 из 3 создать призрачный кубик при Басте
-src/items.lua:4269		Scared Straight	Напуганный до Стрита
-src/items.lua:4272		Scoring a Straight spawns a ghost die	Засчет Стрита создает призрачный кубик
-src/items.lua:4295		Cell	Клетка
-src/items.lua:4298		Start each turn with a Bust Shield	Начинай каждый ход с Баст-щитом
-src/items.lua:4309		shield!	щит!
-src/items.lua:4318		Jade Bracelet	Нефритовый браслет
-src/items.lua:4321		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	Шанс 3 из 4 заблокировать полный провал.\nОсталось использований: ${dynamic}.
-src/items.lua:4344		Shattered!	Разбит!
-src/items.lua:4359		Four Cell	Четырехклеточник
-src/items.lua:4362		If you would bust, each unrolled 4 gives a 20% chance to cancel it	Если выпадет Баст, каждая неброшенная 4 дает 20% шанс отменить его
-src/items.lua:4389		Candle	Свеча
-src/items.lua:4390		1 in 2 chance to turn an instant wipe into a single Bust	Шанс 1 из 2 превратить полный провал в один Баст
-src/items.lua:4401		oof	уф
-src/items.lua:4413		Reduced!	Смягчено!
-src/items.lua:4425		Anis Star	Бадьян
-src/items.lua:4428		Bust Limit +1	Лимит бастов +1
-src/items.lua:4502		Soft Wipes	Мягкие провалы
-src/items.lua:4505		Wiping doesn't clear dice or score	Провал не очищает кубики и не сбрасывает счёт
-src/items.lua:4524		Taro Jelly	Желе таро
-src/items.lua:4527		Scoring 5s flips them to 6s	Засчет 5 переворачивает их в 6
-src/items.lua:4541		Osmanthus Jelly	Османтусовое желе
-src/items.lua:4544		Scoring 1s flips them to 3s	Засчет 1 переворачивает их в 3
-src/items.lua:4560		Sludge Jelly	Желе из жижи
-src/items.lua:4563		2s always reroll into 3s	2 всегда перебрасываются в 3
-src/items.lua:4588		Bubblegum Jelly	Жвачное желе
-src/items.lua:4591		3s always reroll into 5s	3 всегда перебрасываются в 5
-src/items.lua:4616		Flip Flop	Флип-флоп
-src/items.lua:4620		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	Нечетные числа выпадают четными и наоборот.\nНе действует на монетки.
-src/items.lua:4648		Second Chance Jelly	Желе второго шанса
-src/items.lua:4652		1s can't reroll into 1s\nDoesn't affect coins.	1 не могут переброситься в 1\nНе действует на монетки.
-src/items.lua:4680		Knucklebone	Бабка
-src/items.lua:4683		+1 Bust Limit, -1 Turn Limit 	+1 лимит Бастов, -1 лимит Ходов 
-src/items.lua:4706		Turn Plus Bust Minus	Ход плюс Баст минус
-src/items.lua:4709		-1 Bust Limit, +1 Turn Limit 	-1 лимит Бастов, +1 лимит Ходов 
-src/items.lua:4732		Loopongo	Лупонго
-src/items.lua:4735		Straights can loop	Стриты могут зацикливаться
-src/items.lua:4773		Lotus Loan	Лотус-кредит
-src/items.lua:4776		Free money?	Бесплатные деньги?
-src/items.lua:4843 (+2 others)		Even Bad	Четные плохо
-src/items.lua:4844		-50 Points per scored even die	-50 Очков за каждый засчитанный четный кубик
-src/items.lua:4863 (+2 others)		Odd Bad	Нечетные плохо
-src/items.lua:4864		-1 Mult per scored odd die	-1 Множитель за каждый засчитанный нечетный кубик
-src/items.lua:4883		-150 Points per scored even die	-150 Очков за каждый засчитанный четный кубик
-src/items.lua:4902		-3 Mult per scored odd die	-3 Множителя за каждый засчитанный нечетный кубик
-src/items.lua:4921 (+1 others)		-200 Points per scored even die	-200 Очков за каждый засчитанный четный кубик
-src/items.lua:4940 (+1 others)		-5 Mult per scored odd die	-5 Множителя за каждый засчитанный нечетный кубик
-src/items.lua:4958		Points -100	Очки -100
-src/items.lua:4959 (+1 others)		-100 Points	-100 Очков
-src/items.lua:4973		Points -150	Очки -150
-src/items.lua:4974		-150 Points	-150 Очков
-src/items.lua:4987		Points -250	Очки -250
-src/items.lua:4988		-250 Points	-250 Очков
-src/items.lua:5001		Mult -1	Множитель -1
-src/items.lua:5002		-1 Mult	-1 Множитель
-src/items.lua:5015		Mult -2	Множитель -2
-src/items.lua:5016		-2 Mult	-2 Множителя
-src/items.lua:5029		Mult -4	Множитель -4
-src/items.lua:5030		-4 Mult	-4 Множителя
-src/items.lua:5043		Half Points	Половина очков
-src/items.lua:5044		Halves the Points	Делит Очки пополам
-src/items.lua:5059		Half Mult	Половина множителя
-src/items.lua:5060		Halves the Mult	Делит Множитель пополам
-src/items.lua:5075 (+1 others)		Bad Momentum	Плохая инерция
-src/items.lua:5076		Start each turn with -2 Momentum	Начни каждый Ход с -2 Инерции
-src/items.lua:5086		-2 Momentum	-2 Инерции
-src/items.lua:5092		-1 Momentum on score	-1 Инезция при засчете
-src/items.lua:5102		-1 Momentum	-1 Инерция
-src/items.lua:5107		Sore Loser	Неудачник
-src/items.lua:5108		Bust resets Momentum	Баст сбрасывает Инерцию
-src/items.lua:5124		Two Left Feet	Две левых ноги
-src/items.lua:5125		-100 Points for rolling exactly 2 dice	-100 Очков за переброс ровно 2 кубиков
-src/items.lua:5141		6s and 4s to 1s	6 и 4 в 1
-src/items.lua:5142		6s and 4s always reroll into 1s	6 и 4 всегда перебрасываются в 1
-src/items.lua:5172		6s to 1s	6 в 1
-src/items.lua:5173		6s always reroll into 1s	6 всегда перебрасываются в 1
-src/items.lua:5204		Minus Max Bust	Минус лимит бастов
-src/items.lua:5205		Bust Limit -1	Лимит бастов -1
-src/items.lua:5222		Turn Down Power Up	Меньше Ходов, больше Силы
-src/items.lua:5223		Turn Limit -1, Power Limit +2	Лимит Ходов -1, лимит Силы +2
-src/items.lua:5248 (+1 others)		Cursed Score	Проклятый счет
-src/items.lua:5254 (+1 others)		Feels bad for you	Сочувствую тебе
-src/items.lua:5255		Each time you score, 1 random die takes damage	При каждом засчете 1 случайный кубик получает урон
-src/items.lua:5272 (+1 others)		cursed!	проклят!
-src/items.lua:5284		Each time you bank, 5 random dice take damage	При каждом сбережении 5 случайных кубиков получают урон
-src/items.lua:5311		Small Minded	Узколобость
-src/items.lua:5312		Combos above 4 dice give no score	Комбо из более чем 4 кубиков не приносят очков
-src/items.lua:5350		Bad Threes	Плохие трёшки
-src/items.lua:5351		-3 Mult per scored 3	-3 Множителя за каждую засчитанную 3
-src/items.lua:5368		Bad Fours	Плохие четверки
-src/items.lua:5369		-4 Mult per scored 4	-4 Множителя за каждую засчитанную 4
-src/items.lua:5386		Bad Sixes	Плохие шестерки
-src/items.lua:5387		-6 Mult per scored 6	-6 Множителей за каждую засчитанную 6
-src/items.lua:5405		Pair Aversion	Неприязнь к парам
-src/items.lua:5406		Combos containing a Pair -3 Mult	Комбо с Парой дают -3 Множителя
-src/items.lua:5426		Triple Trouble	Тройная беда
-src/items.lua:5427		Combos containing Three Of A Kind -4 Mult	Комбо с Тройкой дают -4 Множителя
-src/items.lua:5451		No Four Kind	Без Каре
-src/items.lua:5452		Four Of A Kind gives no score	Каре не приносит очков
-src/items.lua:5477		Empty House	Без Фулл-Хауса
-src/items.lua:5478		Full House gives no score	Фулл-Хаус не приносит очков
-src/items.lua:5504		No Bonanza	Без Бонанзы
-src/items.lua:5505		Star Bonanza gives no score	Звездная Бонанза не приносит очков
-src/items.lua:5531		Slippery 6s	Скользкие шестерки
-src/items.lua:5532		Auto-reroll dice that show a 6	Автоматически перебрасывает кубики, показывающие 6
-src/items.lua:5550		Stupid Dice	Глупые кубики
-src/items.lua:5551		Dice randomly reroll on their own.	Кубики случайно перебрасываются сами по себе.
-src/items.lua:5641		Slippery Threes	Скользкие трёшки
-src/items.lua:5642		Auto-reroll dice that show a 3, score 33 Points for each	Автоматически перебрасывает кубики, показывающие 3, дает 33 Очка за каждый
-src/items.lua:5663 (+4 others)		Bad Tooth	Плохой зуб
-src/items.lua:5664		-3 Mult	-3 Множителя
-src/items.lua:5692		Dice Limit -1	Лимит кубиков -1
-src/items.lua:5753 (+12 others)		Dues	Взносы
-src/items.lua:5754		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	Перебрасывает все кубики и монетки.\n5% шанс сработать при броске кубиков.
-src/items.lua:5775		Rerolled!	Переброшены!
-src/items.lua:5781		Rerolls a single random coin.\n5% chance to activate on dice rolls.	Перебрасывает одну случайную монетку.\n5% шанс сработать при броске кубиков.
-src/items.lua:5803		Coin rerolled!	Монетка переброшена!
-src/items.lua:5809		All dice roll 1s.\n5% chance to activate on dice rolls.	На всех кубиках выпадают 1.\n5% шанс сработать при броске кубиков.
-src/items.lua:5836		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	Наносит 4 урона, случайно распределенного между кубиками.\n5% шанс сработать при броске кубиков.
-src/items.lua:5853 (+1 others)		No dice!	Нет кубиков!
-src/items.lua:5862		Cursed!	Прокляты!
-src/items.lua:5869		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	Наносит 1 урон всем кубикам.\n5% шанс сработать при броске кубиков.
-src/items.lua:5893		Damaged!	Повреждены!
-src/items.lua:5899		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	Наносит 2 урона выбранному кубику.\n5% шанс сработать при броске кубиков.
-src/items.lua:5921 (+4 others)		Select 1 die	Выбери 1 кубик
-src/items.lua:5931		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	Добавляет 1 сторону Баста выбранному кубику.\n5% шанс сработать при броске кубиков.
-src/items.lua:5964 (+2 others)		No free side	Нет свободной стороны
-src/items.lua:5975		Destroy the selected die.\n5% chance to activate on dice rolls.	Уничтожает выбранный кубик.\n5% шанс сработать при броске кубиков.
-src/items.lua:6007		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	Добавляет 1 сторону Трещины выбранному кубику.\n5% шанс сработать при броске кубиков.
-src/items.lua:6051		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	Добавляет 1 сторону Суда выбранному кубику.\n5% шанс сработать при броске кубиков.
-src/items.lua:6095		+1 Bust.\n5% chance to activate on dice rolls.	+1 Баст.\n5% шанс сработать при броске кубиков.
-src/items.lua:6111		+1 Bust	+1 Баст
-src/items.lua:6122		+3 Bust.\n5% chance to activate on dice rolls.	+3 Баста.\n5% шанс сработать при броске кубиков.
-src/items.lua:6138		+3 Bust	+3 Баста
-src/items.lua:6149		-1 Turn.\n5% chance to activate on dice rolls.	-1 Ход.\n5% шанс сработать при броске кубиков.
-src/items.lua:6166		-1 Turn	-1 Ход
-src/items.lua:6179		Fish Bucket	Ведро с рыбой
-src/items.lua:6189		No fish power!	Нет рыбьей силы!
-src/items.lua:6199		+15 Fish!	+15 Рыбы!
-src/items.lua:6204		Fish Offering	Рыбное подношение
-src/items.lua:6205		-10 §, -5% difficulty	-10 §, -5% сложности
-src/items.lua:6214		Need 10 fish!	Нужно 10 рыбы!
-src/items.lua:6221		-5% difficulty!	-5% сложности!
-src/items.lua:6226		Option Call	Колл-опцион
-src/items.lua:6236		Need 20 fish!	Нужно 20 рыбы!
-src/items.lua:6252		Pump	Памп
-src/items.lua:6253		+10 § price at the next market	+10 § к цене на следующем рынке
-src/items.lua:6263		Price pumped!	Цена взвинчена!
-src/items.lua:6268		Dump	Дамп
-src/items.lua:6269		-10 § price at the next market	-10 § к цене на следующем рынке
-src/items.lua:6279		Price dumped!	Цена обрушена!
-src/items.lua:6286		Roe	Икра
-src/items.lua:6287		+3 § at the start of each level	+3 § в начале каждого уровня
-src/items.lua:6308		Whale Oil	Китовый жир
-src/items.lua:6309		+1 Points per § on score	+1 Очко за каждую § при засчете
-src/items.lua:6323		Carp Aspic	Заливное из карпа
-src/items.lua:6324		+1 Mult per 5 § spent this level	+1 Множитель за каждые 5 §, потраченные на этом уровне
-src/items.lua:6332		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT} Множителя, получает +1 за каждые 5 §, потраченные на этом уровне
-src/items.lua:6355		Piranha	Пиранья
-src/items.lua:6356		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5 Множителя.\nСъедает 10 § в начале каждого уровня.\nЕсли нечем покормить, вместо этого съедает кубик.
-src/items.lua:6377		Ate a die!	Съела кубик!
-src/items.lua:6379		Hungry!	Голодная!
-src/items.lua:6389		Barnacle	Морской жёлудь
-src/items.lua:6390		+1 § per 10 § held at the start of each level	+1 § за каждые 10 § в запасе в начале каждого уровня
-src/items.lua:6413		Ball Gag	Кляп-шарик
-src/items.lua:6414		Dice pip becomes 1	Значение кубика становится 1
-src/items.lua:6432		Peanut	Арахис
-src/items.lua:6433		Dice pip becomes 2	Значение кубика становится 2
-src/items.lua:6451		Wood Sorrel	Кислица
-src/items.lua:6452		Dice pip becomes 3	Значение кубика становится 3
-src/items.lua:6470		Picture Frame	Фоторамка
-src/items.lua:6471		Dice pip becomes 4	Значение кубика становится 4
-src/items.lua:6489		Paper Star	Бумажная звезда
-src/items.lua:6490		Dice pip becomes 5	Значение кубика становится 5
-src/items.lua:6508		Honeycomb	Соты
-src/items.lua:6509		Dice pip becomes 6	Значение кубика становится 6
-src/items.lua:6528		Scrambled Eggs	Яичница-болтунья
-src/items.lua:6529		Dice pip becomes ???	Значение кубика становится ???
-src/items.lua:6556		Maths Test	Тест по математике
-src/items.lua:6559		Spawn 0-6 random numeracy foods	Создает 0-6 случайных математических закусок
-src/items.lua:6589		Result: $grade / $total	Результат: $grade / $total
-src/items.lua:6600		Clown Shoes	Клоунские ботинки
-src/items.lua:6603		Nudge all dice either -1 or +3 pips	Сдвигает все кубики на -1 или +3 значения
-src/items.lua:6612 (+1 others)		roll dice first	сначала брось кубики
-src/items.lua:6630		Bamboozle	Надувательство
-src/items.lua:6633		Nudge all dice individually between +0 and +2 pips.	Сдвигает каждый кубик по отдельности на значение от +0 до +2.
+src/items.lua:1310		not rolled?	
+src/items.lua:1323		Bonus Puke	Бонусная рвота
+src/items.lua:1343		Mult Puke	Множительная рвота
+src/items.lua:1358		Mult Side Added	Множитель добавлен
+src/items.lua:1363		Debust Puke	Дебаст-рвота
+src/items.lua:1383		Pig Puke	Свиная рвота
+src/items.lua:1403		Power Puke	Сильная рвота
+src/items.lua:1424		Stuck Puke	Липкая рвота
+src/items.lua:1425		Add 1 Stuck side	Добавляет 1 Липкую сторону
+src/items.lua:1439		Stuck Side Added	Добавлена Липкая сторона
+src/items.lua:1444		Money Puke	Денежная рвота
+src/items.lua:1459		Golden Side Added	Добавлена Золотая сторона
+src/items.lua:1464		Skip Puke	Пропускная рвота
+src/items.lua:1484		Mirror Puke	Зеркальная рвота
+src/items.lua:1485		Add 1 Mirror side	Добавляет 1 Зеркальную сторону
+src/items.lua:1499		Mirror Side Added	Добавлена Зеркальная сторона
+src/items.lua:1504		Cracked Puke	Треснувшая рвота
+src/items.lua:1505		Add 1 Cracked side	Добавляет 1 Треснувшую сторону
+src/items.lua:1519 (+2 others)		Cracked Side Added	Добавлена Треснувшая сторона
+src/items.lua:1524		Hardy Puke	Выносливая рвота
+src/items.lua:1525		Add 1 Hardy side	Добавляет 1 Выносливую сторону
+src/items.lua:1539		Hardy Side Added	Добавлена Выносливая сторона
+src/items.lua:1544		Doom Puke	Суд-рвота
+src/items.lua:1545		Add 1 Doom side	Добавляет 1 сторону Суда
+src/items.lua:1559 (+2 others)		Doom Side Added	Добавлена сторона Суда
+src/items.lua:1564		Bust Puke	Баст-рвота
+src/items.lua:1565		Add 1 Bust side	Добавляет 1 Баст сторону
+src/items.lua:1579 (+2 others)		Bust Side Added	Добавлена Баст сторона
+src/items.lua:1584		Finger	Палец
+src/items.lua:1585		Puke a special effect out	Заставляет кубик вытошнить специальный эффект
+src/items.lua:1609		Emetique (TM)	Эметик (ТМ)
+src/items.lua:1610		Puke all special effects out	Заставляет кубик вытошнить все специальные эффекты
+src/items.lua:1650		Pig Run	Свиной забег
+src/items.lua:1653		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	Свиные стороны приносят +${dynamic} Очков, получает +5 за каждую переброшенную свинью в этом ходу. Сбрасывается каждый ход.
+src/items.lua:1677		pig bonus +${amount}!	свиной бонус +${amount}!
+src/items.lua:1682		Thurible	Кадило
+src/items.lua:1685		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic} Множителя, получает +1 Множитель каждый раз, когда уничтожен кубик
+src/items.lua:1699 (+1 others)		+1 mult	+1 Множитель
+src/items.lua:1712		Aging Baby	Стареющий малыш
+src/items.lua:1715		+${dynamic} Points, loses 10 each time it activates	+${dynamic} Очков, теряет 10 при каждой активации
+src/items.lua:1738		Growing Baby	Растущий малыш
+src/items.lua:1741		+${dynamic} Points, gains +1 for each die rolled	+${dynamic} Очков, получает +1 за каждый брошенный кубик
+src/items.lua:1757		+${amount} pts!	+${amount} Очков!
+src/items.lua:1768		Bleeding Baby	Кровоточащий младенец
+src/items.lua:1771		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	+${dynamic} Множителя, получает +1 Множитель при каждом Басте, сбрасывается при Провале
+src/items.lua:1801		Grudge Baby	Младенец-обида
+src/items.lua:1804		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic} Множителя, теряет 1 Множитель при каждом Сбережении
+src/items.lua:1820		-1 mult	-1 Множитель
+src/items.lua:1832		Glass Gecko	Стеклянный геккон
+src/items.lua:1833		+10 Mult, destroyed on Bust	+10 Множителя, уничтожен на Басте
+src/items.lua:1850		Belly	Брюшко
+src/items.lua:1853		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic} Множителя, получает +0,1 Множитель каждый раз, когда съедена закуска
+src/items.lua:1868		+0.1 mult	+0,1 Множитель
+src/items.lua:1886		Worm	Червь
+src/items.lua:1889		+2 Mult	+2 Множителя
+src/items.lua:1900		Mahjong Tile	Фишка Маджонг
+src/items.lua:1903		+4 Mult	+4 Множителя
+src/items.lua:1915		Clam	Моллюск
+src/items.lua:1918		+50 Points	+50 Очков
+src/items.lua:1930		CD	CD
+src/items.lua:1933		+10 Mult, -2 Mult for each die scored	+10 Множителя, -2 Множителя за каждый засчитанный кубик
+src/items.lua:1950		Papa	Папа
+src/items.lua:1953		+1 Mult per die scored	+1 множитель за каждый засчитанный кубик
+src/items.lua:1969		Powered Claw	Механическая клешня
+src/items.lua:1972		+5 Mult, uses 1 Power	+5 к множителю, расходует 1 Силу.
+src/items.lua:1987		POY SIAN	ПОЙ СИАН
+src/items.lua:1990		+40 Points for each unrolled 4	+40 Очков за каждую не брошенную четверку
+src/items.lua:2008		Hold The Ones	Придержи единицы
+src/items.lua:2011		+1 Mult for each unrolled 1	+1 Множитель за каждую не брошенную единицу
+src/items.lua:2032		Zero Bust Turbo	Зеро Баст Турбо
+src/items.lua:2035		Banking with no Busts starts next turn with 10 Momentum	Сбережение Очков без Бастов начинает следующий ход с 10 инерции
+src/items.lua:2050		10 momentum!	10 инерции!
+src/items.lua:2057		Mushieltador	Грищитадор
+src/items.lua:2060		Gain a Bust Shield when banking if your last combo was any Straight	Дает Баст-Щит при сбережении, если последнее Комбо было любым стритом
+src/items.lua:2086		Survival Instinct	Инстинкт выживания
+src/items.lua:2089		x2 Mult on 1 turn left	х2 Множителя когда остался 1 ход
+src/items.lua:2120		Mandarin Peel	Мандариновая корка
+src/items.lua:2123		+5 Mult for your first scored combo each turn	+5 Множителя на первое засчитанное Комбо на каждом ходу
+src/items.lua:2144		Octopus Ting	Осьминог Тинг
+src/items.lua:2147		x3 Mult for your first scored combo each level	х3 Множителя на первое засчитанное Комбо на каждом уровне
+src/items.lua:2172		Four Legged Star	Четырехногая звезда
+src/items.lua:2175		+300 Points for a combo containing Four Of A Kind	+300 Очков за Комбо содержащее Каре
+src/items.lua:2194		Minnesota Fats	Миннесота Фатс
+src/items.lua:2197		+200 Points for any Straight	+200 Очков за любой Стрит
+src/items.lua:2210		Bimber	Бимбер
+src/items.lua:2213		+200 Points for a Full House	+200 Очков за Фулл-Хаус
+src/items.lua:2227		Kind Berry Three	Три добрые ягоды
+src/items.lua:2230		+200 Points for Three Of A Kind	+200 Очков за Тройку
+src/items.lua:2244		Two Pair Cat	Кот Двух Пар
+src/items.lua:2247		+200 Points for a combo containing Two Pair	+200 Очков за Комбо содержащее Две Пары
+src/items.lua:2261		Just A Pair	Просто Пара
+src/items.lua:2264		+100 Points for a Pair	+100 Очков за Пару
+src/items.lua:2282		Fifteen Sum	Пятнашка
+src/items.lua:2285		x3 Mult if the scored dice sum to 15	х3 Множителя если сумма засчитанных кубиков равна 15
+src/items.lua:2305		Sumush	Сумаш
+src/items.lua:2308		x2 Mult if the scored dice sum to 10	х2 Множителя если сумма засчитанных кубиков равна 10
+src/items.lua:2327		Lil' Choy	Лил Чой
+src/items.lua:2330		x2 Mult when scoring 3 or fewer dice	х2 Множителя при засчете трех или менее кубиков
+src/items.lua:2348		Toad Hut	Жабья хижина
+src/items.lua:2351		x2 Mult for a combo containing Four Of A Kind	х2 Множителя за Комбо содержащее Каре
+src/items.lua:2373		Pink Top	Розовый топ
+src/items.lua:2376		x2 Mult for any Straight	х2 Множителя за любой Стрит
+src/items.lua:2391		Absinthe	Абсент
+src/items.lua:2394		x2 Mult for a Full House	х2 Множителя за Фулл-Хаус
+src/items.lua:2409		Three Legged Pirate	Трехногий пират
+src/items.lua:2412		x2 Mult for Three Of A Kind	х2 Множителя за Тройку
+src/items.lua:2428		Two Pair Fat Cat	Кот Толстяк Двух Пар
+src/items.lua:2431		x1.5 Mult for a combo containing Two Pair	х1,5 Множителя за Комбо содержащее Две Пары
+src/items.lua:2447		Pair Mult Dog	Пёс Множителя Пар
+src/items.lua:2450		x1.5 Mult for Pair, Two Pair and Three Pair	х1,5 Множителя за Пару, Две Пары и Три Пары
+src/items.lua:2467		Poppy	Мак
+src/items.lua:2470		x2 Mult for a combo containing three 6s	х2 Множителя за Комбо содержащее три шестерки
+src/items.lua:2486		Sunnies	Солнышки
+src/items.lua:2489		+0.5x Mult for each scored 2	+0,5х Множителя за каждую засчитанную двойку
+src/items.lua:2507		Cactus	Кактус
+src/items.lua:2510		+0.5x Mult per scored die	+0,5х Множителя за каждый засчитанный кубик
+src/items.lua:2528		Yolk	Желток
+src/items.lua:2531		Flipping a single coin +5 Mult	Бросок одной монетки дает +5 Множителя
+src/items.lua:2547		Lucky Leaf	Счастливый лист
+src/items.lua:2550		x2 Mult if a coin is scored	х2 Множителя, если засчитана монетка
+src/items.lua:2567		Soy Fish	Соевая рыба
+src/items.lua:2570		+1 Mult per scored coin	+1 Множитель за каждую засчитанную монетку
+src/items.lua:2581 (+1 others)		+${amount} mult	+${amount} множ
+src/items.lua:2588		Sardine	Сардина
+src/items.lua:2591		+50 Points per scored coin	+50 очков за каждую засчитанную монетку
+src/items.lua:2602		+${amount} pts	+${amount} очков
+src/items.lua:2611		Snake Hold	Змеиный захват
+src/items.lua:2614		Snake Eyes hold score	Пара единиц задерживает счет
+src/items.lua:2631		The Mask	Маска
+src/items.lua:2634		Combos with 6s hold score	Комбо с шестеркой задерживают счет
+src/items.lua:2652		Black Eye	Фингал
+src/items.lua:2655		Spawn a Black Eyed Pea on Bust	Создает Черноглазый горох на Басте
+src/items.lua:2663		Pea!	Горох!
+src/items.lua:2669		Pain Tolerance	Болевой порог
+src/items.lua:2672		+1 Mult on Bust	+1 Множитель на Басте
+src/items.lua:2680		+1 Mult	+1 Множитель
+src/items.lua:2686		Masochist Rock	Мазохистский Рок
+src/items.lua:2689		x2 Mult on Bust	x2 Множителя на Басте
+src/items.lua:2698		x2 Mult	x2 множ
+src/items.lua:2704		Palosanto	Палосанто
+src/items.lua:2707		If Mult is over 10: +5 Mult	Если множитель превышает 10: +5 Множителя
+src/items.lua:2720		Chestnut	Каштан
+src/items.lua:2723		+50 Points when any item triggers	+50 Очков когда любой предмет активируется
+src/items.lua:2736		Dolphin	Дельфин
+src/items.lua:2739		Spawns a random snack each level	Создает случайную закуску на каждом уровне
+src/items.lua:2763 (+1 others)		Snack!	Закуска!
+src/items.lua:2769		Lemonade Stand	Киоск с лимонадом
+src/items.lua:2772		Spawns a citrus slice each turn	Создает цитрусовую дольку на каждом ходу
+src/items.lua:2789		Crowd Pleaser	Любимец публики
+src/items.lua:2792		+50 Points per trinket on board	+50 очков за каждую безделушку
+src/items.lua:2809		Double Down	Упорность
+src/items.lua:2812		Flipping a single coin x2 Mult	х2 Множителя при броске одной монетки
+src/items.lua:2837		Just An Anxious Guy	Просто тревожный парень
+src/items.lua:2840		+4 Mult for Four Of A Kind	+4 Множителя за Каре
+src/items.lua:2854		Double Three Blibber	Двойной Тройной Блиббер
+src/items.lua:2857		+3 Mult for Three Of A Kind	+3 Множителя за Тройку
+src/items.lua:2870		Two Pair Mult Cat	Кот Множителя Двух Пар
+src/items.lua:2873		+4 Mult for Two Pair	+4 Множителя за Две Пары
+src/items.lua:2886		Pair Cat	Кот Пара
+src/items.lua:2889		+2 Mult for Pair, Two Pair and Three Pair	+2 Множителя за Пару, Две Пары и Три Пары
+src/items.lua:2906		Threes Gobber	Пожиратель троек
+src/items.lua:2909		+100 Points for a combo containing Three Of A Kind	+100 Очков за Комбо содержащее Тройку
+src/items.lua:2942		Gay Moth	Гей Мотылёк
+src/items.lua:2945		+60 Points for rerolling a 6	+60 очков за переброс шестерки
+src/items.lua:2964		Mini Goob	Мини-Губ
+src/items.lua:2967		+0.1 Mult per die rolled	+0,1 Множителя за каждый брошенный кубик
+src/items.lua:2982		Faster	Быстрее
+src/items.lua:2985		+1 Momentum	+1 Инерция
+src/items.lua:2993 (+1 others)		+1 momentum	+1 инерция
+src/items.lua:2998		Spite	Злоба
+src/items.lua:3001		On Bust, gain +1 Momentum	При Басте +1 к Инерции
+src/items.lua:3016		Shortbread Biscuit	Песочное печенье
+src/items.lua:3019		+100 Points for rolling a single die	+100 Очков за бросок одного кубика
+src/items.lua:3077		Banksia	Банксия
+src/items.lua:3080		Rerolling a Pair recharges Power	Переброс Пары восстанавливает Силу
+src/items.lua:3092 (+4 others)		Power Recharged	Сила восстановлена
+src/items.lua:3099		Lycheye	Личай
+src/items.lua:3100		Two Pair recharges Power	Две Пары восстанавливают Силу
+src/items.lua:3119		Bump Jug	Кувшин-удар
+src/items.lua:3122		Scoring a Full House recharges Power	Засчет Фулл-Хауса восстанавливает Силу
+src/items.lua:3139		Full Send	На полную
+src/items.lua:3142		Rolling 5 or more dice recharges Power	Бросок 5 или более кубиков восстанавливает Силу
+src/items.lua:3159		God Give Me Strength	Дай мне Бог сил
+src/items.lua:3162		Rolling a single die recharges Power	Бросок ровно одного кубика восстанавливает Силу
+src/items.lua:3183		High Roller	Хайроллер
+src/items.lua:3186		+1 Mult for each 6 scored	+1 Множитель за каждую засчитанную 6
+src/items.lua:3201		Low Ball	Лоуболл
+src/items.lua:3204		x2 Mult if all scored dice are 3 or under	х2 Множителя, если все засчитанные кубики равны 3 или меньше
+src/items.lua:3227		Even Now	Даже сейчас
+src/items.lua:3230		+50 Points per scored even die	+50 Очков за каждый засчитанный четный кубик
+src/items.lua:3247		Flesh Ring	Кольцо из плоти
+src/items.lua:3250		+1 Mult per scored odd die	+1 Множитель за каждый засчитанный нечетный кубик
+src/items.lua:3266		Goldfish	Золотая рыбка
+src/items.lua:3269		+2 Mult for each scored 5	+2 Множителя за каждую засчитанную 5
+src/items.lua:3284		Antler	Рог
+src/items.lua:3287		+2 Mult for each scored 2	+2 Множителя за каждую засчитанную 2
+src/items.lua:3302		Evil Eye	Дурной глаз
+src/items.lua:3305		+1 Mult for each scored 1	+1 Множитель за каждую засчитанную 1
+src/items.lua:3320		Lil Buddy	Лил Бадди
+src/items.lua:3323		+60 Points for each scored 6	+60 Очков за каждую засчитанную 6
+src/items.lua:3338		Eagle's Claw	Клешня орла
+src/items.lua:3341		+100 Points for each scored 1	+100 Очков за каждую засчитанную 1
+src/items.lua:3356		Fast Glasses	Быстрые очки
+src/items.lua:3359		+100 Points for each scored 2	+100 Очков за каждую засчитанную 2
+src/items.lua:3374		Shard	Осколок
+src/items.lua:3377		+1 Mult for each scored 3	+1 Множитель за каждую засчитанную 3
+src/items.lua:3392		Shrimp	Креветка
+src/items.lua:3395		+40 Points for each scored 4	+40 Очков за каждую засчитанную 4
+src/items.lua:3433		Stuck Bonus	Липкий бонус
+src/items.lua:3436		Each Stuck side scored gives +100 Points	Каждая засчитанная Липкая сторона дает +100 Очков
+src/items.lua:3455		Bonus Bonus	Бонусный бонус
+src/items.lua:3458		Each Bonus side scored gives +100 Points	Каждая засчитанная Бонусная сторона дает +100 Очков
+src/items.lua:3477		Power Bonus	Бонус силы
+src/items.lua:3480		Each Power side scored gives +100 Points	Каждая засчитанная сторона Силы дает +100 Очков
+src/items.lua:3523		Stuck Mult	Липкий множитель
+src/items.lua:3526		Each Stuck side scored gives +4 Mult	Каждая засчитанная Липкая сторона дает +4 Множителя
+src/items.lua:3545		Bonus Mult	Бонусный множитель
+src/items.lua:3548		Each Bonus side scored gives +3 Mult	Каждая засчитанная Бонусная сторона дает +3 Множителя
+src/items.lua:3566		Power Mult	Множитель силы
+src/items.lua:3569		Each Power side scored gives +2 Mult	Каждая засчитанная сторона Силы дает +2 Множителя
+src/items.lua:3606		Rowan	Рябина
+src/items.lua:3609		+5 Mult if the combo contains at least three 1s	+5 Множителя, если Комбо содержит минимум три 1
+src/items.lua:3733		House Stamp	Штамп Фулл-Хауса
+src/items.lua:3736		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	Переброс Тройки навсегда улучшает Фулл-Хаус. Изнашивается при использовании.
+src/items.lua:3751 (+1 others)		Faded	Изношен
+src/items.lua:3765		Full House Upgraded	Фулл-Хаус улучшен
+src/items.lua:3773		Stamp	Штамп
+src/items.lua:3776		Rerolling a combo upgrades it permanently. Fades with use.	Переброс комбо навсегда улучшает его. Изнашивается при использовании.
+src/items.lua:3780		On Roll	При броске
+src/items.lua:3808		${combo} Upgraded	${combo} улучшено
+src/items.lua:3821		Gouda	Гауда
+src/items.lua:3824		Rerolling a Three Of A Kind gives 2¥	Переброс Тройки дает 2¥
+src/items.lua:3846		Pearl	Жемчужина
+src/items.lua:3849		+1¥ for every two scored 1s	+1¥ за каждые две засчитанные 1
+src/items.lua:3872		Queen's Jug	Кувшин королевы
+src/items.lua:3875		+1¥ for a Full House	+1¥ за Фулл-Хаус
+src/items.lua:3892		Star Biscuit	Звездное печенье
+src/items.lua:3895		Rolling 2+ dice while at 1 Bust gives 2¥	Бросок 2+ кубиков при 1 Басте дает 2¥
+src/items.lua:3920		Overtime Star	Звезда овертайма
+src/items.lua:3923		Gain a Bust Shield for scoring Star Bonanza	Получи Баст-щит за засчет Звездной Бонанзы
+src/items.lua:3936		Already shielded	Щит уже есть
+src/items.lua:3943		Trotter	Свиная ножка
+src/items.lua:3946		Pig Points x2	Свиные Очки x2
+src/items.lua:3961		Piglet	Поросёнок
+src/items.lua:3964		+3 Mult for rerolling 3 or more Pig sides	+3 Множителя за переброс 3 или более Свиных сторон
+src/items.lua:3983		Chew Toy	Жевательная игрушка
+src/items.lua:3986		1 in 6 chance to spawn a coin when rerolling a Pig side	Шанс 1 из 6 создать монетку при перебросе Свиной стороны
+src/items.lua:4041		Paw	Лапка
+src/items.lua:4044		Rolling a single die adds +2 Mult	Бросок одного кубика дает +2 Множителя
+src/items.lua:4057		Incel	Инцел
+src/items.lua:4060		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	Переброс комбо с Парой дает +100 Очков и +1 Множитель
+src/items.lua:4090		Scoring a Full House spawns a ghost die	Засчет Фулл-Хауса создает призрачный кубик
+src/items.lua:4104 (+5 others)		Ghost!	Призрак!
+src/items.lua:4110		Ghostanza	Призраканза
+src/items.lua:4113		Scoring a Star Bonanza spawns 4 ghost dice	Засчет Звездной Бонанзы создает 4 призрачных кубика
+src/items.lua:4133		Ghost Biscuit	Призрачное печенье
+src/items.lua:4136		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	Брось ровно 1 кубик — если выпадет 5 или 6, создаст призрачный кубик
+src/items.lua:4156		Coin Biscuit	Монетное печенье
+src/items.lua:4159		Roll exactly 1 die - if it's a 2, +1¥	Брось ровно 1 кубик — если выпадет 2, +1¥
+src/items.lua:4180		Mult Biscuit	Множительное печенье
+src/items.lua:4183		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	Брось ровно 1 кубик — если выпадет 3 или 4, +1 Множитель
+src/items.lua:4201		Flask Of Ghost	Фляга призрака
+src/items.lua:4204		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	Переброс комбо с Тройкой создает 2 призрачных кубика
+src/items.lua:4226		Bone	Кость
+src/items.lua:4229		Combos containing a ghost die score +100 Points	Комбо с призрачным кубиком приносят +100 Очков
+src/items.lua:4247		Razor	Бритва
+src/items.lua:4250		1 in 3 chance to spawn a ghost die on Bust	Шанс 1 из 3 создать призрачный кубик при Басте
+src/items.lua:4273		Scared Straight	Напуганный до Стрита
+src/items.lua:4276		Scoring a Straight spawns a ghost die	Засчет Стрита создает призрачный кубик
+src/items.lua:4299		Cell	Клетка
+src/items.lua:4302		Start each turn with a Bust Shield	Начинай каждый ход с Баст-щитом
+src/items.lua:4313		shield!	щит!
+src/items.lua:4322		Jade Bracelet	Нефритовый браслет
+src/items.lua:4325		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	Шанс 3 из 4 заблокировать полный провал.\nОсталось использований: ${dynamic}.
+src/items.lua:4348		Shattered!	Разбит!
+src/items.lua:4363		Four Cell	Четырехклеточник
+src/items.lua:4366		If you would bust, each unrolled 4 gives a 20% chance to cancel it	Если выпадет Баст, каждая неброшенная 4 дает 20% шанс отменить его
+src/items.lua:4393		Candle	Свеча
+src/items.lua:4394		1 in 2 chance to turn an instant wipe into a single Bust	Шанс 1 из 2 превратить полный провал в один Баст
+src/items.lua:4405		oof	уф
+src/items.lua:4417		Reduced!	Смягчено!
+src/items.lua:4429		Anis Star	Бадьян
+src/items.lua:4432		Bust Limit +1	Лимит бастов +1
+src/items.lua:4506		Soft Wipes	Мягкие провалы
+src/items.lua:4509		Wiping doesn't clear dice or score	Провал не очищает кубики и не сбрасывает счёт
+src/items.lua:4528		Taro Jelly	Желе таро
+src/items.lua:4531		Scoring 5s flips them to 6s	Засчет 5 переворачивает их в 6
+src/items.lua:4545		Osmanthus Jelly	Османтусовое желе
+src/items.lua:4548		Scoring 1s flips them to 3s	Засчет 1 переворачивает их в 3
+src/items.lua:4564		Sludge Jelly	Желе из жижи
+src/items.lua:4567		2s always reroll into 3s	2 всегда перебрасываются в 3
+src/items.lua:4592		Bubblegum Jelly	Жвачное желе
+src/items.lua:4595		3s always reroll into 5s	3 всегда перебрасываются в 5
+src/items.lua:4620		Flip Flop	Флип-флоп
+src/items.lua:4624		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	Нечетные числа выпадают четными и наоборот.\nНе действует на монетки.
+src/items.lua:4652		Second Chance Jelly	Желе второго шанса
+src/items.lua:4656		1s can't reroll into 1s\nDoesn't affect coins.	1 не могут переброситься в 1\nНе действует на монетки.
+src/items.lua:4684		Knucklebone	Бабка
+src/items.lua:4687		+1 Bust Limit, -1 Turn Limit 	+1 лимит Бастов, -1 лимит Ходов 
+src/items.lua:4710		Turn Plus Bust Minus	Ход плюс Баст минус
+src/items.lua:4713		-1 Bust Limit, +1 Turn Limit 	-1 лимит Бастов, +1 лимит Ходов 
+src/items.lua:4736		Loopongo	Лупонго
+src/items.lua:4739		Straights can loop	Стриты могут зацикливаться
+src/items.lua:4777		Lotus Loan	Лотус-кредит
+src/items.lua:4780		Free money?	Бесплатные деньги?
+src/items.lua:4847 (+2 others)		Even Bad	Четные плохо
+src/items.lua:4848		-50 Points per scored even die	-50 Очков за каждый засчитанный четный кубик
+src/items.lua:4867 (+2 others)		Odd Bad	Нечетные плохо
+src/items.lua:4868		-1 Mult per scored odd die	-1 Множитель за каждый засчитанный нечетный кубик
+src/items.lua:4887		-150 Points per scored even die	-150 Очков за каждый засчитанный четный кубик
+src/items.lua:4906		-3 Mult per scored odd die	-3 Множителя за каждый засчитанный нечетный кубик
+src/items.lua:4925 (+1 others)		-200 Points per scored even die	-200 Очков за каждый засчитанный четный кубик
+src/items.lua:4944 (+1 others)		-5 Mult per scored odd die	-5 Множителя за каждый засчитанный нечетный кубик
+src/items.lua:4962		Points -100	Очки -100
+src/items.lua:4963 (+1 others)		-100 Points	-100 Очков
+src/items.lua:4977		Points -150	Очки -150
+src/items.lua:4978		-150 Points	-150 Очков
+src/items.lua:4991		Points -250	Очки -250
+src/items.lua:4992		-250 Points	-250 Очков
+src/items.lua:5005		Mult -1	Множитель -1
+src/items.lua:5006		-1 Mult	-1 Множитель
+src/items.lua:5019		Mult -2	Множитель -2
+src/items.lua:5020		-2 Mult	-2 Множителя
+src/items.lua:5033		Mult -4	Множитель -4
+src/items.lua:5034		-4 Mult	-4 Множителя
+src/items.lua:5047		Half Points	Половина очков
+src/items.lua:5048		Halves the Points	Делит Очки пополам
+src/items.lua:5063		Half Mult	Половина множителя
+src/items.lua:5064		Halves the Mult	Делит Множитель пополам
+src/items.lua:5079 (+1 others)		Bad Momentum	Плохая инерция
+src/items.lua:5080		Start each turn with -2 Momentum	Начни каждый Ход с -2 Инерции
+src/items.lua:5090		-2 Momentum	-2 Инерции
+src/items.lua:5096		-1 Momentum on score	-1 Инезция при засчете
+src/items.lua:5106		-1 Momentum	-1 Инерция
+src/items.lua:5111		Sore Loser	Неудачник
+src/items.lua:5112		Bust resets Momentum	Баст сбрасывает Инерцию
+src/items.lua:5128		Two Left Feet	Две левых ноги
+src/items.lua:5129		-100 Points for rolling exactly 2 dice	-100 Очков за переброс ровно 2 кубиков
+src/items.lua:5145		6s and 4s to 1s	6 и 4 в 1
+src/items.lua:5146		6s and 4s always reroll into 1s	6 и 4 всегда перебрасываются в 1
+src/items.lua:5176		6s to 1s	6 в 1
+src/items.lua:5177		6s always reroll into 1s	6 всегда перебрасываются в 1
+src/items.lua:5208		Minus Max Bust	Минус лимит бастов
+src/items.lua:5209		Bust Limit -1	Лимит бастов -1
+src/items.lua:5226		Turn Down Power Up	Меньше Ходов, больше Силы
+src/items.lua:5227		Turn Limit -1, Power Limit +2	Лимит Ходов -1, лимит Силы +2
+src/items.lua:5252 (+1 others)		Cursed Score	Проклятый счет
+src/items.lua:5258 (+1 others)		Feels bad for you	Сочувствую тебе
+src/items.lua:5259		Each time you score, 1 random die takes damage	При каждом засчете 1 случайный кубик получает урон
+src/items.lua:5276 (+1 others)		cursed!	проклят!
+src/items.lua:5288		Each time you bank, 5 random dice take damage	При каждом сбережении 5 случайных кубиков получают урон
+src/items.lua:5315		Small Minded	Узколобость
+src/items.lua:5316		Combos above 4 dice give no score	Комбо из более чем 4 кубиков не приносят очков
+src/items.lua:5354		Bad Threes	Плохие трёшки
+src/items.lua:5355		-3 Mult per scored 3	-3 Множителя за каждую засчитанную 3
+src/items.lua:5372		Bad Fours	Плохие четверки
+src/items.lua:5373		-4 Mult per scored 4	-4 Множителя за каждую засчитанную 4
+src/items.lua:5390		Bad Sixes	Плохие шестерки
+src/items.lua:5391		-6 Mult per scored 6	-6 Множителей за каждую засчитанную 6
+src/items.lua:5409		Pair Aversion	Неприязнь к парам
+src/items.lua:5410		Combos containing a Pair -3 Mult	Комбо с Парой дают -3 Множителя
+src/items.lua:5430		Triple Trouble	Тройная беда
+src/items.lua:5431		Combos containing Three Of A Kind -4 Mult	Комбо с Тройкой дают -4 Множителя
+src/items.lua:5455		No Four Kind	Без Каре
+src/items.lua:5456		Four Of A Kind gives no score	Каре не приносит очков
+src/items.lua:5481		Empty House	Без Фулл-Хауса
+src/items.lua:5482		Full House gives no score	Фулл-Хаус не приносит очков
+src/items.lua:5508		No Bonanza	Без Бонанзы
+src/items.lua:5509		Star Bonanza gives no score	Звездная Бонанза не приносит очков
+src/items.lua:5535		Slippery 6s	Скользкие шестерки
+src/items.lua:5536		Auto-reroll dice that show a 6	Автоматически перебрасывает кубики, показывающие 6
+src/items.lua:5554		Stupid Dice	Глупые кубики
+src/items.lua:5555		Dice randomly reroll on their own.	Кубики случайно перебрасываются сами по себе.
+src/items.lua:5645		Slippery Threes	Скользкие трёшки
+src/items.lua:5646		Auto-reroll dice that show a 3, score 33 Points for each	Автоматически перебрасывает кубики, показывающие 3, дает 33 Очка за каждый
+src/items.lua:5667 (+4 others)		Bad Tooth	Плохой зуб
+src/items.lua:5668		-3 Mult	-3 Множителя
+src/items.lua:5696		Dice Limit -1	Лимит кубиков -1
+src/items.lua:5757 (+12 others)		Dues	Взносы
+src/items.lua:5758		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	Перебрасывает все кубики и монетки.\n5% шанс сработать при броске кубиков.
+src/items.lua:5779		Rerolled!	Переброшены!
+src/items.lua:5785		Rerolls a single random coin.\n5% chance to activate on dice rolls.	Перебрасывает одну случайную монетку.\n5% шанс сработать при броске кубиков.
+src/items.lua:5807		Coin rerolled!	Монетка переброшена!
+src/items.lua:5813		All dice roll 1s.\n5% chance to activate on dice rolls.	На всех кубиках выпадают 1.\n5% шанс сработать при броске кубиков.
+src/items.lua:5840		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	Наносит 4 урона, случайно распределенного между кубиками.\n5% шанс сработать при броске кубиков.
+src/items.lua:5857 (+1 others)		No dice!	Нет кубиков!
+src/items.lua:5866		Cursed!	Прокляты!
+src/items.lua:5873		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	Наносит 1 урон всем кубикам.\n5% шанс сработать при броске кубиков.
+src/items.lua:5897		Damaged!	Повреждены!
+src/items.lua:5903		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	Наносит 2 урона выбранному кубику.\n5% шанс сработать при броске кубиков.
+src/items.lua:5925 (+4 others)		Select 1 die	Выбери 1 кубик
+src/items.lua:5935		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	Добавляет 1 сторону Баста выбранному кубику.\n5% шанс сработать при броске кубиков.
+src/items.lua:5968 (+2 others)		No free side	Нет свободной стороны
+src/items.lua:5979		Destroy the selected die.\n5% chance to activate on dice rolls.	Уничтожает выбранный кубик.\n5% шанс сработать при броске кубиков.
+src/items.lua:6011		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	Добавляет 1 сторону Трещины выбранному кубику.\n5% шанс сработать при броске кубиков.
+src/items.lua:6055		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	Добавляет 1 сторону Суда выбранному кубику.\n5% шанс сработать при броске кубиков.
+src/items.lua:6099		+1 Bust.\n5% chance to activate on dice rolls.	+1 Баст.\n5% шанс сработать при броске кубиков.
+src/items.lua:6115		+1 Bust	+1 Баст
+src/items.lua:6126		+3 Bust.\n5% chance to activate on dice rolls.	+3 Баста.\n5% шанс сработать при броске кубиков.
+src/items.lua:6142		+3 Bust	+3 Баста
+src/items.lua:6153		-1 Turn.\n5% chance to activate on dice rolls.	-1 Ход.\n5% шанс сработать при броске кубиков.
+src/items.lua:6170		-1 Turn	-1 Ход
+src/items.lua:6183		Fish Bucket	Ведро с рыбой
+src/items.lua:6193		No fish power!	Нет рыбьей силы!
+src/items.lua:6203		+15 Fish!	+15 Рыбы!
+src/items.lua:6208		Fish Offering	Рыбное подношение
+src/items.lua:6209		-10 §, -5% difficulty	-10 §, -5% сложности
+src/items.lua:6218		Need 10 fish!	Нужно 10 рыбы!
+src/items.lua:6225		-5% difficulty!	-5% сложности!
+src/items.lua:6230		Option Call	Колл-опцион
+src/items.lua:6240		Need 20 fish!	Нужно 20 рыбы!
+src/items.lua:6256		Pump	Памп
+src/items.lua:6257		+10 § price at the next market	+10 § к цене на следующем рынке
+src/items.lua:6267		Price pumped!	Цена взвинчена!
+src/items.lua:6272		Dump	Дамп
+src/items.lua:6273		-10 § price at the next market	-10 § к цене на следующем рынке
+src/items.lua:6283		Price dumped!	Цена обрушена!
+src/items.lua:6290		Roe	Икра
+src/items.lua:6291		+3 § at the start of each level	+3 § в начале каждого уровня
+src/items.lua:6312		Whale Oil	Китовый жир
+src/items.lua:6313		+1 Points per § on score	+1 Очко за каждую § при засчете
+src/items.lua:6327		Carp Aspic	Заливное из карпа
+src/items.lua:6328		+1 Mult per 5 § spent this level	+1 Множитель за каждые 5 §, потраченные на этом уровне
+src/items.lua:6336		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT} Множителя, получает +1 за каждые 5 §, потраченные на этом уровне
+src/items.lua:6359		Piranha	Пиранья
+src/items.lua:6360		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5 Множителя.\nСъедает 10 § в начале каждого уровня.\nЕсли нечем покормить, вместо этого съедает кубик.
+src/items.lua:6381		Ate a die!	Съела кубик!
+src/items.lua:6383		Hungry!	Голодная!
+src/items.lua:6393		Barnacle	Морской жёлудь
+src/items.lua:6394		+1 § per 10 § held at the start of each level	+1 § за каждые 10 § в запасе в начале каждого уровня
+src/items.lua:6417		Ball Gag	Кляп-шарик
+src/items.lua:6418		Dice pip becomes 1	Значение кубика становится 1
+src/items.lua:6436		Peanut	Арахис
+src/items.lua:6437		Dice pip becomes 2	Значение кубика становится 2
+src/items.lua:6455		Wood Sorrel	Кислица
+src/items.lua:6456		Dice pip becomes 3	Значение кубика становится 3
+src/items.lua:6474		Picture Frame	Фоторамка
+src/items.lua:6475		Dice pip becomes 4	Значение кубика становится 4
+src/items.lua:6493		Paper Star	Бумажная звезда
+src/items.lua:6494		Dice pip becomes 5	Значение кубика становится 5
+src/items.lua:6512		Honeycomb	Соты
+src/items.lua:6513		Dice pip becomes 6	Значение кубика становится 6
+src/items.lua:6532		Scrambled Eggs	Яичница-болтунья
+src/items.lua:6533		Dice pip becomes ???	Значение кубика становится ???
+src/items.lua:6560		Maths Test	Тест по математике
+src/items.lua:6563		Spawn 0-6 random numeracy foods	Создает 0-6 случайных математических закусок
+src/items.lua:6593		Result: $grade / $total	Результат: $grade / $total
+src/items.lua:6604		Clown Shoes	Клоунские ботинки
+src/items.lua:6607		Nudge all dice either -1 or +3 pips	Сдвигает все кубики на -1 или +3 значения
+src/items.lua:6616 (+1 others)		roll dice first	сначала брось кубики
+src/items.lua:6634		Bamboozle	Надувательство
+src/items.lua:6637		Nudge all dice individually between +0 and +2 pips.	Сдвигает каждый кубик по отдельности на значение от +0 до +2.
 src/keybinds.lua:3 (+2 others)		Roll	Бросить
 src/keybinds.lua:4 (+2 others)		Score	Засчитать
 src/keybinds.lua:5 (+1 others)		BANK	СБЕРЕЧЬ
@@ -1412,20 +1413,20 @@ src/states/outside.lua:19		this was a game about waking up	это была иг�
 src/states/scoreboard.lua:40		Steam Offline!	Steam не в сети!
 src/states/scoreboard.lua:46		Scoreboards need to be connected to Steam to function! Restarting the game through steam while online should fix this <3\n\n(Press any key to go back)	Для работы таблиц рекордов необходимо подключение к Steam! Попробуйте перезапустить игру через Steam, находясь в сети — это должно помочь <3\n\n(Нажмите любую клавишу, чтобы вернуться назад)
 src/states/scoreboard.lua:73		Loading Scores...	Загрузка рекордов...
-src/states/scoreboard.lua:150		# player	# игрок
-src/states/scoreboard.lua:167		lemme try	дай попробовать
-src/states/scoreboard.lua:236		Your Luck	Твоя удача
-src/states/scoreboard.lua:241		luckier than ${percent}%	удачливее, чем ${percent}%
-src/states/scoreboard.lua:249		need more rolls	нужно больше бросков
-src/states/scoreboard.lua:257		rolls	броски
-src/states/scoreboard.lua:261		busts	басты
-src/states/scoreboard.lua:265		your bust rate	твоя частота бастов
-src/states/scoreboard.lua:269		expected	ожидаемая
-src/states/scoreboard.lua:273		player average	средняя по игрокам
-src/states/scoreboard.lua:278		Guts Completion	Прогресс Кишок
-src/states/scoreboard.lua:288		runs played	сыграно забегов
-src/states/scoreboard.lua:292		runs won	выиграно забегов
-src/states/scoreboard.lua:296		achievements	достижения
+src/states/scoreboard.lua:151		# player	# игрок
+src/states/scoreboard.lua:168		lemme try	дай попробовать
+src/states/scoreboard.lua:237		Your Luck	Твоя удача
+src/states/scoreboard.lua:242		luckier than ${percent}%	удачливее, чем ${percent}%
+src/states/scoreboard.lua:250		need more rolls	нужно больше бросков
+src/states/scoreboard.lua:258		rolls	броски
+src/states/scoreboard.lua:262		busts	басты
+src/states/scoreboard.lua:266		your bust rate	твоя частота бастов
+src/states/scoreboard.lua:270		expected	ожидаемая
+src/states/scoreboard.lua:274		player average	средняя по игрокам
+src/states/scoreboard.lua:279		Guts Completion	Прогресс Кишок
+src/states/scoreboard.lua:289		runs played	сыграно забегов
+src/states/scoreboard.lua:293		runs won	выиграно забегов
+src/states/scoreboard.lua:297		achievements	достижения
 src/states/tax_audit.lua:43		--  TAX AUDIT  --	--  НАЛОГОВАЯ ПРОВЕРКА  --
 src/states/tax_audit.lua:79		You haven't paid your debt.\nPay ${debt} § or bribe your way out.	Ты не выплатила свой долг.\nЗаплати ${debt} § или откупись взяткой.
 src/states/tax_audit.lua:102		Pay ${debt} §	Заплатить ${debt} §
@@ -1493,7 +1494,7 @@ src/sync_scoreboards.lua:115		The End Any%	Конец Any%
 src/sync_scoreboards.lua:120		runs	забегов
 src/sync_scoreboards.lua:144		luck	удачи
 src/sync_scoreboards.lua:183		999. you	999. ты
-src/sync_scoreboards.lua:206 (+1 others)	dialogue	you	ты
+src/sync_scoreboards.lua:215 (+1 others)	dialogue	you	ты
 src/ui/character_body.lua:306 (+2 others)	ui	LOCKED	ЗАКРЫТО
 src/ui/combination_table.lua:34 (+1 others)	ui	flush	флеш
 src/ui/combination_table.lua:51	ui	Combinations	Комбинации
@@ -1506,22 +1507,22 @@ src/ui/game_setup_options.lua:28	ui	hard wager	тяжелая ставка
 src/ui/game_setup_options.lua:29	ui	increase difficulty by 3	увеличить сложность на 3
 src/ui/help_screen.lua:18	ui	HELP ME!	ПОМОГИ!
 src/ui/help_screen.lua:74	ui	INFO DUMP :)	ИНФОДАМП :)
-src/ui/help_screen.lua:119	ui	BUST	БАСТ
-src/ui/help_screen.lua:120	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	На каждом кубике есть красная сторона Баста.\nЕё выпадение отнимает от твоего счетчика Бастов.\n\nЕсли счетчик Бастов опустится до 0, ты получишь ПРОВАЛ.\nВсе несбереженные очки сгорают, ход заканчивается.
-src/ui/help_screen.lua:123	ui	ALL BUST - INSTANT WIPE	ВСЕ БАСТЫ — ПОЛНЫЙ ПРОВАЛ
-src/ui/help_screen.lua:124	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	Самое коварное!\n\nЕсли на всех одновременно брошенных кубиках выпадет Баст,\nты получишь ПОЛНЫЙ ПРОВАЛ независимо от счетчика Бастов.\n\nПример: на 3 из 3 брошенных кубиков выпал Баст
-src/ui/help_screen.lua:127	ui	BANKING	СБЕРЕЖЕНИЕ
-src/ui/help_screen.lua:128	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	СБЕРЕГИ очки, чтобы зафиксировать их и пополнить счетчик Бастов.\nСБЕРЕЖЕНИЕ завершает твой Ход.
-src/ui/help_screen.lua:131	ui	TURN	ХОД
-src/ui/help_screen.lua:132	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	На каждом уровне у тебя ограниченное число Ходов.\nХод заканчивается при СБЕРЕЖЕНИИ или ПРОВАЛЕ.\nКогда Ходы заканчиваются, игра завершается.\nСчетчик Бастов и заряд Силы восполняются каждый ход.
-src/ui/help_screen.lua:137	ui	SCORING	ЗАСЧЕТ ОЧКОВ
-src/ui/help_screen.lua:138	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	Выбери кубики, образующие комбо, и засчитай их.\nОчки x Множитель = Счет.\nБолее крупные комбо приносят гораздо больше очков.\nЗасчитывай несколько комбо за один Ход, чтобы копить Инерцию и получать доп. Очки и Множитель
-src/ui/help_screen.lua:141	ui	TRINKETS, SPELLS & SNACKS	БЕЗДЕЛУШКИ, ЗАКЛИНАНИЯ И ЗАКУСКИ
-src/ui/help_screen.lua:142	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- Безделушки пассивны, они срабатывают автоматически.\n- Заклинания одноразовые!\n- Закуски дают кубику, чтобы добавить особые эффекты.
-src/ui/help_screen.lua:145	ui	CHARACTER POWER	СИЛА ПЕРСОНАЖА
-src/ui/help_screen.lua:146	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	У каждого персонажа своя уникальная Сила. Используй её, чтобы менять кубики, снижать риск и собирать лучшие комбо.\n\nСила восстанавливается каждый ход или с помощью эффектов кубиков и предметов.
-src/ui/help_screen.lua:149	ui	BASIC TACTICS	БАЗОВАЯ ТАКТИКА
-src/ui/help_screen.lua:150	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	Чем больше кубиков ты бросаешь за раз, тем выше шанс любого Баста, но ниже шанс ПОЛНОГО Провала.\n\nПеребрасывать один кубик — рискованно! В первую очередь перебрасывай пустые кубики. Засчитать одно большое комбо выгоднее, чем несколько пар.
+src/ui/help_screen.lua:118	ui	BUST	БАСТ
+src/ui/help_screen.lua:119	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	На каждом кубике есть красная сторона Баста.\nЕё выпадение отнимает от твоего счетчика Бастов.\n\nЕсли счетчик Бастов опустится до 0, ты получишь ПРОВАЛ.\nВсе несбереженные очки сгорают, ход заканчивается.
+src/ui/help_screen.lua:122	ui	ALL BUST - INSTANT WIPE	ВСЕ БАСТЫ — ПОЛНЫЙ ПРОВАЛ
+src/ui/help_screen.lua:123	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	Самое коварное!\n\nЕсли на всех одновременно брошенных кубиках выпадет Баст,\nты получишь ПОЛНЫЙ ПРОВАЛ независимо от счетчика Бастов.\n\nПример: на 3 из 3 брошенных кубиков выпал Баст
+src/ui/help_screen.lua:126	ui	BANKING	СБЕРЕЖЕНИЕ
+src/ui/help_screen.lua:127	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	СБЕРЕГИ очки, чтобы зафиксировать их и пополнить счетчик Бастов.\nСБЕРЕЖЕНИЕ завершает твой Ход.
+src/ui/help_screen.lua:130	ui	TURN	ХОД
+src/ui/help_screen.lua:131	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	На каждом уровне у тебя ограниченное число Ходов.\nХод заканчивается при СБЕРЕЖЕНИИ или ПРОВАЛЕ.\nКогда Ходы заканчиваются, игра завершается.\nСчетчик Бастов и заряд Силы восполняются каждый ход.
+src/ui/help_screen.lua:136	ui	SCORING	ЗАСЧЕТ ОЧКОВ
+src/ui/help_screen.lua:137	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	Выбери кубики, образующие комбо, и засчитай их.\nОчки x Множитель = Счет.\nБолее крупные комбо приносят гораздо больше очков.\nЗасчитывай несколько комбо за один Ход, чтобы копить Инерцию и получать доп. Очки и Множитель
+src/ui/help_screen.lua:140	ui	TRINKETS, SPELLS & SNACKS	БЕЗДЕЛУШКИ, ЗАКЛИНАНИЯ И ЗАКУСКИ
+src/ui/help_screen.lua:141	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- Безделушки пассивны, они срабатывают автоматически.\n- Заклинания одноразовые!\n- Закуски дают кубику, чтобы добавить особые эффекты.
+src/ui/help_screen.lua:144	ui	CHARACTER POWER	СИЛА ПЕРСОНАЖА
+src/ui/help_screen.lua:145	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	У каждого персонажа своя уникальная Сила. Используй её, чтобы менять кубики, снижать риск и собирать лучшие комбо.\n\nСила восстанавливается каждый ход или с помощью эффектов кубиков и предметов.
+src/ui/help_screen.lua:148	ui	BASIC TACTICS	БАЗОВАЯ ТАКТИКА
+src/ui/help_screen.lua:149	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	Чем больше кубиков ты бросаешь за раз, тем выше шанс любого Баста, но ниже шанс ПОЛНОГО Провала.\n\nПеребрасывать один кубик — рискованно! В первую очередь перебрасывай пустые кубики. Засчитать одно большое комбо выгоднее, чем несколько пар.
 src/ui/item_hover.lua:76 (+4 others)	ui	SPELL	ЗАКЛИНАНИЕ
 src/ui/level_map.lua:65	ui	LEVEL MAP	КАРТА УРОВНЕЙ
 src/ui/level_map.lua:165		Level ${level}	Уровень ${level}

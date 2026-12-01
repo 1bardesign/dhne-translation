@@ -99,13 +99,12 @@ src/characters/god.lua:302		you are never getting out of here	blu blar brubbl pl
 src/characters/god.lua:349		i always believed in you	glu glorp plupp blin blu
 src/characters/guy.lua:2		Guy	Glubbl
 src/characters/guy.lua:46		Eye Wide Open	Blup Plupp Blupp
-src/characters/guy.lua:53		Lil Bro	Glubbl Brubbl
-src/characters/guy.lua:85	dialogue	Reach level 7 to break free!	Glupp blubbo 7 blo blubbl glupp!
-src/characters/guy.lua:87	dialogue	Reach level 10 to break free!	Glupp blubbo 10 blo blubbl glupp!
-src/characters/guy.lua:115	dialogue	Keep riding?	Brubbl splubb?
-src/characters/guy.lua:117	dialogue	I'll revive you for $cost ¤ and one passive item	Flubb glupp blu flor $cost ¤ blan blup glubb plopp
-src/characters/guy.lua:123	dialogue	Live your truth	Splubb bluu bloop
-src/characters/guy.lua:136	dialogue	Ride on	Glubbl glon
+src/characters/guy.lua:69	dialogue	Reach level 7 to break free!	Glupp blubbo 7 blo blubbl glupp!
+src/characters/guy.lua:71	dialogue	Reach level 10 to break free!	Glupp blubbo 10 blo blubbl glupp!
+src/characters/guy.lua:99	dialogue	Keep riding?	Brubbl splubb?
+src/characters/guy.lua:101	dialogue	I'll revive you for $cost ¤ and one passive item	Flubb glupp blu flor $cost ¤ blan blup glubb plopp
+src/characters/guy.lua:107	dialogue	Live your truth	Splubb bluu bloop
+src/characters/guy.lua:120	dialogue	Ride on	Glubbl glon
 src/characters/hotdog.lua:2		Hot Dawg	Brrl Blorp
 src/characters/hotdog.lua:53		Jalapeno	Glubbl
 src/characters/hotdog.lua:95	dialogue	Hungry for more?	Glubb flor blupp?
@@ -114,12 +113,13 @@ src/characters/hotdog.lua:103	dialogue	More for me	Blupp flor bloop
 src/characters/hotdog.lua:114	dialogue	Chew carefully	Plopp blupp
 src/characters/king_fetus.lua:2		King Foetus	Brrl Plopp
 src/characters/king_fetus.lua:38		Princess	Brubbl
-src/characters/king_fetus.lua:62	dialogue	Reach level 7 to escape!	Glupp blubbo 7 blo bloop!
-src/characters/king_fetus.lua:63 (+1 others)	dialogue	goo goo gaa gaa	plupp plupp blubb blubb
-src/characters/king_fetus.lua:65	dialogue	Reach level 10 to escape!	Glupp blubbo 10 blo bloop!
-src/characters/king_fetus.lua:85	dialogue	go more?	blubb blupp?
-src/characters/king_fetus.lua:87	dialogue	revive for $cost ¤ and 1 max bust	glupp flor $cost ¤ blan 1 flubb glupp
-src/characters/king_fetus.lua:106	dialogue	glob gob	blup brrl
+src/characters/king_fetus.lua:45		Lil Bro	Glubbl Brubbl
+src/characters/king_fetus.lua:78	dialogue	Reach level 7 to escape!	Glupp blubbo 7 blo bloop!
+src/characters/king_fetus.lua:79 (+1 others)	dialogue	goo goo gaa gaa	plupp plupp blubb blubb
+src/characters/king_fetus.lua:81	dialogue	Reach level 10 to escape!	Glupp blubbo 10 blo bloop!
+src/characters/king_fetus.lua:101	dialogue	go more?	blubb blupp?
+src/characters/king_fetus.lua:103	dialogue	revive for $cost ¤ and 1 max bust	glupp flor $cost ¤ blan 1 flubb glupp
+src/characters/king_fetus.lua:122	dialogue	glob gob	blup brrl
 src/characters/liz.lua:2 (+1 others)		Liz	Plupp
 src/characters/liz.lua:30		Off Duty	Glorp Blubb
 src/characters/liz.lua:37		Halo	Splubb
@@ -344,8 +344,8 @@ src/entities/die_baby.lua:13		Scores x	Plopp glubb
 src/entities/dupe_baby.lua:7		Dupe Baby	Splubb Plupp
 src/entities/dupe_baby.lua:59		Duplicated!	Glubbblupp!
 src/entities/encounter_timeline.lua:136		Goal Reached	Bloop Brubbl
-src/entities/encounter_timeline.lua:437		GOAL REACHED	BLOOP BRUBBL
-src/entities/encounter_timeline.lua:438		${to_go} TO GO	${to_go} BLO BLUBB
+src/entities/encounter_timeline.lua:443		GOAL REACHED	BLOOP BRUBBL
+src/entities/encounter_timeline.lua:444		${to_go} TO GO	${to_go} BLO BLUBB
 src/entities/eye_baby.lua:7		Eye Baby	Blup Plupp
 src/entities/fish_spawner.lua:215		Cool Fish Available	Blubb Bloop Glubbl
 src/entities/god_shop.lua:68		CHOOSE	FLUBB
@@ -625,457 +625,458 @@ src/items.lua:1245		Spawn a ghost clone of this die	Plupp bu splubb splubb blov 
 src/items.lua:1290		Cloned!	Glorp!
 src/items.lua:1295		Eye	Blup
 src/items.lua:1296		Add 1 pip to the shown side	Blorp 1 glupp blo bl flubb blubbl
-src/items.lua:1319		Bonus Puke	Blup Blup
-src/items.lua:1339		Mult Puke	Glubbi Blup
-src/items.lua:1354		Mult Side Added	Glubbi Blubbl Blubbl
-src/items.lua:1359		Debust Puke	Brubbl Blup
-src/items.lua:1379		Pig Puke	Blupp Blup
-src/items.lua:1399		Power Puke	Brubbl Blup
-src/items.lua:1420		Stuck Puke	Glupp Blup
-src/items.lua:1421		Add 1 Stuck side	Blorp 1 Glupp blubbl
-src/items.lua:1435		Stuck Side Added	Glupp Blubbl Blubbl
-src/items.lua:1440		Money Puke	Plupp Blup
-src/items.lua:1455		Golden Side Added	Splubb Blubbl Blubbl
-src/items.lua:1460		Skip Puke	Glubbl Blup
-src/items.lua:1480		Mirror Puke	Glupp Blup
-src/items.lua:1481		Add 1 Mirror side	Blorp 1 Glupp blubbl
-src/items.lua:1495		Mirror Side Added	Glupp Blubbl Blubbl
-src/items.lua:1500		Cracked Puke	Blubbl Blup
-src/items.lua:1501		Add 1 Cracked side	Blorp 1 Blubbl blubbl
-src/items.lua:1515 (+2 others)		Cracked Side Added	Blubbl Blubbl Blubbl
-src/items.lua:1520		Hardy Puke	Splubb Blup
-src/items.lua:1521		Add 1 Hardy side	Blorp 1 Splubb blubbl
-src/items.lua:1535		Hardy Side Added	Splubb Blubbl Blubbl
-src/items.lua:1540		Doom Puke	Blorp Blup
-src/items.lua:1541		Add 1 Doom side	Blorp 1 Blorp blubbl
-src/items.lua:1555 (+2 others)		Doom Side Added	Blorp Blubbl Blubbl
-src/items.lua:1560		Bust Puke	Glupp Blup
-src/items.lua:1561		Add 1 Bust side	Blorp 1 Glupp blubbl
-src/items.lua:1575 (+2 others)		Bust Side Added	Glupp Blubbl Blubbl
-src/items.lua:1580		Finger	Blubbl
-src/items.lua:1581		Puke a special effect out	Blup bu glorp glupp blubb
-src/items.lua:1605		Emetique (TM)	Blorp (BLORP)
-src/items.lua:1606		Puke all special effects out	Blup glupp glorp plupp blubb
-src/items.lua:1646		Pig Run	Blupp Plupp
-src/items.lua:1649		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	Blupp flubb glupp +${dynamic} Blips, blorp +5 brubbl blupp bloop brubbl glubbo. Blubbl glubb glubbo.
-src/items.lua:1673		pig bonus +${amount}!	blupp blup +${amount}!
-src/items.lua:1678		Thurible	Glubbl
-src/items.lua:1681		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic} Glubbi, blorp +1 Glubbi glubb blubb bu blobb blis flubb
-src/items.lua:1695 (+1 others)		+1 mult	+1 glubbi
-src/items.lua:1708		Aging Baby	Glorp Plupp
-src/items.lua:1711		+${dynamic} Points, loses 10 each time it activates	+${dynamic} Blips, plupp 10 glubb blubb blupp blorp
-src/items.lua:1734		Growing Baby	Splubb Plupp
-src/items.lua:1737		+${dynamic} Points, gains +1 for each die rolled	+${dynamic} Blips, blorp +1 flor glubb blobb glorp
-src/items.lua:1753		+${amount} pts!	+${amount} blup!
-src/items.lua:1764		Bleeding Baby	Splubb Plupp
-src/items.lua:1767		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	+${dynamic} Glubbi, blorp +1 Glubbi glubb blubb blu glupp, blubbl glon splatt
-src/items.lua:1797		Grudge Baby	Blupp Plupp
-src/items.lua:1800		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic} Glubbi, plupp 1 Glubbi glubb blubb blu blooba
-src/items.lua:1816		-1 mult	-1 glubbi
-src/items.lua:1828		Glass Gecko	Plupp Blup
-src/items.lua:1829		+10 Mult, destroyed on Bust	+10 Glubbi, flubb glon Glupp
-src/items.lua:1846		Belly	Splubb
-src/items.lua:1849		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic} Glubbi, blorp +0.1 Glubbi glubb blubb bu nombl blis glubb
-src/items.lua:1864		+0.1 mult	+0.1 glubbi
-src/items.lua:1882		Worm	Flubb
-src/items.lua:1885		+2 Mult	+2 Glubbi
-src/items.lua:1896		Mahjong Tile	Blup Splubb
-src/items.lua:1899		+4 Mult	
-src/items.lua:1911		Clam	Blup
-src/items.lua:1914		+50 Points	+50 Blips
-src/items.lua:1926		CD	BRUBBL
-src/items.lua:1929		+10 Mult, -2 Mult for each die scored	+10 Glubbi, -2 Glubbi flor glubb blobb blup
-src/items.lua:1946		Papa	Glorp
-src/items.lua:1949		+1 Mult per die scored	+1 Glubbi brubbl blobb blup
-src/items.lua:1965		Powered Claw	Glubbl Blorp
-src/items.lua:1968		+5 Mult, uses 1 Power	+5 Glubbi, blubb 1 Brubbl
-src/items.lua:1983		POY SIAN	SPLUBB GLORP
-src/items.lua:1986		+40 Points for each unrolled 4	+40 Blips flor glubb glubbl 4
-src/items.lua:2004		Hold The Ones	Blup Bl Plopp
-src/items.lua:2007		+1 Mult for each unrolled 1	+1 Glubbi flor glubb glubbl 1
-src/items.lua:2028		Zero Bust Turbo	Glubbl Glupp Bloop
-src/items.lua:2031		Banking with no Busts starts next turn with 10 Momentum	Bloobing blith glupp Glupps blorp glubb glubbo blith 10 Bubbl
-src/items.lua:2046		10 momentum!	10 bubbl!
-src/items.lua:2053		Mushieltador	Brrlblorp
-src/items.lua:2056		Gain a Bust Shield when banking if your last combo was any Straight	Brrl bu Glupp Plupp plupp bloobing flubb bluu brubbl blom blubbl brubbl Blup
-src/items.lua:2082		Survival Instinct	Blup Glupp
-src/items.lua:2085		x2 Mult on 1 turn left	x2 Glubbi glon 1 glubbo flubb
-src/items.lua:2116		Mandarin Peel	Brubbl Plupp
-src/items.lua:2119		+5 Mult for your first scored combo each turn	+5 Glubbi flor bluu plopp blup blom glubb glubbo
-src/items.lua:2140		Octopus Ting	Plopp Flubb
-src/items.lua:2143		x3 Mult for your first scored combo each level	x3 Glubbi flor bluu plopp blup blom glubb blubbo
-src/items.lua:2168		Four Legged Star	Flubb Glubb Plopp
-src/items.lua:2171		+300 Points for a combo containing Four Of A Kind	+300 Blips flor bu blom gluppglorp Flubb Blov BU Brubbl
-src/items.lua:2190		Minnesota Fats	Glorp Blorp
-src/items.lua:2193		+200 Points for any Straight	+200 Blips flor brubbl Blup
-src/items.lua:2206		Bimber	Bloop
-src/items.lua:2209		+200 Points for a Full House	+200 Blips flor bu Blubbl Blup
-src/items.lua:2223		Kind Berry Three	Brubbl Glorp Blubbl
-src/items.lua:2226		+200 Points for Three Of A Kind	+200 Blips flor Blubbl Blov BU Brubbl
-src/items.lua:2240		Two Pair Cat	Bloop Blupp Flubb
-src/items.lua:2243		+200 Points for a combo containing Two Pair	+200 Blips flor bu blom gluppglorp Bloop Blupp
-src/items.lua:2257		Just A Pair	Splubb BU Blupp
-src/items.lua:2260		+100 Points for a Pair	+100 Blips flor bu Blupp
-src/items.lua:2278		Fifteen Sum	Plopp Glupp
-src/items.lua:2281		x3 Mult if the scored dice sum to 15	x3 Glubbi flubb bl blup blobbs glupp blo 15
-src/items.lua:2301		Sumush	Bloop
-src/items.lua:2304		x2 Mult if the scored dice sum to 10	x2 Glubbi flubb bl blup blobbs glupp blo 10
-src/items.lua:2323		Lil' Choy	Glubbl' Brubbl
-src/items.lua:2326		x2 Mult when scoring 3 or fewer dice	x2 Glubbi plupp glupp 3 glor brrl blobbs
-src/items.lua:2344		Toad Hut	Bloop Brubbl
-src/items.lua:2347		x2 Mult for a combo containing Four Of A Kind	x2 Glubbi flor bu blom gluppglorp Flubb Blov BU Brubbl
-src/items.lua:2369		Pink Top	Plupp Blup
-src/items.lua:2372		x2 Mult for any Straight	x2 Glubbi flor brubbl Blup
-src/items.lua:2387		Absinthe	Plupp
-src/items.lua:2390		x2 Mult for a Full House	x2 Glubbi flor bu Blubbl Blup
-src/items.lua:2405		Three Legged Pirate	Blubbl Glubb Brrl
-src/items.lua:2408		x2 Mult for Three Of A Kind	x2 Glubbi flor Blubbl Blov BU Brubbl
-src/items.lua:2424		Two Pair Fat Cat	Bloop Blupp Brubbl Flubb
-src/items.lua:2427		x1.5 Mult for a combo containing Two Pair	x1.5 Glubbi flor bu blom gluppglorp Bloop Blupp
-src/items.lua:2443		Pair Mult Dog	Blupp Glubbi Plopp
-src/items.lua:2446		x1.5 Mult for Pair, Two Pair and Three Pair	x1.5 Glubbi flor Blupp, Bloop Blupp blan Blubbl Blupp
-src/items.lua:2463		Poppy	Plopp
-src/items.lua:2466		x2 Mult for a combo containing three 6s	x2 Glubbi flor bu blom gluppglorp blubbl 6plupp
-src/items.lua:2482		Sunnies	Splubb
-src/items.lua:2485		+0.5x Mult for each scored 2	+0.5glubb Glubbi flor glubb blup 2
-src/items.lua:2503		Cactus	Blorp
-src/items.lua:2506		+0.5x Mult per scored die	+0.5glubb Glubbi brubbl blup blobb
-src/items.lua:2524		Yolk	Blup
-src/items.lua:2527		Flipping a single coin +5 Mult	Glubbl bu flubb pling +5 Glubbi
-src/items.lua:2543		Lucky Leaf	Flubb Glubb
-src/items.lua:2546		x2 Mult if a coin is scored	x2 Glubbi flubb bu pling blis blup
-src/items.lua:2563		Soy Fish	Splubb Bloop
-src/items.lua:2566		+1 Mult per scored coin	+1 Glubbi brubbl blup pling
-src/items.lua:2577 (+1 others)		+${amount} mult	+${amount} glubbi
-src/items.lua:2584		Sardine	Plupp
-src/items.lua:2587		+50 Points per scored coin	+50 Blips brubbl blup pling
-src/items.lua:2598		+${amount} pts	+${amount} blup
-src/items.lua:2607		Snake Hold	Brrl Blup
-src/items.lua:2610		Snake Eyes hold score	Brrl Blorp blup glupp
-src/items.lua:2627		The Mask	Bl Flubb
-src/items.lua:2630		Combos with 6s hold score	Bloms blith 6plupp blup glupp
-src/items.lua:2648		Black Eye	Splubb Blup
-src/items.lua:2651		Spawn a Black Eyed Pea on Bust	Plupp bu Splubb Flubb Blubb glon Glupp
-src/items.lua:2659		Pea!	Blubb!
-src/items.lua:2665		Pain Tolerance	Blupp Glubb
-src/items.lua:2668		+1 Mult on Bust	+1 Glubbi glon Glupp
-src/items.lua:2676		+1 Mult	+1 Glubbi
-src/items.lua:2682		Masochist Rock	Glupp Plupp
-src/items.lua:2685		x2 Mult on Bust	x2 Glubbi glon Glupp
-src/items.lua:2694		x2 Mult	x2 Glubbi
-src/items.lua:2700		Palosanto	Splubb
-src/items.lua:2703		If Mult is over 10: +5 Mult	Flubb Glubbi blis splubb 10: +5 Glubbi
-src/items.lua:2716		Chestnut	Glubbl
-src/items.lua:2719		+50 Points when any item triggers	+50 Blips plupp brubbl plopp plopp
-src/items.lua:2732		Dolphin	Flubb
-src/items.lua:2735		Spawns a random snack each level	Blubb bu glubb nombl glubb blubbo
-src/items.lua:2759 (+1 others)		Snack!	Nombl!
-src/items.lua:2765		Lemonade Stand	Glorp Plupp
-src/items.lua:2768		Spawns a citrus slice each turn	Blubb bu blupp brrl glubb glubbo
-src/items.lua:2785		Crowd Pleaser	Glupp Bloop
-src/items.lua:2788		+50 Points per trinket on board	+50 Blips brubbl blinkle glon glubb
-src/items.lua:2805		Double Down	Blubb Plupp
-src/items.lua:2808		Flipping a single coin x2 Mult	Glubbl bu flubb pling x2 Glubbi
-src/items.lua:2833		Just An Anxious Guy	Splubb Bu Flubb Glubbl
-src/items.lua:2836		+4 Mult for Four Of A Kind	+4 Glubbi flor Flubb Blov BU Brubbl
-src/items.lua:2850		Double Three Blibber	Blubb Blubbl Plopp
-src/items.lua:2853		+3 Mult for Three Of A Kind	+3 Glubbi flor Blubbl Blov BU Brubbl
-src/items.lua:2866		Two Pair Mult Cat	Bloop Blupp Glubbi Flubb
-src/items.lua:2869		+4 Mult for Two Pair	+4 Glubbi flor Bloop Blupp
-src/items.lua:2882		Pair Cat	Blupp Flubb
-src/items.lua:2885		+2 Mult for Pair, Two Pair and Three Pair	+2 Glubbi flor Blupp, Bloop Blupp blan Blubbl Blupp
-src/items.lua:2902		Threes Gobber	Blupp Flubb
-src/items.lua:2905		+100 Points for a combo containing Three Of A Kind	+100 Blips flor bu blom gluppglorp Blubbl Blov BU Brubbl
-src/items.lua:2938		Gay Moth	Plupp Plopp
-src/items.lua:2941		+60 Points for rerolling a 6	+60 Blips flor plupp bu 6
-src/items.lua:2960		Mini Goob	Blupp Glorp
-src/items.lua:2963		+0.1 Mult per die rolled	+0.1 Glubbi brubbl blobb glorp
-src/items.lua:2978		Faster	Plupp
-src/items.lua:2981		+1 Momentum	+1 Bubbl
-src/items.lua:2989 (+1 others)		+1 momentum	+1 bubbl
-src/items.lua:2994		Spite	Blup
-src/items.lua:2997		On Bust, gain +1 Momentum	Glon Glupp, brrl +1 Bubbl
-src/items.lua:3012		Shortbread Biscuit	Ploppblupp Flubb
-src/items.lua:3015		+100 Points for rolling a single die	
-src/items.lua:3073		Banksia	Glorp
-src/items.lua:3076		Rerolling a Pair recharges Power	Plupp bu Blupp plupp Brubbl
-src/items.lua:3088 (+4 others)		Power Recharged	Brubbl Blorp
-src/items.lua:3095		Lycheye	Splubb
-src/items.lua:3096		Two Pair recharges Power	Bloop Blupp plupp Brubbl
-src/items.lua:3115		Bump Jug	Brrl Blup
-src/items.lua:3118		Scoring a Full House recharges Power	Glupp bu Blubbl Blup plupp Brubbl
-src/items.lua:3135		Full Send	Blubbl Blorp
-src/items.lua:3138		Rolling 5 or more dice recharges Power	
-src/items.lua:3155		God Give Me Strength	GLUBB Glupp Bloop Blupp
-src/items.lua:3158		Rolling a single die recharges Power	
-src/items.lua:3179		High Roller	Brubbl Brubbl
-src/items.lua:3182		+1 Mult for each 6 scored	+1 Glubbi flor glubb 6 blup
-src/items.lua:3197		Low Ball	Flubb Blorp
-src/items.lua:3200		x2 Mult if all scored dice are 3 or under	x2 Glubbi flubb glupp blup blobbs blar 3 glor brubbl
-src/items.lua:3223		Even Now	Blupp Blorp
-src/items.lua:3226		+50 Points per scored even die	+50 Blips brubbl blup blupp blobb
-src/items.lua:3243		Flesh Ring	Brrl Glubbl
-src/items.lua:3246		+1 Mult per scored odd die	+1 Glubbi brubbl blup glorp blobb
-src/items.lua:3262		Goldfish	Glubb
-src/items.lua:3265		+2 Mult for each scored 5	+2 Glubbi flor glubb blup 5
-src/items.lua:3280		Antler	Blorp
-src/items.lua:3283		+2 Mult for each scored 2	+2 Glubbi flor glubb blup 2
-src/items.lua:3298		Evil Eye	Glubb Blup
-src/items.lua:3301		+1 Mult for each scored 1	+1 Glubbi flor glubb blup 1
-src/items.lua:3316		Lil Buddy	Glubbl Blupp
-src/items.lua:3319		+60 Points for each scored 6	+60 Blips flor glubb blup 6
-src/items.lua:3334		Eagle's Claw	Plupp Blorp
-src/items.lua:3337		+100 Points for each scored 1	+100 Blips flor glubb blup 1
-src/items.lua:3352		Fast Glasses	Brrl Glupp
-src/items.lua:3355		+100 Points for each scored 2	+100 Blips flor glubb blup 2
-src/items.lua:3370		Shard	Glupp
-src/items.lua:3373		+1 Mult for each scored 3	+1 Glubbi flor glubb blup 3
-src/items.lua:3388		Shrimp	Brubbl
-src/items.lua:3391		+40 Points for each scored 4	+40 Blips flor glubb blup 4
-src/items.lua:3429		Stuck Bonus	Glupp Blup
-src/items.lua:3432		Each Stuck side scored gives +100 Points	Glubb Glupp blubbl blup plupp +100 Blips
-src/items.lua:3451		Bonus Bonus	Blup Blup
-src/items.lua:3454		Each Bonus side scored gives +100 Points	Glubb Blup blubbl blup plupp +100 Blips
-src/items.lua:3473		Power Bonus	Brubbl Blup
-src/items.lua:3476		Each Power side scored gives +100 Points	Glubb Brubbl blubbl blup plupp +100 Blips
-src/items.lua:3519		Stuck Mult	Glupp Glubbi
-src/items.lua:3522		Each Stuck side scored gives +4 Mult	Glubb Glupp blubbl blup plupp +4 Glubbi
-src/items.lua:3541		Bonus Mult	Blup Glubbi
-src/items.lua:3544		Each Bonus side scored gives +3 Mult	Glubb Blup blubbl blup plupp +3 Glubbi
-src/items.lua:3562		Power Mult	Brubbl Glubbi
-src/items.lua:3565		Each Power side scored gives +2 Mult	Glubb Brubbl blubbl blup plupp +2 Glubbi
-src/items.lua:3602		Rowan	Glupp
-src/items.lua:3605		+5 Mult if the combo contains at least three 1s	+5 Glubbi flubb bl blom blubbl splubb blubbl blubbl 1plupp
-src/items.lua:3729		House Stamp	Blup Flubb
-src/items.lua:3732		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	Plupp bu Blubbl Blov BU Brubbl bloopplupp glubbl Blubbl Blup. Plupp blith glubb.
-src/items.lua:3747 (+1 others)		Faded	Blubbl
-src/items.lua:3761		Full House Upgraded	Blubbl Blup Blorp
-src/items.lua:3769		Stamp	Flubb
-src/items.lua:3772		Rerolling a combo upgrades it permanently. Fades with use.	Plupp bu blom glubbl blupp bloopplupp. Plupp blith glubb.
-src/items.lua:3776		On Roll	Glon Blubba
-src/items.lua:3804		${combo} Upgraded	${combo} Blorp
-src/items.lua:3817		Gouda	Brubbl
-src/items.lua:3820		Rerolling a Three Of A Kind gives 2¥	Plupp bu Blubbl Blov BU Brubbl plupp 2¥
-src/items.lua:3842		Pearl	Plopp
-src/items.lua:3845		+1¥ for every two scored 1s	+1¥ flor bloop bloop blup 1plupp
-src/items.lua:3868		Queen's Jug	Plupp Blup
-src/items.lua:3871		+1¥ for a Full House	+1¥ flor bu Blubbl Blup
-src/items.lua:3888		Star Biscuit	Plopp Flubb
-src/items.lua:3891		Rolling 2+ dice while at 1 Bust gives 2¥	Blubbl 2+ blobbs blupp splubb 1 Glupp plupp 2¥
-src/items.lua:3916		Overtime Star	Blupp Plopp
-src/items.lua:3919		Gain a Bust Shield for scoring Star Bonanza	Brrl bu Glupp Plupp flor glupp Plopp Brrl
-src/items.lua:3932		Already shielded	Plopp brubbl
-src/items.lua:3939		Trotter	Brrl
-src/items.lua:3942		Pig Points x2	Blupp Blips x2
-src/items.lua:3957		Piglet	Blublet
-src/items.lua:3960		+3 Mult for rerolling 3 or more Pig sides	+3 Glubbi flor plupp 3 glor blupp Blupp flubb
-src/items.lua:3979		Chew Toy	Plopp Plopp
-src/items.lua:3982		1 in 6 chance to spawn a coin when rerolling a Pig side	1 blin 6 blubb blo plupp bu pling plupp plupp bu Blupp blubbl
-src/items.lua:4037		Paw	Blubbl
-src/items.lua:4040		Rolling a single die adds +2 Mult	Blubbl bu flubb blobb glubbl +2 Glubbi
-src/items.lua:4053		Incel	Blubbl
-src/items.lua:4056		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	Plupp bu blom gluppglorp bu Blupp plupp +100 Blips blan +1 Glubbi
-src/items.lua:4086		Scoring a Full House spawns a ghost die	Glupp bu Blubbl Blup blubb bu splubb blobb
-src/items.lua:4100 (+5 others)		Ghost!	Splubb!
-src/items.lua:4106		Ghostanza	Glorp
-src/items.lua:4109		Scoring a Star Bonanza spawns 4 ghost dice	Glupp bu Plopp Brrl blubb 4 splubb blobbs
-src/items.lua:4129		Ghost Biscuit	Splubb Flubb
-src/items.lua:4132		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	Blubba splubb 1 blobb - flubb blorp bu 5 glor 6, plupp bu splubb blobb
-src/items.lua:4152		Coin Biscuit	Pling Flubb
-src/items.lua:4155		Roll exactly 1 die - if it's a 2, +1¥	Blubba splubb 1 blobb - flubb blorp bu 2, +1¥
-src/items.lua:4176		Mult Biscuit	Glubbi Flubb
-src/items.lua:4179		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	Blubba splubb 1 blobb - flubb blorp bu 3 glor 4, +1 Glubbi
-src/items.lua:4197		Flask Of Ghost	Plupp Blov Splubb
-src/items.lua:4200		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	Plupp bu blom flubb blubbl bu Blubbl Blov BU Brubbl brrl 2 splubb blobbs
-src/items.lua:4222		Bone	Plupp
-src/items.lua:4225		Combos containing a ghost die score +100 Points	Bloms gluppglorp bu splubb blobb glupp +100 Blips
-src/items.lua:4243		Razor	Flubb
-src/items.lua:4246		1 in 3 chance to spawn a ghost die on Bust	1 blin 3 blubb blo plupp bu splubb blobb glon Glupp
-src/items.lua:4269		Scared Straight	Brubbl Blup
-src/items.lua:4272		Scoring a Straight spawns a ghost die	Glupp bu Blup blubb bu splubb blobb
-src/items.lua:4295		Cell	Blubb
-src/items.lua:4298		Start each turn with a Bust Shield	Brrl glubb glubbo blith bu Glupp Plupp
-src/items.lua:4309		shield!	plupp!
-src/items.lua:4318		Jade Bracelet	Splubb Flubb
-src/items.lua:4321		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	3 blin 4 blubb blo plupp bu brrl splatt.\n${dynamic} blubb flubb.
-src/items.lua:4344		Shattered!	Glubbl!
-src/items.lua:4359		Four Cell	Flubb Blubb
-src/items.lua:4362		If you would bust, each unrolled 4 gives a 20% chance to cancel it	Flubb blu blup glupp, glubb glubbl 4 plupp bu 20% cglorp blo bloop blupp
-src/items.lua:4389		Candle	Glupp
-src/items.lua:4390		1 in 2 chance to turn an instant wipe into a single Bust	1 blin 2 blubb blo glubbo bu brrl splatt bloop bu flubb Glupp
-src/items.lua:4401		oof	bloop
-src/items.lua:4413		Reduced!	Bloop!
-src/items.lua:4425		Anis Star	Blorp Plopp
-src/items.lua:4428		Bust Limit +1	Glupp Plupp +1
-src/items.lua:4502		Soft Wipes	Bloop Blupp
-src/items.lua:4505		Wiping doesn't clear dice or score	Blupp blupp plupp blobbs glor glupp
-src/items.lua:4524		Taro Jelly	Glupp Blupp
-src/items.lua:4527		Scoring 5s flips them to 6s	Glupp 5plupp glubbl blupp blo 6plupp
-src/items.lua:4541		Osmanthus Jelly	Plopp Blupp
-src/items.lua:4544		Scoring 1s flips them to 3s	Glupp 1plupp glubbl blupp blo 3plupp
-src/items.lua:4560		Sludge Jelly	Glorp Blupp
-src/items.lua:4563		2s always reroll into 3s	2plupp glorp reblubba bloop 3plupp
-src/items.lua:4588		Bubblegum Jelly	Blup Blupp
-src/items.lua:4591		3s always reroll into 5s	3plupp glorp reblubba bloop 5plupp
-src/items.lua:4616		Flip Flop	Bloop Blupp
-src/items.lua:4620		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	Glorp brubbl blubba bloop blupp blan flubb plopp.\nBlupp blupp plings.
-src/items.lua:4648		Second Chance Jelly	Splubb Blubb Blupp
-src/items.lua:4652		1s can't reroll into 1s\nDoesn't affect coins.	1plupp brubbl reblubba bloop 1plupp\nBlupp blupp plings.
-src/items.lua:4680		Knucklebone	Splubbbrubbl
-src/items.lua:4683		+1 Bust Limit, -1 Turn Limit 	+1 Glupp Plupp, -1 Glubbo Plupp
-src/items.lua:4706		Turn Plus Bust Minus	Glubbo Blorp Glupp Flubb
-src/items.lua:4709		-1 Bust Limit, +1 Turn Limit 	-1 Glupp Plupp, +1 Glubbo Plupp
-src/items.lua:4732		Loopongo	Brrl
-src/items.lua:4735		Straights can loop	Flubb blupp splubb
-src/items.lua:4773		Lotus Loan	Plopp Blubbl
-src/items.lua:4776		Free money?	Glupp plupp?
-src/items.lua:4843 (+2 others)		Even Bad	Blupp Glupp
-src/items.lua:4844		-50 Points per scored even die	-50 Blips brubbl blup blupp blobb
-src/items.lua:4863 (+2 others)		Odd Bad	Glorp Glupp
-src/items.lua:4864		-1 Mult per scored odd die	-1 Glubbi brubbl blup glorp blobb
-src/items.lua:4883		-150 Points per scored even die	-150 Blips brubbl blup blupp blobb
-src/items.lua:4902		-3 Mult per scored odd die	-3 Glubbi brubbl blup glorp blobb
-src/items.lua:4921 (+1 others)		-200 Points per scored even die	-200 Blips brubbl blup blupp blobb
-src/items.lua:4940 (+1 others)		-5 Mult per scored odd die	-5 Glubbi brubbl blup glorp blobb
-src/items.lua:4958		Points -100	Blips -100
-src/items.lua:4959 (+1 others)		-100 Points	-100 Blips
-src/items.lua:4973		Points -150	Blips -150
-src/items.lua:4974		-150 Points	-150 Blips
-src/items.lua:4987		Points -250	Blips -250
-src/items.lua:4988		-250 Points	-250 Blips
-src/items.lua:5001		Mult -1	Glubbi -1
-src/items.lua:5002		-1 Mult	-1 Glubbi
-src/items.lua:5015		Mult -2	Glubbi -2
-src/items.lua:5016		-2 Mult	-2 Glubbi
-src/items.lua:5029		Mult -4	Glubbi -4
-src/items.lua:5030		-4 Mult	-4 Glubbi
-src/items.lua:5043		Half Points	Plupp Blips
-src/items.lua:5044		Halves the Points	Blubb bl Blips
-src/items.lua:5059		Half Mult	Plupp Glubbi
-src/items.lua:5060		Halves the Mult	Blubb bl Glubbi
-src/items.lua:5075 (+1 others)		Bad Momentum	Glupp Bubbl
-src/items.lua:5076		Start each turn with -2 Momentum	Brrl glubb glubbo blith -2 Bubbl
-src/items.lua:5086		-2 Momentum	-2 Bubbl
-src/items.lua:5092		-1 Momentum on score	
-src/items.lua:5102		-1 Momentum	-1 Bubbl
-src/items.lua:5107		Sore Loser	Blubbl Plupp
-src/items.lua:5108		Bust resets Momentum	Glupp blubbl Bubbl
-src/items.lua:5124		Two Left Feet	Bloop Flubb Brrl
-src/items.lua:5125		-100 Points for rolling exactly 2 dice	
-src/items.lua:5141		6s and 4s to 1s	6plupp blan 4plupp blo 1plupp
-src/items.lua:5142		6s and 4s always reroll into 1s	6plupp blan 4plupp glorp reblubba bloop 1plupp
-src/items.lua:5172		6s to 1s	6plupp blo 1plupp
-src/items.lua:5173		6s always reroll into 1s	6plupp glorp reblubba bloop 1plupp
-src/items.lua:5204		Minus Max Bust	Flubb Flubb Glupp
-src/items.lua:5205		Bust Limit -1	Glupp Plupp -1
-src/items.lua:5222		Turn Down Power Up	Glubbo Plupp Brubbl Blup
-src/items.lua:5223		Turn Limit -1, Power Limit +2	Glubbo Plupp -1, Brubbl Plupp +2
-src/items.lua:5248 (+1 others)		Cursed Score	Brubbl Glupp
-src/items.lua:5254 (+1 others)		Feels bad for you	Glubb glupp flor blu
-src/items.lua:5255		Each time you score, 1 random die takes damage	Glubb blubb blu glupp, 1 glubb blobb blubbl plupp
-src/items.lua:5272 (+1 others)		cursed!	brubbl!
-src/items.lua:5284		Each time you bank, 5 random dice take damage	Glubb blubb blu blooba, 5 glubb blobbs blubb plupp
-src/items.lua:5311		Small Minded	Blubbl Glupp
-src/items.lua:5312		Combos above 4 dice give no score	Bloms brubbl 4 blobbs glupp glupp glupp
-src/items.lua:5350		Bad Threes	Glupp Blupp
-src/items.lua:5351		-3 Mult per scored 3	-3 Glubbi brubbl blup 3
-src/items.lua:5368		Bad Fours	Glupp Brrl
-src/items.lua:5369		-4 Mult per scored 4	-4 Glubbi brubbl blup 4
-src/items.lua:5386		Bad Sixes	Glupp Glubbl
-src/items.lua:5387		-6 Mult per scored 6	-6 Glubbi brubbl blup 6
-src/items.lua:5405		Pair Aversion	Blupp Plupp
-src/items.lua:5406		Combos containing a Pair -3 Mult	Bloms gluppglorp bu Blupp -3 Glubbi
-src/items.lua:5426		Triple Trouble	Glubbl Blubb
-src/items.lua:5427		Combos containing Three Of A Kind -4 Mult	Bloms gluppglorp Blubbl Blov BU Brubbl -4 Glubbi
-src/items.lua:5451		No Four Kind	Glupp Flubb Brubbl
-src/items.lua:5452		Four Of A Kind gives no score	Flubb Blov BU Brubbl plupp glupp glupp
-src/items.lua:5477		Empty House	Glorp Blup
-src/items.lua:5478		Full House gives no score	Blubbl Blup plupp glupp glupp
-src/items.lua:5504		No Bonanza	Glupp Brrl
-src/items.lua:5505		Star Bonanza gives no score	Plopp Brrl plupp glupp glupp
-src/items.lua:5531		Slippery 6s	Flubb 6plupp
-src/items.lua:5532		Auto-reroll dice that show a 6	Blup-reblubba blobbs flubb plopp bu 6
-src/items.lua:5550		Stupid Dice	Blup Blobbs
-src/items.lua:5551		Dice randomly reroll on their own.	Blobbs glubb reblubba glon splubb glubbl.
-src/items.lua:5641		Slippery Threes	Flubb Blupp
-src/items.lua:5642		Auto-reroll dice that show a 3, score 33 Points for each	Blup-reblubba blobbs flubb plopp bu 3, glupp 33 Blips flor glubb
-src/items.lua:5663 (+4 others)		Bad Tooth	Glupp Blup
-src/items.lua:5664		-3 Mult	-3 Glubbi
-src/items.lua:5692		Dice Limit -1	Blobbs Plupp -1
-src/items.lua:5753 (+12 others)		Dues	Brubbl
-src/items.lua:5754		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	Glubbl glupp blobbs blan plings.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:5775		Rerolled!	Bloop!
-src/items.lua:5781		Rerolls a single random coin.\n5% chance to activate on dice rolls.	Glubbl bu flubb glubb pling.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:5803		Coin rerolled!	Pling bloop!
-src/items.lua:5809		All dice roll 1s.\n5% chance to activate on dice rolls.	Glupp blobbs blubba 1plupp.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:5836		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	Glorp 4 plupp blupp glubb glupp blobbs.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:5853 (+1 others)		No dice!	Glupp blobbs!
-src/items.lua:5862		Cursed!	Brubbl!
-src/items.lua:5869		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	Glorp 1 plupp blo glupp blobbs.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:5893		Damaged!	Blubb!
-src/items.lua:5899		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	Glorp 2 plupp blo bl blubbl blobb.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:5921 (+4 others)		Select 1 die	Plopp 1 blobb
-src/items.lua:5931		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	Blorp 1 Glupp blubbl blo bl blubbl blobb.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:5964 (+2 others)		No free side	Glupp glupp blubbl
-src/items.lua:5975		Destroy the selected die.\n5% chance to activate on dice rolls.	Glubb bl blubbl blobb.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:6007		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	Blorp 1 Blubbl blubbl blo bl blubbl blobb.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:6051		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	Blorp 1 Blorp blubbl blo bl blubbl blobb.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:6095		+1 Bust.\n5% chance to activate on dice rolls.	+1 Glupp.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:6111		+1 Bust	+1 Glupp
-src/items.lua:6122		+3 Bust.\n5% chance to activate on dice rolls.	+3 Glupp.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:6138		+3 Bust	+3 Glupp
-src/items.lua:6149		-1 Turn.\n5% chance to activate on dice rolls.	-1 Glubbo.\n5% cglorp blo glorp glon blobbs blupp.
-src/items.lua:6166		-1 Turn	-1 Glubbo
-src/items.lua:6179		Fish Bucket	Bloop Brubbl
-src/items.lua:6189		No fish power!	Glupp bloop brubbl!
-src/items.lua:6199		+15 Fish!	+15 Bloop!
-src/items.lua:6204		Fish Offering	Bloop Glubb
-src/items.lua:6205		-10 §, -5% difficulty	-10 §, -5% dblubb
-src/items.lua:6214		Need 10 fish!	Brrl 10 bloop!
-src/items.lua:6221		-5% difficulty!	-5% dblubb!
-src/items.lua:6226		Option Call	Plupp Blubbl
-src/items.lua:6236		Need 20 fish!	Brrl 20 bloop!
-src/items.lua:6252		Pump	Blubb
-src/items.lua:6253		+10 § price at the next market	+10 § blubbl splubb bl glubb splubb
-src/items.lua:6263		Price pumped!	Blubbl blorp!
-src/items.lua:6268		Dump	Plupp
-src/items.lua:6269		-10 § price at the next market	-10 § blubbl splubb bl glubb splubb
-src/items.lua:6279		Price dumped!	Blubbl bloop!
-src/items.lua:6286		Roe	Blorp
-src/items.lua:6287		+3 § at the start of each level	+3 § splubb bl brrl blov glubb blubbo
-src/items.lua:6308		Whale Oil	Blup Glubbl
-src/items.lua:6309		+1 Points per § on score	+1 Blips brubbl § glon glupp
-src/items.lua:6323		Carp Aspic	Brrl Bloop
-src/items.lua:6324		+1 Mult per 5 § spent this level	+1 Glubbi brubbl 5 § glupp brubbl blubbo
-src/items.lua:6332		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT} Glubbi, blorp +1 brubbl 5 § glupp brubbl blubbo
-src/items.lua:6355		Piranha	Plopp
-src/items.lua:6356		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5 Glubbi.\nBloop 10 § splubb bl brrl blov glubb blubbo.\nFlubb blu brubbl glorp blupp, blupp bloop bu blobb splubb.
-src/items.lua:6377		Ate a die!	Plopp bu blobb!
-src/items.lua:6379		Hungry!	Glubb!
-src/items.lua:6389		Barnacle	Glupp
-src/items.lua:6390		+1 § per 10 § held at the start of each level	+1 § brubbl 10 § brrl splubb bl brrl blov glubb blubbo
-src/items.lua:6413		Ball Gag	Blorp Glupp
-src/items.lua:6414		Dice pip becomes 1	Blobbs glupp plupp 1
-src/items.lua:6432		Peanut	Glubbl
-src/items.lua:6433		Dice pip becomes 2	Blobbs glupp plupp 2
-src/items.lua:6451		Wood Sorrel	Brubbl Plupp
-src/items.lua:6452		Dice pip becomes 3	Blobbs glupp plupp 3
-src/items.lua:6470		Picture Frame	Plupp Flubb
-src/items.lua:6471		Dice pip becomes 4	Blobbs glupp plupp 4
-src/items.lua:6489		Paper Star	Splubb Plopp
-src/items.lua:6490		Dice pip becomes 5	Blobbs glupp plupp 5
-src/items.lua:6508		Honeycomb	Glorp
-src/items.lua:6509		Dice pip becomes 6	Blobbs glupp plupp 6
-src/items.lua:6528		Scrambled Eggs	Blorp Plupp
-src/items.lua:6529		Dice pip becomes ???	Blobbs glupp plupp ???
-src/items.lua:6556		Maths Test	Blubb Splubb
-src/items.lua:6559		Spawn 0-6 random numeracy foods	Plupp 0-6 glubb glupp glubbl
-src/items.lua:6589		Result: $grade / $total	Blup: $grade / $total
-src/items.lua:6600		Clown Shoes	Glorp Plupp
-src/items.lua:6603		Nudge all dice either -1 or +3 pips	Blupp glupp blobbs glubb -1 glor +3 brubbl
-src/items.lua:6612 (+1 others)		roll dice first	blubba blobbs plopp
-src/items.lua:6630		Bamboozle	Plupp
-src/items.lua:6633		Nudge all dice individually between +0 and +2 pips.	Blupp glupp blobbs glorpglupp blup +0 blan +2 brubbl.
+src/items.lua:1310		not rolled?	
+src/items.lua:1323		Bonus Puke	Blup Blup
+src/items.lua:1343		Mult Puke	Glubbi Blup
+src/items.lua:1358		Mult Side Added	Glubbi Blubbl Blubbl
+src/items.lua:1363		Debust Puke	Brubbl Blup
+src/items.lua:1383		Pig Puke	Blupp Blup
+src/items.lua:1403		Power Puke	Brubbl Blup
+src/items.lua:1424		Stuck Puke	Glupp Blup
+src/items.lua:1425		Add 1 Stuck side	Blorp 1 Glupp blubbl
+src/items.lua:1439		Stuck Side Added	Glupp Blubbl Blubbl
+src/items.lua:1444		Money Puke	Plupp Blup
+src/items.lua:1459		Golden Side Added	Splubb Blubbl Blubbl
+src/items.lua:1464		Skip Puke	Glubbl Blup
+src/items.lua:1484		Mirror Puke	Glupp Blup
+src/items.lua:1485		Add 1 Mirror side	Blorp 1 Glupp blubbl
+src/items.lua:1499		Mirror Side Added	Glupp Blubbl Blubbl
+src/items.lua:1504		Cracked Puke	Blubbl Blup
+src/items.lua:1505		Add 1 Cracked side	Blorp 1 Blubbl blubbl
+src/items.lua:1519 (+2 others)		Cracked Side Added	Blubbl Blubbl Blubbl
+src/items.lua:1524		Hardy Puke	Splubb Blup
+src/items.lua:1525		Add 1 Hardy side	Blorp 1 Splubb blubbl
+src/items.lua:1539		Hardy Side Added	Splubb Blubbl Blubbl
+src/items.lua:1544		Doom Puke	Blorp Blup
+src/items.lua:1545		Add 1 Doom side	Blorp 1 Blorp blubbl
+src/items.lua:1559 (+2 others)		Doom Side Added	Blorp Blubbl Blubbl
+src/items.lua:1564		Bust Puke	Glupp Blup
+src/items.lua:1565		Add 1 Bust side	Blorp 1 Glupp blubbl
+src/items.lua:1579 (+2 others)		Bust Side Added	Glupp Blubbl Blubbl
+src/items.lua:1584		Finger	Blubbl
+src/items.lua:1585		Puke a special effect out	Blup bu glorp glupp blubb
+src/items.lua:1609		Emetique (TM)	Blorp (BLORP)
+src/items.lua:1610		Puke all special effects out	Blup glupp glorp plupp blubb
+src/items.lua:1650		Pig Run	Blupp Plupp
+src/items.lua:1653		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	Blupp flubb glupp +${dynamic} Blips, blorp +5 brubbl blupp bloop brubbl glubbo. Blubbl glubb glubbo.
+src/items.lua:1677		pig bonus +${amount}!	blupp blup +${amount}!
+src/items.lua:1682		Thurible	Glubbl
+src/items.lua:1685		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic} Glubbi, blorp +1 Glubbi glubb blubb bu blobb blis flubb
+src/items.lua:1699 (+1 others)		+1 mult	+1 glubbi
+src/items.lua:1712		Aging Baby	Glorp Plupp
+src/items.lua:1715		+${dynamic} Points, loses 10 each time it activates	+${dynamic} Blips, plupp 10 glubb blubb blupp blorp
+src/items.lua:1738		Growing Baby	Splubb Plupp
+src/items.lua:1741		+${dynamic} Points, gains +1 for each die rolled	+${dynamic} Blips, blorp +1 flor glubb blobb glorp
+src/items.lua:1757		+${amount} pts!	+${amount} blup!
+src/items.lua:1768		Bleeding Baby	Splubb Plupp
+src/items.lua:1771		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	+${dynamic} Glubbi, blorp +1 Glubbi glubb blubb blu glupp, blubbl glon splatt
+src/items.lua:1801		Grudge Baby	Blupp Plupp
+src/items.lua:1804		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic} Glubbi, plupp 1 Glubbi glubb blubb blu blooba
+src/items.lua:1820		-1 mult	-1 glubbi
+src/items.lua:1832		Glass Gecko	Plupp Blup
+src/items.lua:1833		+10 Mult, destroyed on Bust	+10 Glubbi, flubb glon Glupp
+src/items.lua:1850		Belly	Splubb
+src/items.lua:1853		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic} Glubbi, blorp +0.1 Glubbi glubb blubb bu nombl blis glubb
+src/items.lua:1868		+0.1 mult	+0.1 glubbi
+src/items.lua:1886		Worm	Flubb
+src/items.lua:1889		+2 Mult	+2 Glubbi
+src/items.lua:1900		Mahjong Tile	Blup Splubb
+src/items.lua:1903		+4 Mult	
+src/items.lua:1915		Clam	Blup
+src/items.lua:1918		+50 Points	+50 Blips
+src/items.lua:1930		CD	BRUBBL
+src/items.lua:1933		+10 Mult, -2 Mult for each die scored	+10 Glubbi, -2 Glubbi flor glubb blobb blup
+src/items.lua:1950		Papa	Glorp
+src/items.lua:1953		+1 Mult per die scored	+1 Glubbi brubbl blobb blup
+src/items.lua:1969		Powered Claw	Glubbl Blorp
+src/items.lua:1972		+5 Mult, uses 1 Power	+5 Glubbi, blubb 1 Brubbl
+src/items.lua:1987		POY SIAN	SPLUBB GLORP
+src/items.lua:1990		+40 Points for each unrolled 4	+40 Blips flor glubb glubbl 4
+src/items.lua:2008		Hold The Ones	Blup Bl Plopp
+src/items.lua:2011		+1 Mult for each unrolled 1	+1 Glubbi flor glubb glubbl 1
+src/items.lua:2032		Zero Bust Turbo	Glubbl Glupp Bloop
+src/items.lua:2035		Banking with no Busts starts next turn with 10 Momentum	Bloobing blith glupp Glupps blorp glubb glubbo blith 10 Bubbl
+src/items.lua:2050		10 momentum!	10 bubbl!
+src/items.lua:2057		Mushieltador	Brrlblorp
+src/items.lua:2060		Gain a Bust Shield when banking if your last combo was any Straight	Brrl bu Glupp Plupp plupp bloobing flubb bluu brubbl blom blubbl brubbl Blup
+src/items.lua:2086		Survival Instinct	Blup Glupp
+src/items.lua:2089		x2 Mult on 1 turn left	x2 Glubbi glon 1 glubbo flubb
+src/items.lua:2120		Mandarin Peel	Brubbl Plupp
+src/items.lua:2123		+5 Mult for your first scored combo each turn	+5 Glubbi flor bluu plopp blup blom glubb glubbo
+src/items.lua:2144		Octopus Ting	Plopp Flubb
+src/items.lua:2147		x3 Mult for your first scored combo each level	x3 Glubbi flor bluu plopp blup blom glubb blubbo
+src/items.lua:2172		Four Legged Star	Flubb Glubb Plopp
+src/items.lua:2175		+300 Points for a combo containing Four Of A Kind	+300 Blips flor bu blom gluppglorp Flubb Blov BU Brubbl
+src/items.lua:2194		Minnesota Fats	Glorp Blorp
+src/items.lua:2197		+200 Points for any Straight	+200 Blips flor brubbl Blup
+src/items.lua:2210		Bimber	Bloop
+src/items.lua:2213		+200 Points for a Full House	+200 Blips flor bu Blubbl Blup
+src/items.lua:2227		Kind Berry Three	Brubbl Glorp Blubbl
+src/items.lua:2230		+200 Points for Three Of A Kind	+200 Blips flor Blubbl Blov BU Brubbl
+src/items.lua:2244		Two Pair Cat	Bloop Blupp Flubb
+src/items.lua:2247		+200 Points for a combo containing Two Pair	+200 Blips flor bu blom gluppglorp Bloop Blupp
+src/items.lua:2261		Just A Pair	Splubb BU Blupp
+src/items.lua:2264		+100 Points for a Pair	+100 Blips flor bu Blupp
+src/items.lua:2282		Fifteen Sum	Plopp Glupp
+src/items.lua:2285		x3 Mult if the scored dice sum to 15	x3 Glubbi flubb bl blup blobbs glupp blo 15
+src/items.lua:2305		Sumush	Bloop
+src/items.lua:2308		x2 Mult if the scored dice sum to 10	x2 Glubbi flubb bl blup blobbs glupp blo 10
+src/items.lua:2327		Lil' Choy	Glubbl' Brubbl
+src/items.lua:2330		x2 Mult when scoring 3 or fewer dice	x2 Glubbi plupp glupp 3 glor brrl blobbs
+src/items.lua:2348		Toad Hut	Bloop Brubbl
+src/items.lua:2351		x2 Mult for a combo containing Four Of A Kind	x2 Glubbi flor bu blom gluppglorp Flubb Blov BU Brubbl
+src/items.lua:2373		Pink Top	Plupp Blup
+src/items.lua:2376		x2 Mult for any Straight	x2 Glubbi flor brubbl Blup
+src/items.lua:2391		Absinthe	Plupp
+src/items.lua:2394		x2 Mult for a Full House	x2 Glubbi flor bu Blubbl Blup
+src/items.lua:2409		Three Legged Pirate	Blubbl Glubb Brrl
+src/items.lua:2412		x2 Mult for Three Of A Kind	x2 Glubbi flor Blubbl Blov BU Brubbl
+src/items.lua:2428		Two Pair Fat Cat	Bloop Blupp Brubbl Flubb
+src/items.lua:2431		x1.5 Mult for a combo containing Two Pair	x1.5 Glubbi flor bu blom gluppglorp Bloop Blupp
+src/items.lua:2447		Pair Mult Dog	Blupp Glubbi Plopp
+src/items.lua:2450		x1.5 Mult for Pair, Two Pair and Three Pair	x1.5 Glubbi flor Blupp, Bloop Blupp blan Blubbl Blupp
+src/items.lua:2467		Poppy	Plopp
+src/items.lua:2470		x2 Mult for a combo containing three 6s	x2 Glubbi flor bu blom gluppglorp blubbl 6plupp
+src/items.lua:2486		Sunnies	Splubb
+src/items.lua:2489		+0.5x Mult for each scored 2	+0.5glubb Glubbi flor glubb blup 2
+src/items.lua:2507		Cactus	Blorp
+src/items.lua:2510		+0.5x Mult per scored die	+0.5glubb Glubbi brubbl blup blobb
+src/items.lua:2528		Yolk	Blup
+src/items.lua:2531		Flipping a single coin +5 Mult	Glubbl bu flubb pling +5 Glubbi
+src/items.lua:2547		Lucky Leaf	Flubb Glubb
+src/items.lua:2550		x2 Mult if a coin is scored	x2 Glubbi flubb bu pling blis blup
+src/items.lua:2567		Soy Fish	Splubb Bloop
+src/items.lua:2570		+1 Mult per scored coin	+1 Glubbi brubbl blup pling
+src/items.lua:2581 (+1 others)		+${amount} mult	+${amount} glubbi
+src/items.lua:2588		Sardine	Plupp
+src/items.lua:2591		+50 Points per scored coin	+50 Blips brubbl blup pling
+src/items.lua:2602		+${amount} pts	+${amount} blup
+src/items.lua:2611		Snake Hold	Brrl Blup
+src/items.lua:2614		Snake Eyes hold score	Brrl Blorp blup glupp
+src/items.lua:2631		The Mask	Bl Flubb
+src/items.lua:2634		Combos with 6s hold score	Bloms blith 6plupp blup glupp
+src/items.lua:2652		Black Eye	Splubb Blup
+src/items.lua:2655		Spawn a Black Eyed Pea on Bust	Plupp bu Splubb Flubb Blubb glon Glupp
+src/items.lua:2663		Pea!	Blubb!
+src/items.lua:2669		Pain Tolerance	Blupp Glubb
+src/items.lua:2672		+1 Mult on Bust	+1 Glubbi glon Glupp
+src/items.lua:2680		+1 Mult	+1 Glubbi
+src/items.lua:2686		Masochist Rock	Glupp Plupp
+src/items.lua:2689		x2 Mult on Bust	x2 Glubbi glon Glupp
+src/items.lua:2698		x2 Mult	x2 Glubbi
+src/items.lua:2704		Palosanto	Splubb
+src/items.lua:2707		If Mult is over 10: +5 Mult	Flubb Glubbi blis splubb 10: +5 Glubbi
+src/items.lua:2720		Chestnut	Glubbl
+src/items.lua:2723		+50 Points when any item triggers	+50 Blips plupp brubbl plopp plopp
+src/items.lua:2736		Dolphin	Flubb
+src/items.lua:2739		Spawns a random snack each level	Blubb bu glubb nombl glubb blubbo
+src/items.lua:2763 (+1 others)		Snack!	Nombl!
+src/items.lua:2769		Lemonade Stand	Glorp Plupp
+src/items.lua:2772		Spawns a citrus slice each turn	Blubb bu blupp brrl glubb glubbo
+src/items.lua:2789		Crowd Pleaser	Glupp Bloop
+src/items.lua:2792		+50 Points per trinket on board	+50 Blips brubbl blinkle glon glubb
+src/items.lua:2809		Double Down	Blubb Plupp
+src/items.lua:2812		Flipping a single coin x2 Mult	Glubbl bu flubb pling x2 Glubbi
+src/items.lua:2837		Just An Anxious Guy	Splubb Bu Flubb Glubbl
+src/items.lua:2840		+4 Mult for Four Of A Kind	+4 Glubbi flor Flubb Blov BU Brubbl
+src/items.lua:2854		Double Three Blibber	Blubb Blubbl Plopp
+src/items.lua:2857		+3 Mult for Three Of A Kind	+3 Glubbi flor Blubbl Blov BU Brubbl
+src/items.lua:2870		Two Pair Mult Cat	Bloop Blupp Glubbi Flubb
+src/items.lua:2873		+4 Mult for Two Pair	+4 Glubbi flor Bloop Blupp
+src/items.lua:2886		Pair Cat	Blupp Flubb
+src/items.lua:2889		+2 Mult for Pair, Two Pair and Three Pair	+2 Glubbi flor Blupp, Bloop Blupp blan Blubbl Blupp
+src/items.lua:2906		Threes Gobber	Blupp Flubb
+src/items.lua:2909		+100 Points for a combo containing Three Of A Kind	+100 Blips flor bu blom gluppglorp Blubbl Blov BU Brubbl
+src/items.lua:2942		Gay Moth	Plupp Plopp
+src/items.lua:2945		+60 Points for rerolling a 6	+60 Blips flor plupp bu 6
+src/items.lua:2964		Mini Goob	Blupp Glorp
+src/items.lua:2967		+0.1 Mult per die rolled	+0.1 Glubbi brubbl blobb glorp
+src/items.lua:2982		Faster	Plupp
+src/items.lua:2985		+1 Momentum	+1 Bubbl
+src/items.lua:2993 (+1 others)		+1 momentum	+1 bubbl
+src/items.lua:2998		Spite	Blup
+src/items.lua:3001		On Bust, gain +1 Momentum	Glon Glupp, brrl +1 Bubbl
+src/items.lua:3016		Shortbread Biscuit	Ploppblupp Flubb
+src/items.lua:3019		+100 Points for rolling a single die	
+src/items.lua:3077		Banksia	Glorp
+src/items.lua:3080		Rerolling a Pair recharges Power	Plupp bu Blupp plupp Brubbl
+src/items.lua:3092 (+4 others)		Power Recharged	Brubbl Blorp
+src/items.lua:3099		Lycheye	Splubb
+src/items.lua:3100		Two Pair recharges Power	Bloop Blupp plupp Brubbl
+src/items.lua:3119		Bump Jug	Brrl Blup
+src/items.lua:3122		Scoring a Full House recharges Power	Glupp bu Blubbl Blup plupp Brubbl
+src/items.lua:3139		Full Send	Blubbl Blorp
+src/items.lua:3142		Rolling 5 or more dice recharges Power	
+src/items.lua:3159		God Give Me Strength	GLUBB Glupp Bloop Blupp
+src/items.lua:3162		Rolling a single die recharges Power	
+src/items.lua:3183		High Roller	Brubbl Brubbl
+src/items.lua:3186		+1 Mult for each 6 scored	+1 Glubbi flor glubb 6 blup
+src/items.lua:3201		Low Ball	Flubb Blorp
+src/items.lua:3204		x2 Mult if all scored dice are 3 or under	x2 Glubbi flubb glupp blup blobbs blar 3 glor brubbl
+src/items.lua:3227		Even Now	Blupp Blorp
+src/items.lua:3230		+50 Points per scored even die	+50 Blips brubbl blup blupp blobb
+src/items.lua:3247		Flesh Ring	Brrl Glubbl
+src/items.lua:3250		+1 Mult per scored odd die	+1 Glubbi brubbl blup glorp blobb
+src/items.lua:3266		Goldfish	Glubb
+src/items.lua:3269		+2 Mult for each scored 5	+2 Glubbi flor glubb blup 5
+src/items.lua:3284		Antler	Blorp
+src/items.lua:3287		+2 Mult for each scored 2	+2 Glubbi flor glubb blup 2
+src/items.lua:3302		Evil Eye	Glubb Blup
+src/items.lua:3305		+1 Mult for each scored 1	+1 Glubbi flor glubb blup 1
+src/items.lua:3320		Lil Buddy	Glubbl Blupp
+src/items.lua:3323		+60 Points for each scored 6	+60 Blips flor glubb blup 6
+src/items.lua:3338		Eagle's Claw	Plupp Blorp
+src/items.lua:3341		+100 Points for each scored 1	+100 Blips flor glubb blup 1
+src/items.lua:3356		Fast Glasses	Brrl Glupp
+src/items.lua:3359		+100 Points for each scored 2	+100 Blips flor glubb blup 2
+src/items.lua:3374		Shard	Glupp
+src/items.lua:3377		+1 Mult for each scored 3	+1 Glubbi flor glubb blup 3
+src/items.lua:3392		Shrimp	Brubbl
+src/items.lua:3395		+40 Points for each scored 4	+40 Blips flor glubb blup 4
+src/items.lua:3433		Stuck Bonus	Glupp Blup
+src/items.lua:3436		Each Stuck side scored gives +100 Points	Glubb Glupp blubbl blup plupp +100 Blips
+src/items.lua:3455		Bonus Bonus	Blup Blup
+src/items.lua:3458		Each Bonus side scored gives +100 Points	Glubb Blup blubbl blup plupp +100 Blips
+src/items.lua:3477		Power Bonus	Brubbl Blup
+src/items.lua:3480		Each Power side scored gives +100 Points	Glubb Brubbl blubbl blup plupp +100 Blips
+src/items.lua:3523		Stuck Mult	Glupp Glubbi
+src/items.lua:3526		Each Stuck side scored gives +4 Mult	Glubb Glupp blubbl blup plupp +4 Glubbi
+src/items.lua:3545		Bonus Mult	Blup Glubbi
+src/items.lua:3548		Each Bonus side scored gives +3 Mult	Glubb Blup blubbl blup plupp +3 Glubbi
+src/items.lua:3566		Power Mult	Brubbl Glubbi
+src/items.lua:3569		Each Power side scored gives +2 Mult	Glubb Brubbl blubbl blup plupp +2 Glubbi
+src/items.lua:3606		Rowan	Glupp
+src/items.lua:3609		+5 Mult if the combo contains at least three 1s	+5 Glubbi flubb bl blom blubbl splubb blubbl blubbl 1plupp
+src/items.lua:3733		House Stamp	Blup Flubb
+src/items.lua:3736		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	Plupp bu Blubbl Blov BU Brubbl bloopplupp glubbl Blubbl Blup. Plupp blith glubb.
+src/items.lua:3751 (+1 others)		Faded	Blubbl
+src/items.lua:3765		Full House Upgraded	Blubbl Blup Blorp
+src/items.lua:3773		Stamp	Flubb
+src/items.lua:3776		Rerolling a combo upgrades it permanently. Fades with use.	Plupp bu blom glubbl blupp bloopplupp. Plupp blith glubb.
+src/items.lua:3780		On Roll	Glon Blubba
+src/items.lua:3808		${combo} Upgraded	${combo} Blorp
+src/items.lua:3821		Gouda	Brubbl
+src/items.lua:3824		Rerolling a Three Of A Kind gives 2¥	Plupp bu Blubbl Blov BU Brubbl plupp 2¥
+src/items.lua:3846		Pearl	Plopp
+src/items.lua:3849		+1¥ for every two scored 1s	+1¥ flor bloop bloop blup 1plupp
+src/items.lua:3872		Queen's Jug	Plupp Blup
+src/items.lua:3875		+1¥ for a Full House	+1¥ flor bu Blubbl Blup
+src/items.lua:3892		Star Biscuit	Plopp Flubb
+src/items.lua:3895		Rolling 2+ dice while at 1 Bust gives 2¥	Blubbl 2+ blobbs blupp splubb 1 Glupp plupp 2¥
+src/items.lua:3920		Overtime Star	Blupp Plopp
+src/items.lua:3923		Gain a Bust Shield for scoring Star Bonanza	Brrl bu Glupp Plupp flor glupp Plopp Brrl
+src/items.lua:3936		Already shielded	Plopp brubbl
+src/items.lua:3943		Trotter	Brrl
+src/items.lua:3946		Pig Points x2	Blupp Blips x2
+src/items.lua:3961		Piglet	Blublet
+src/items.lua:3964		+3 Mult for rerolling 3 or more Pig sides	+3 Glubbi flor plupp 3 glor blupp Blupp flubb
+src/items.lua:3983		Chew Toy	Plopp Plopp
+src/items.lua:3986		1 in 6 chance to spawn a coin when rerolling a Pig side	1 blin 6 blubb blo plupp bu pling plupp plupp bu Blupp blubbl
+src/items.lua:4041		Paw	Blubbl
+src/items.lua:4044		Rolling a single die adds +2 Mult	Blubbl bu flubb blobb glubbl +2 Glubbi
+src/items.lua:4057		Incel	Blubbl
+src/items.lua:4060		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	Plupp bu blom gluppglorp bu Blupp plupp +100 Blips blan +1 Glubbi
+src/items.lua:4090		Scoring a Full House spawns a ghost die	Glupp bu Blubbl Blup blubb bu splubb blobb
+src/items.lua:4104 (+5 others)		Ghost!	Splubb!
+src/items.lua:4110		Ghostanza	Glorp
+src/items.lua:4113		Scoring a Star Bonanza spawns 4 ghost dice	Glupp bu Plopp Brrl blubb 4 splubb blobbs
+src/items.lua:4133		Ghost Biscuit	Splubb Flubb
+src/items.lua:4136		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	Blubba splubb 1 blobb - flubb blorp bu 5 glor 6, plupp bu splubb blobb
+src/items.lua:4156		Coin Biscuit	Pling Flubb
+src/items.lua:4159		Roll exactly 1 die - if it's a 2, +1¥	Blubba splubb 1 blobb - flubb blorp bu 2, +1¥
+src/items.lua:4180		Mult Biscuit	Glubbi Flubb
+src/items.lua:4183		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	Blubba splubb 1 blobb - flubb blorp bu 3 glor 4, +1 Glubbi
+src/items.lua:4201		Flask Of Ghost	Plupp Blov Splubb
+src/items.lua:4204		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	Plupp bu blom flubb blubbl bu Blubbl Blov BU Brubbl brrl 2 splubb blobbs
+src/items.lua:4226		Bone	Plupp
+src/items.lua:4229		Combos containing a ghost die score +100 Points	Bloms gluppglorp bu splubb blobb glupp +100 Blips
+src/items.lua:4247		Razor	Flubb
+src/items.lua:4250		1 in 3 chance to spawn a ghost die on Bust	1 blin 3 blubb blo plupp bu splubb blobb glon Glupp
+src/items.lua:4273		Scared Straight	Brubbl Blup
+src/items.lua:4276		Scoring a Straight spawns a ghost die	Glupp bu Blup blubb bu splubb blobb
+src/items.lua:4299		Cell	Blubb
+src/items.lua:4302		Start each turn with a Bust Shield	Brrl glubb glubbo blith bu Glupp Plupp
+src/items.lua:4313		shield!	plupp!
+src/items.lua:4322		Jade Bracelet	Splubb Flubb
+src/items.lua:4325		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	3 blin 4 blubb blo plupp bu brrl splatt.\n${dynamic} blubb flubb.
+src/items.lua:4348		Shattered!	Glubbl!
+src/items.lua:4363		Four Cell	Flubb Blubb
+src/items.lua:4366		If you would bust, each unrolled 4 gives a 20% chance to cancel it	Flubb blu blup glupp, glubb glubbl 4 plupp bu 20% cglorp blo bloop blupp
+src/items.lua:4393		Candle	Glupp
+src/items.lua:4394		1 in 2 chance to turn an instant wipe into a single Bust	1 blin 2 blubb blo glubbo bu brrl splatt bloop bu flubb Glupp
+src/items.lua:4405		oof	bloop
+src/items.lua:4417		Reduced!	Bloop!
+src/items.lua:4429		Anis Star	Blorp Plopp
+src/items.lua:4432		Bust Limit +1	Glupp Plupp +1
+src/items.lua:4506		Soft Wipes	Bloop Blupp
+src/items.lua:4509		Wiping doesn't clear dice or score	Blupp blupp plupp blobbs glor glupp
+src/items.lua:4528		Taro Jelly	Glupp Blupp
+src/items.lua:4531		Scoring 5s flips them to 6s	Glupp 5plupp glubbl blupp blo 6plupp
+src/items.lua:4545		Osmanthus Jelly	Plopp Blupp
+src/items.lua:4548		Scoring 1s flips them to 3s	Glupp 1plupp glubbl blupp blo 3plupp
+src/items.lua:4564		Sludge Jelly	Glorp Blupp
+src/items.lua:4567		2s always reroll into 3s	2plupp glorp reblubba bloop 3plupp
+src/items.lua:4592		Bubblegum Jelly	Blup Blupp
+src/items.lua:4595		3s always reroll into 5s	3plupp glorp reblubba bloop 5plupp
+src/items.lua:4620		Flip Flop	Bloop Blupp
+src/items.lua:4624		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	Glorp brubbl blubba bloop blupp blan flubb plopp.\nBlupp blupp plings.
+src/items.lua:4652		Second Chance Jelly	Splubb Blubb Blupp
+src/items.lua:4656		1s can't reroll into 1s\nDoesn't affect coins.	1plupp brubbl reblubba bloop 1plupp\nBlupp blupp plings.
+src/items.lua:4684		Knucklebone	Splubbbrubbl
+src/items.lua:4687		+1 Bust Limit, -1 Turn Limit 	+1 Glupp Plupp, -1 Glubbo Plupp
+src/items.lua:4710		Turn Plus Bust Minus	Glubbo Blorp Glupp Flubb
+src/items.lua:4713		-1 Bust Limit, +1 Turn Limit 	-1 Glupp Plupp, +1 Glubbo Plupp
+src/items.lua:4736		Loopongo	Brrl
+src/items.lua:4739		Straights can loop	Flubb blupp splubb
+src/items.lua:4777		Lotus Loan	Plopp Blubbl
+src/items.lua:4780		Free money?	Glupp plupp?
+src/items.lua:4847 (+2 others)		Even Bad	Blupp Glupp
+src/items.lua:4848		-50 Points per scored even die	-50 Blips brubbl blup blupp blobb
+src/items.lua:4867 (+2 others)		Odd Bad	Glorp Glupp
+src/items.lua:4868		-1 Mult per scored odd die	-1 Glubbi brubbl blup glorp blobb
+src/items.lua:4887		-150 Points per scored even die	-150 Blips brubbl blup blupp blobb
+src/items.lua:4906		-3 Mult per scored odd die	-3 Glubbi brubbl blup glorp blobb
+src/items.lua:4925 (+1 others)		-200 Points per scored even die	-200 Blips brubbl blup blupp blobb
+src/items.lua:4944 (+1 others)		-5 Mult per scored odd die	-5 Glubbi brubbl blup glorp blobb
+src/items.lua:4962		Points -100	Blips -100
+src/items.lua:4963 (+1 others)		-100 Points	-100 Blips
+src/items.lua:4977		Points -150	Blips -150
+src/items.lua:4978		-150 Points	-150 Blips
+src/items.lua:4991		Points -250	Blips -250
+src/items.lua:4992		-250 Points	-250 Blips
+src/items.lua:5005		Mult -1	Glubbi -1
+src/items.lua:5006		-1 Mult	-1 Glubbi
+src/items.lua:5019		Mult -2	Glubbi -2
+src/items.lua:5020		-2 Mult	-2 Glubbi
+src/items.lua:5033		Mult -4	Glubbi -4
+src/items.lua:5034		-4 Mult	-4 Glubbi
+src/items.lua:5047		Half Points	Plupp Blips
+src/items.lua:5048		Halves the Points	Blubb bl Blips
+src/items.lua:5063		Half Mult	Plupp Glubbi
+src/items.lua:5064		Halves the Mult	Blubb bl Glubbi
+src/items.lua:5079 (+1 others)		Bad Momentum	Glupp Bubbl
+src/items.lua:5080		Start each turn with -2 Momentum	Brrl glubb glubbo blith -2 Bubbl
+src/items.lua:5090		-2 Momentum	-2 Bubbl
+src/items.lua:5096		-1 Momentum on score	
+src/items.lua:5106		-1 Momentum	-1 Bubbl
+src/items.lua:5111		Sore Loser	Blubbl Plupp
+src/items.lua:5112		Bust resets Momentum	Glupp blubbl Bubbl
+src/items.lua:5128		Two Left Feet	Bloop Flubb Brrl
+src/items.lua:5129		-100 Points for rolling exactly 2 dice	
+src/items.lua:5145		6s and 4s to 1s	6plupp blan 4plupp blo 1plupp
+src/items.lua:5146		6s and 4s always reroll into 1s	6plupp blan 4plupp glorp reblubba bloop 1plupp
+src/items.lua:5176		6s to 1s	6plupp blo 1plupp
+src/items.lua:5177		6s always reroll into 1s	6plupp glorp reblubba bloop 1plupp
+src/items.lua:5208		Minus Max Bust	Flubb Flubb Glupp
+src/items.lua:5209		Bust Limit -1	Glupp Plupp -1
+src/items.lua:5226		Turn Down Power Up	Glubbo Plupp Brubbl Blup
+src/items.lua:5227		Turn Limit -1, Power Limit +2	Glubbo Plupp -1, Brubbl Plupp +2
+src/items.lua:5252 (+1 others)		Cursed Score	Brubbl Glupp
+src/items.lua:5258 (+1 others)		Feels bad for you	Glubb glupp flor blu
+src/items.lua:5259		Each time you score, 1 random die takes damage	Glubb blubb blu glupp, 1 glubb blobb blubbl plupp
+src/items.lua:5276 (+1 others)		cursed!	brubbl!
+src/items.lua:5288		Each time you bank, 5 random dice take damage	Glubb blubb blu blooba, 5 glubb blobbs blubb plupp
+src/items.lua:5315		Small Minded	Blubbl Glupp
+src/items.lua:5316		Combos above 4 dice give no score	Bloms brubbl 4 blobbs glupp glupp glupp
+src/items.lua:5354		Bad Threes	Glupp Blupp
+src/items.lua:5355		-3 Mult per scored 3	-3 Glubbi brubbl blup 3
+src/items.lua:5372		Bad Fours	Glupp Brrl
+src/items.lua:5373		-4 Mult per scored 4	-4 Glubbi brubbl blup 4
+src/items.lua:5390		Bad Sixes	Glupp Glubbl
+src/items.lua:5391		-6 Mult per scored 6	-6 Glubbi brubbl blup 6
+src/items.lua:5409		Pair Aversion	Blupp Plupp
+src/items.lua:5410		Combos containing a Pair -3 Mult	Bloms gluppglorp bu Blupp -3 Glubbi
+src/items.lua:5430		Triple Trouble	Glubbl Blubb
+src/items.lua:5431		Combos containing Three Of A Kind -4 Mult	Bloms gluppglorp Blubbl Blov BU Brubbl -4 Glubbi
+src/items.lua:5455		No Four Kind	Glupp Flubb Brubbl
+src/items.lua:5456		Four Of A Kind gives no score	Flubb Blov BU Brubbl plupp glupp glupp
+src/items.lua:5481		Empty House	Glorp Blup
+src/items.lua:5482		Full House gives no score	Blubbl Blup plupp glupp glupp
+src/items.lua:5508		No Bonanza	Glupp Brrl
+src/items.lua:5509		Star Bonanza gives no score	Plopp Brrl plupp glupp glupp
+src/items.lua:5535		Slippery 6s	Flubb 6plupp
+src/items.lua:5536		Auto-reroll dice that show a 6	Blup-reblubba blobbs flubb plopp bu 6
+src/items.lua:5554		Stupid Dice	Blup Blobbs
+src/items.lua:5555		Dice randomly reroll on their own.	Blobbs glubb reblubba glon splubb glubbl.
+src/items.lua:5645		Slippery Threes	Flubb Blupp
+src/items.lua:5646		Auto-reroll dice that show a 3, score 33 Points for each	Blup-reblubba blobbs flubb plopp bu 3, glupp 33 Blips flor glubb
+src/items.lua:5667 (+4 others)		Bad Tooth	Glupp Blup
+src/items.lua:5668		-3 Mult	-3 Glubbi
+src/items.lua:5696		Dice Limit -1	Blobbs Plupp -1
+src/items.lua:5757 (+12 others)		Dues	Brubbl
+src/items.lua:5758		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	Glubbl glupp blobbs blan plings.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:5779		Rerolled!	Bloop!
+src/items.lua:5785		Rerolls a single random coin.\n5% chance to activate on dice rolls.	Glubbl bu flubb glubb pling.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:5807		Coin rerolled!	Pling bloop!
+src/items.lua:5813		All dice roll 1s.\n5% chance to activate on dice rolls.	Glupp blobbs blubba 1plupp.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:5840		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	Glorp 4 plupp blupp glubb glupp blobbs.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:5857 (+1 others)		No dice!	Glupp blobbs!
+src/items.lua:5866		Cursed!	Brubbl!
+src/items.lua:5873		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	Glorp 1 plupp blo glupp blobbs.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:5897		Damaged!	Blubb!
+src/items.lua:5903		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	Glorp 2 plupp blo bl blubbl blobb.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:5925 (+4 others)		Select 1 die	Plopp 1 blobb
+src/items.lua:5935		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	Blorp 1 Glupp blubbl blo bl blubbl blobb.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:5968 (+2 others)		No free side	Glupp glupp blubbl
+src/items.lua:5979		Destroy the selected die.\n5% chance to activate on dice rolls.	Glubb bl blubbl blobb.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:6011		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	Blorp 1 Blubbl blubbl blo bl blubbl blobb.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:6055		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	Blorp 1 Blorp blubbl blo bl blubbl blobb.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:6099		+1 Bust.\n5% chance to activate on dice rolls.	+1 Glupp.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:6115		+1 Bust	+1 Glupp
+src/items.lua:6126		+3 Bust.\n5% chance to activate on dice rolls.	+3 Glupp.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:6142		+3 Bust	+3 Glupp
+src/items.lua:6153		-1 Turn.\n5% chance to activate on dice rolls.	-1 Glubbo.\n5% cglorp blo glorp glon blobbs blupp.
+src/items.lua:6170		-1 Turn	-1 Glubbo
+src/items.lua:6183		Fish Bucket	Bloop Brubbl
+src/items.lua:6193		No fish power!	Glupp bloop brubbl!
+src/items.lua:6203		+15 Fish!	+15 Bloop!
+src/items.lua:6208		Fish Offering	Bloop Glubb
+src/items.lua:6209		-10 §, -5% difficulty	-10 §, -5% dblubb
+src/items.lua:6218		Need 10 fish!	Brrl 10 bloop!
+src/items.lua:6225		-5% difficulty!	-5% dblubb!
+src/items.lua:6230		Option Call	Plupp Blubbl
+src/items.lua:6240		Need 20 fish!	Brrl 20 bloop!
+src/items.lua:6256		Pump	Blubb
+src/items.lua:6257		+10 § price at the next market	+10 § blubbl splubb bl glubb splubb
+src/items.lua:6267		Price pumped!	Blubbl blorp!
+src/items.lua:6272		Dump	Plupp
+src/items.lua:6273		-10 § price at the next market	-10 § blubbl splubb bl glubb splubb
+src/items.lua:6283		Price dumped!	Blubbl bloop!
+src/items.lua:6290		Roe	Blorp
+src/items.lua:6291		+3 § at the start of each level	+3 § splubb bl brrl blov glubb blubbo
+src/items.lua:6312		Whale Oil	Blup Glubbl
+src/items.lua:6313		+1 Points per § on score	+1 Blips brubbl § glon glupp
+src/items.lua:6327		Carp Aspic	Brrl Bloop
+src/items.lua:6328		+1 Mult per 5 § spent this level	+1 Glubbi brubbl 5 § glupp brubbl blubbo
+src/items.lua:6336		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT} Glubbi, blorp +1 brubbl 5 § glupp brubbl blubbo
+src/items.lua:6359		Piranha	Plopp
+src/items.lua:6360		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5 Glubbi.\nBloop 10 § splubb bl brrl blov glubb blubbo.\nFlubb blu brubbl glorp blupp, blupp bloop bu blobb splubb.
+src/items.lua:6381		Ate a die!	Plopp bu blobb!
+src/items.lua:6383		Hungry!	Glubb!
+src/items.lua:6393		Barnacle	Glupp
+src/items.lua:6394		+1 § per 10 § held at the start of each level	+1 § brubbl 10 § brrl splubb bl brrl blov glubb blubbo
+src/items.lua:6417		Ball Gag	Blorp Glupp
+src/items.lua:6418		Dice pip becomes 1	Blobbs glupp plupp 1
+src/items.lua:6436		Peanut	Glubbl
+src/items.lua:6437		Dice pip becomes 2	Blobbs glupp plupp 2
+src/items.lua:6455		Wood Sorrel	Brubbl Plupp
+src/items.lua:6456		Dice pip becomes 3	Blobbs glupp plupp 3
+src/items.lua:6474		Picture Frame	Plupp Flubb
+src/items.lua:6475		Dice pip becomes 4	Blobbs glupp plupp 4
+src/items.lua:6493		Paper Star	Splubb Plopp
+src/items.lua:6494		Dice pip becomes 5	Blobbs glupp plupp 5
+src/items.lua:6512		Honeycomb	Glorp
+src/items.lua:6513		Dice pip becomes 6	Blobbs glupp plupp 6
+src/items.lua:6532		Scrambled Eggs	Blorp Plupp
+src/items.lua:6533		Dice pip becomes ???	Blobbs glupp plupp ???
+src/items.lua:6560		Maths Test	Blubb Splubb
+src/items.lua:6563		Spawn 0-6 random numeracy foods	Plupp 0-6 glubb glupp glubbl
+src/items.lua:6593		Result: $grade / $total	Blup: $grade / $total
+src/items.lua:6604		Clown Shoes	Glorp Plupp
+src/items.lua:6607		Nudge all dice either -1 or +3 pips	Blupp glupp blobbs glubb -1 glor +3 brubbl
+src/items.lua:6616 (+1 others)		roll dice first	blubba blobbs plopp
+src/items.lua:6634		Bamboozle	Plupp
+src/items.lua:6637		Nudge all dice individually between +0 and +2 pips.	Blupp glupp blobbs glorpglupp blup +0 blan +2 brubbl.
 src/keybinds.lua:3 (+2 others)		Roll	Blubba
 src/keybinds.lua:4 (+2 others)		Score	Glupp
 src/keybinds.lua:5 (+1 others)		BANK	BLOOBA
@@ -1412,20 +1413,20 @@ src/states/outside.lua:19		this was a game about waking up	brubbl blubbl bu glup
 src/states/scoreboard.lua:40		Steam Offline!	
 src/states/scoreboard.lua:46		Scoreboards need to be connected to Steam to function! Restarting the game through steam while online should fix this <3\n\n(Press any key to go back)	
 src/states/scoreboard.lua:73		Loading Scores...	Blubb Plopp...
-src/states/scoreboard.lua:150		# player	# glupp
-src/states/scoreboard.lua:167		lemme try	glubbl splubb
-src/states/scoreboard.lua:236		Your Luck	Bluu Bloop
-src/states/scoreboard.lua:241		luckier than ${percent}%	bloop plopp ${percent}%
-src/states/scoreboard.lua:249		need more rolls	brrl blupp blupp
-src/states/scoreboard.lua:257		rolls	blupp
-src/states/scoreboard.lua:261		busts	glupps
-src/states/scoreboard.lua:265		your bust rate	bluu glupp glubbl
-src/states/scoreboard.lua:269		expected	blup
-src/states/scoreboard.lua:273		player average	glupp brrl
-src/states/scoreboard.lua:278		Guts Completion	Glurgl Blubbblubbl
-src/states/scoreboard.lua:288		runs played	bloop blubb
-src/states/scoreboard.lua:292		runs won	bloop glorp
-src/states/scoreboard.lua:296		achievements	glubbblubbl
+src/states/scoreboard.lua:151		# player	# glupp
+src/states/scoreboard.lua:168		lemme try	glubbl splubb
+src/states/scoreboard.lua:237		Your Luck	Bluu Bloop
+src/states/scoreboard.lua:242		luckier than ${percent}%	bloop plopp ${percent}%
+src/states/scoreboard.lua:250		need more rolls	brrl blupp blupp
+src/states/scoreboard.lua:258		rolls	blupp
+src/states/scoreboard.lua:262		busts	glupps
+src/states/scoreboard.lua:266		your bust rate	bluu glupp glubbl
+src/states/scoreboard.lua:270		expected	blup
+src/states/scoreboard.lua:274		player average	glupp brrl
+src/states/scoreboard.lua:279		Guts Completion	Glurgl Blubbblubbl
+src/states/scoreboard.lua:289		runs played	bloop blubb
+src/states/scoreboard.lua:293		runs won	bloop glorp
+src/states/scoreboard.lua:297		achievements	glubbblubbl
 src/states/tax_audit.lua:43		--  TAX AUDIT  --	--  GLORP FLUBB  --
 src/states/tax_audit.lua:79		You haven't paid your debt.\nPay ${debt} § or bribe your way out.	Blu flubb plupp bluu brrl.\nBlubb ${debt} § glor blubb bluu glupp blubb.
 src/states/tax_audit.lua:102		Pay ${debt} §	Blubb ${debt} §
@@ -1493,7 +1494,7 @@ src/sync_scoreboards.lua:115		The End Any%	Bl Blorp Brubbl%
 src/sync_scoreboards.lua:120		runs	bloop
 src/sync_scoreboards.lua:144		luck	bloop
 src/sync_scoreboards.lua:183		999. you	
-src/sync_scoreboards.lua:206 (+1 others)	dialogue	you	blu
+src/sync_scoreboards.lua:215 (+1 others)	dialogue	you	blu
 src/ui/character_body.lua:306 (+2 others)	ui	LOCKED	GLUBBL
 src/ui/combination_table.lua:34 (+1 others)	ui	flush	glubb
 src/ui/combination_table.lua:51	ui	Combinations	Glubbglubbl
@@ -1506,22 +1507,22 @@ src/ui/game_setup_options.lua:28	ui	hard wager	bloop bloop
 src/ui/game_setup_options.lua:29	ui	increase difficulty by 3	plupp glubblblorp blup 3
 src/ui/help_screen.lua:18	ui	HELP ME!	PLUPP BLOOP!
 src/ui/help_screen.lua:74	ui	INFO DUMP :)	BRUBBL PLUPP :)
-src/ui/help_screen.lua:119	ui	BUST	GLUPP
-src/ui/help_screen.lua:120	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	Glubb blobb blubb bu glupp Glupp blubbl.\nBlubbl Glupp blubbl blupp bluu Glupp flubb.\n\nFlubb Glupp flubb plopp blo 0 blu SPLATT.\nGlupp blup blips blar blubbl, glubbo brubbl.
-src/ui/help_screen.lua:123	ui	ALL BUST - INSTANT WIPE	GLUPP GLUPP - BRRL SPLATT
-src/ui/help_screen.lua:124	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	Bl blubb splubb!\n\nFlubb glupp blobbs blu glorp splubb splubb plopp Glupp,\nblu SPLATT flubb, glorpflubb blov bl Glupp flubb.\n\nBlupp: 3 blubb blov 3 blobbs glorp Glupp
-src/ui/help_screen.lua:127	ui	BANKING	BLOOBING
-src/ui/help_screen.lua:128	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	BLOOBA blo plopp blin bluu blips blan blorp bl Glupp flubb.\nGlubb BLOOBA brubbl bluu Glubbo.
-src/ui/help_screen.lua:131	ui	TURN	GLUBBO
-src/ui/help_screen.lua:132	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	Glubb blubbo blu blupp blubb Glubbos.\nGlubbos blorp plupp blu BLOOBA glor SPLATT.\nPlupp blu plupp blubb blov Glubbos bl glupp blis splubb.\nGlupp flubb blan Brubbl blupp blorp glubb glubbo.
-src/ui/help_screen.lua:137	ui	SCORING	GLUPP
-src/ui/help_screen.lua:138	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	Plopp blobbs flubb glubbl bu blom blan glupp blupp.\nBlips glubb Glubbi = Glupp.\nBrrl bloms glupp gluppblupp blupp.\nGlupp plupp bloms blin blup Glubbo blo brubbl Bubbl flor blorp Blips blan Glubbi
-src/ui/help_screen.lua:141	ui	TRINKETS, SPELLS & SNACKS	BLINKLES, GLIMS & NOMBLS
-src/ui/help_screen.lua:142	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- Blinkles blar glubb, blorp blup glorpplupp.\n- Glims blar blup blubb glubb!\n- Nombls blar glupp blupp bu blobb blo blorp glorp plupp.
-src/ui/help_screen.lua:145	ui	CHARACTER POWER	BLORP BRUBBL
-src/ui/help_screen.lua:146	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	Glubb blorp blubb bu blup Brubbl. Glubb blupp blo splubb blobbs, blorp blorp blan blupp glupp bloms.\n\nBrubbl plupp glubb glubbo glor blith blobb blubbl plupp blan glorp.
-src/ui/help_screen.lua:149	ui	BASIC TACTICS	BRUBBL GLUBBL
-src/ui/help_screen.lua:150	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	Bl blupp blobbs blu blubba splubb splubb bl brrl blubb blov brubbl Glupp, blup plopp blubb blov Glupp Glupp.\n\nPlupp bu flubb blobb blis blup! Glubblbrrl plupp glubb blobbs. Glupp bu flubb glubb blom blis glupp plopp glupp glubbl.
+src/ui/help_screen.lua:118	ui	BUST	GLUPP
+src/ui/help_screen.lua:119	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	Glubb blobb blubb bu glupp Glupp blubbl.\nBlubbl Glupp blubbl blupp bluu Glupp flubb.\n\nFlubb Glupp flubb plopp blo 0 blu SPLATT.\nGlupp blup blips blar blubbl, glubbo brubbl.
+src/ui/help_screen.lua:122	ui	ALL BUST - INSTANT WIPE	GLUPP GLUPP - BRRL SPLATT
+src/ui/help_screen.lua:123	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	Bl blubb splubb!\n\nFlubb glupp blobbs blu glorp splubb splubb plopp Glupp,\nblu SPLATT flubb, glorpflubb blov bl Glupp flubb.\n\nBlupp: 3 blubb blov 3 blobbs glorp Glupp
+src/ui/help_screen.lua:126	ui	BANKING	BLOOBING
+src/ui/help_screen.lua:127	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	BLOOBA blo plopp blin bluu blips blan blorp bl Glupp flubb.\nGlubb BLOOBA brubbl bluu Glubbo.
+src/ui/help_screen.lua:130	ui	TURN	GLUBBO
+src/ui/help_screen.lua:131	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	Glubb blubbo blu blupp blubb Glubbos.\nGlubbos blorp plupp blu BLOOBA glor SPLATT.\nPlupp blu plupp blubb blov Glubbos bl glupp blis splubb.\nGlupp flubb blan Brubbl blupp blorp glubb glubbo.
+src/ui/help_screen.lua:136	ui	SCORING	GLUPP
+src/ui/help_screen.lua:137	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	Plopp blobbs flubb glubbl bu blom blan glupp blupp.\nBlips glubb Glubbi = Glupp.\nBrrl bloms glupp gluppblupp blupp.\nGlupp plupp bloms blin blup Glubbo blo brubbl Bubbl flor blorp Blips blan Glubbi
+src/ui/help_screen.lua:140	ui	TRINKETS, SPELLS & SNACKS	BLINKLES, GLIMS & NOMBLS
+src/ui/help_screen.lua:141	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- Blinkles blar glubb, blorp blup glorpplupp.\n- Glims blar blup blubb glubb!\n- Nombls blar glupp blupp bu blobb blo blorp glorp plupp.
+src/ui/help_screen.lua:144	ui	CHARACTER POWER	BLORP BRUBBL
+src/ui/help_screen.lua:145	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	Glubb blorp blubb bu blup Brubbl. Glubb blupp blo splubb blobbs, blorp blorp blan blupp glupp bloms.\n\nBrubbl plupp glubb glubbo glor blith blobb blubbl plupp blan glorp.
+src/ui/help_screen.lua:148	ui	BASIC TACTICS	BRUBBL GLUBBL
+src/ui/help_screen.lua:149	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	Bl blupp blobbs blu blubba splubb splubb bl brrl blubb blov brubbl Glupp, blup plopp blubb blov Glupp Glupp.\n\nPlupp bu flubb blobb blis blup! Glubblbrrl plupp glubb blobbs. Glupp bu flubb glubb blom blis glupp plopp glupp glubbl.
 src/ui/item_hover.lua:76 (+4 others)	ui	SPELL	GLIM
 src/ui/level_map.lua:65	ui	LEVEL MAP	BLUBBO BLORP
 src/ui/level_map.lua:165		Level ${level}	Blubbo ${level}

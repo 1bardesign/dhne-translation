@@ -99,13 +99,12 @@ src/characters/god.lua:302		you are never getting out of here	你永远也别想
 src/characters/god.lua:349		i always believed in you	吾一直相信着你
 src/characters/guy.lua:2		Guy	小哥
 src/characters/guy.lua:46		Eye Wide Open	开眼
-src/characters/guy.lua:53		Lil Bro	小兄弟
-src/characters/guy.lua:85	dialogue	Reach level 7 to break free!	抵达第7关获得自由！
-src/characters/guy.lua:87	dialogue	Reach level 10 to break free!	抵达第10关获得自由！
-src/characters/guy.lua:115	dialogue	Keep riding?	要继续吗？
-src/characters/guy.lua:117	dialogue	I'll revive you for $cost ¤ and one passive item	我可以花$cost ¤和一个被动物品复活你
-src/characters/guy.lua:123	dialogue	Live your truth	去做自己想做的事吧
-src/characters/guy.lua:136	dialogue	Ride on	再接再厉！
+src/characters/guy.lua:69	dialogue	Reach level 7 to break free!	抵达第7关获得自由！
+src/characters/guy.lua:71	dialogue	Reach level 10 to break free!	抵达第10关获得自由！
+src/characters/guy.lua:99	dialogue	Keep riding?	要继续吗？
+src/characters/guy.lua:101	dialogue	I'll revive you for $cost ¤ and one passive item	我可以花$cost ¤和一个被动物品复活你
+src/characters/guy.lua:107	dialogue	Live your truth	去做自己想做的事吧
+src/characters/guy.lua:120	dialogue	Ride on	再接再厉！
 src/characters/hotdog.lua:2		Hot Dawg	热狗
 src/characters/hotdog.lua:53		Jalapeno	辣椒
 src/characters/hotdog.lua:95	dialogue	Hungry for more?	还饿吗？
@@ -114,12 +113,13 @@ src/characters/hotdog.lua:103	dialogue	More for me	那我私吞了
 src/characters/hotdog.lua:114	dialogue	Chew carefully	嚼慢点
 src/characters/king_fetus.lua:2		King Foetus	胎儿王
 src/characters/king_fetus.lua:38		Princess	公主
-src/characters/king_fetus.lua:62	dialogue	Reach level 7 to escape!	到达第7关逃走吧！
-src/characters/king_fetus.lua:63 (+1 others)	dialogue	goo goo gaa gaa	咕咕嘎嘎
-src/characters/king_fetus.lua:65	dialogue	Reach level 10 to escape!	到达第10关逃走吧！
-src/characters/king_fetus.lua:85	dialogue	go more?	再来吗？
-src/characters/king_fetus.lua:87	dialogue	revive for $cost ¤ and 1 max bust	花费$cost ¤ 和1 bust上限复活
-src/characters/king_fetus.lua:106	dialogue	glob gob	咕噜噜
+src/characters/king_fetus.lua:45		Lil Bro	小兄弟
+src/characters/king_fetus.lua:78	dialogue	Reach level 7 to escape!	到达第7关逃走吧！
+src/characters/king_fetus.lua:79 (+1 others)	dialogue	goo goo gaa gaa	咕咕嘎嘎
+src/characters/king_fetus.lua:81	dialogue	Reach level 10 to escape!	到达第10关逃走吧！
+src/characters/king_fetus.lua:101	dialogue	go more?	再来吗？
+src/characters/king_fetus.lua:103	dialogue	revive for $cost ¤ and 1 max bust	花费$cost ¤ 和1 bust上限复活
+src/characters/king_fetus.lua:122	dialogue	glob gob	咕噜噜
 src/characters/liz.lua:2 (+1 others)		Liz	Liz
 src/characters/liz.lua:30		Off Duty	下班了
 src/characters/liz.lua:37		Halo	光环
@@ -344,8 +344,8 @@ src/entities/die_baby.lua:13		Scores x	计分 x
 src/entities/dupe_baby.lua:7		Dupe Baby	复制宝宝
 src/entities/dupe_baby.lua:59		Duplicated!	已复制！
 src/entities/encounter_timeline.lua:136		Goal Reached	目标达成
-src/entities/encounter_timeline.lua:437		GOAL REACHED	目标达成
-src/entities/encounter_timeline.lua:438		${to_go} TO GO	还差 ${to_go}
+src/entities/encounter_timeline.lua:443		GOAL REACHED	目标达成
+src/entities/encounter_timeline.lua:444		${to_go} TO GO	还差 ${to_go}
 src/entities/eye_baby.lua:7		Eye Baby	眼睛宝宝
 src/entities/fish_spawner.lua:215		Cool Fish Available	酷鱼已解锁
 src/entities/god_shop.lua:68		CHOOSE	选吧
@@ -625,457 +625,458 @@ src/items.lua:1245		Spawn a ghost clone of this die	生成该骰子的一颗幽�
 src/items.lua:1290		Cloned!	已复制！
 src/items.lua:1295		Eye	眼睛
 src/items.lua:1296		Add 1 pip to the shown side	为当前面增加1面值
-src/items.lua:1319		Bonus Puke	加点呕吐物
-src/items.lua:1339		Mult Puke	乘数呕吐物
-src/items.lua:1354		Mult Side Added	乘数面已增加
-src/items.lua:1359		Debust Puke	反bust呕吐物
-src/items.lua:1379		Pig Puke	猪呕吐物
-src/items.lua:1399		Power Puke	能力呕吐物
-src/items.lua:1420		Stuck Puke	卡住呕吐物
-src/items.lua:1421		Add 1 Stuck side	增加1个卡住面
-src/items.lua:1435		Stuck Side Added	卡住面已增加
-src/items.lua:1440		Money Puke	金钱呕吐物
-src/items.lua:1455		Golden Side Added	金色面已增加
-src/items.lua:1460		Skip Puke	跳过呕吐物
-src/items.lua:1480		Mirror Puke	镜面呕吐物
-src/items.lua:1481		Add 1 Mirror side	增加1个镜面
-src/items.lua:1495		Mirror Side Added	镜面已增加
-src/items.lua:1500		Cracked Puke	开裂呕吐物
-src/items.lua:1501		Add 1 Cracked side	增加1个开裂面
-src/items.lua:1515 (+2 others)		Cracked Side Added	开裂面已增加
-src/items.lua:1520		Hardy Puke	耐揍呕吐物
-src/items.lua:1521		Add 1 Hardy side	增加1个耐揍面
-src/items.lua:1535		Hardy Side Added	耐揍面已增加
-src/items.lua:1540		Doom Puke	厄运呕吐物
-src/items.lua:1541		Add 1 Doom side	增加1个厄运面
-src/items.lua:1555 (+2 others)		Doom Side Added	厄运面已增加
-src/items.lua:1560		Bust Puke	Bust呕吐物
-src/items.lua:1561		Add 1 Bust side	增加1个Bust面
-src/items.lua:1575 (+2 others)		Bust Side Added	Bust面已增加
-src/items.lua:1580		Finger	手指
-src/items.lua:1581		Puke a special effect out	吐出1个特殊效果
-src/items.lua:1605		Emetique (TM)	催吐剂
-src/items.lua:1606		Puke all special effects out	吐出所有特殊效果
-src/items.lua:1646		Pig Run	猪肚
-src/items.lua:1649		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	猪面计分时+${dynamic}点数，本回合每重新投掷一个猪面该数值+5。每回合重置。
-src/items.lua:1673		pig bonus +${amount}!	猪加成 +${amount}！
-src/items.lua:1678		Thurible	香炉
-src/items.lua:1681		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic}乘数，每当有骰子被毁灭时+1乘数
-src/items.lua:1695 (+1 others)		+1 mult	+1乘数
-src/items.lua:1708		Aging Baby	衰老宝宝
-src/items.lua:1711		+${dynamic} Points, loses 10 each time it activates	+${dynamic}点数，每次激活-10
-src/items.lua:1734		Growing Baby	成长中宝宝
-src/items.lua:1737		+${dynamic} Points, gains +1 for each die rolled	+${dynamic}点数，每投出一颗骰子+1
-src/items.lua:1753		+${amount} pts!	+${amount}点数！
-src/items.lua:1764		Bleeding Baby	流血宝宝
-src/items.lua:1767		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	Bust以获得+${dynamic}乘数，wipe时重置
-src/items.lua:1797		Grudge Baby	记仇宝宝
-src/items.lua:1800		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic}点数，每次bank时-1乘数
-src/items.lua:1816		-1 mult	-1乘数
-src/items.lua:1828		Glass Gecko	玻璃壁虎
-src/items.lua:1829		+10 Mult, destroyed on Bust	+10乘数，Bust时自爆
-src/items.lua:1846		Belly	肚皮
-src/items.lua:1849		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic}乘数，每吃一个零食+0.1乘数
-src/items.lua:1864		+0.1 mult	+0.1乘数
-src/items.lua:1882		Worm	蚯蚓
-src/items.lua:1885		+2 Mult	+2乘数
-src/items.lua:1896		Mahjong Tile	麻将砖
-src/items.lua:1899		+4 Mult	
-src/items.lua:1911		Clam	蛤蜊
-src/items.lua:1914		+50 Points	+50点数
-src/items.lua:1926		CD	CD
-src/items.lua:1929		+10 Mult, -2 Mult for each die scored	+10乘数，计分时每计一颗骰子-2乘数
-src/items.lua:1946		Papa	老爹
-src/items.lua:1949		+1 Mult per die scored	每计分一颗骰子+1乘数
-src/items.lua:1965		Powered Claw	强而有力的爪子
-src/items.lua:1968		+5 Mult, uses 1 Power	消耗1能力，+5乘数
-src/items.lua:1983		POY SIAN	八仙鼻通
-src/items.lua:1986		+40 Points for each unrolled 4	每有一个未被重新投掷的4，+40点数
-src/items.lua:2004		Hold The Ones	百里挑一
-src/items.lua:2007		+1 Mult for each unrolled 1	每有一个未被重新投掷的1，+1乘数
-src/items.lua:2028		Zero Bust Turbo	零Bust全速
-src/items.lua:2031		Banking with no Busts starts next turn with 10 Momentum	在没有Bust时Bank时，在下回合的开始获得10惯性
-src/items.lua:2046		10 momentum!	10惯性！
-src/items.lua:2053		Mushieltador	护盾菇
-src/items.lua:2056		Gain a Bust Shield when banking if your last combo was any Straight	回合开始时，若上一个计分的组合是任意顺子，则获得Bust护盾
-src/items.lua:2082		Survival Instinct	生存本能
-src/items.lua:2085		x2 Mult on 1 turn left	只剩1回合时x2乘数
-src/items.lua:2116		Mandarin Peel	橘皮
-src/items.lua:2119		+5 Mult for your first scored combo each turn	每回合第一次计分时+5乘数
-src/items.lua:2140		Octopus Ting	章鱼触手
-src/items.lua:2143		x3 Mult for your first scored combo each level	每关第一次计分时x3乘数
-src/items.lua:2168		Four Legged Star	四脚星
-src/items.lua:2171		+300 Points for a combo containing Four Of A Kind	包含四条的组合+300点数
-src/items.lua:2190		Minnesota Fats	肥菇
-src/items.lua:2193		+200 Points for any Straight	所有顺子均+200点数
-src/items.lua:2206		Bimber	宾堡
-src/items.lua:2209		+200 Points for a Full House	满堂红+200点数
-src/items.lua:2223		Kind Berry Three	三条树莓
-src/items.lua:2226		+200 Points for Three Of A Kind	三条+200点数
-src/items.lua:2240		Two Pair Cat	两对猫
-src/items.lua:2243		+200 Points for a combo containing Two Pair	包含两对的组合+200点数
-src/items.lua:2257		Just A Pair	好事成双
-src/items.lua:2260		+100 Points for a Pair	对子+100点数
-src/items.lua:2278		Fifteen Sum	凑十五
-src/items.lua:2281		x3 Mult if the scored dice sum to 15	如被计分的骰子面值总和为15则x3乘数
-src/items.lua:2301		Sumush	凑数菇
-src/items.lua:2304		x2 Mult if the scored dice sum to 10	如被计分的骰子面值总和为10则x2乘数
-src/items.lua:2323		Lil' Choy	小白菜
-src/items.lua:2326		x2 Mult when scoring 3 or fewer dice	当为小于等于三颗骰子计分时x2乘数
-src/items.lua:2344		Toad Hut	蘑菇屋
-src/items.lua:2347		x2 Mult for a combo containing Four Of A Kind	包含四条的组合x2乘数
-src/items.lua:2369		Pink Top	粉伞菌
-src/items.lua:2372		x2 Mult for any Straight	所有顺子均x2乘数
-src/items.lua:2387		Absinthe	苦艾酒
-src/items.lua:2390		x2 Mult for a Full House	满堂红x2乘数
-src/items.lua:2405		Three Legged Pirate	三腿海盗
-src/items.lua:2408		x2 Mult for Three Of A Kind	三条x2乘数
-src/items.lua:2424		Two Pair Fat Cat	两对胖猫
-src/items.lua:2427		x1.5 Mult for a combo containing Two Pair	包含两对的组合x1.5乘数
-src/items.lua:2443		Pair Mult Dog	对子乘数狗
-src/items.lua:2446		x1.5 Mult for Pair, Two Pair and Three Pair	对子，两对，和三对x1.5乘数
-src/items.lua:2463		Poppy	罂粟
-src/items.lua:2466		x2 Mult for a combo containing three 6s	如组合内有三个6，则x2乘数
-src/items.lua:2482		Sunnies	太阳镜
-src/items.lua:2485		+0.5x Mult for each scored 2	每一个被计分的2 +0.5x乘数
-src/items.lua:2503		Cactus	仙人球
-src/items.lua:2506		+0.5x Mult per scored die	每颗被计分的骰子+0.5x乘数
-src/items.lua:2524		Yolk	蛋黄
-src/items.lua:2527		Flipping a single coin +5 Mult	抛出单枚硬币时+5乘数
-src/items.lua:2543		Lucky Leaf	幸运叶片
-src/items.lua:2546		x2 Mult if a coin is scored	当硬币被计分时x2乘数
-src/items.lua:2563		Soy Fish	酱油鱼
-src/items.lua:2566		+1 Mult per scored coin	每枚被计分的硬币+1乘数
-src/items.lua:2577 (+1 others)		+${amount} mult	+${amount} mult
-src/items.lua:2584		Sardine	沙丁鱼
-src/items.lua:2587		+50 Points per scored coin	每枚被计分的硬币+50点数
-src/items.lua:2598		+${amount} pts	+${amount} pts
-src/items.lua:2607		Snake Hold	留住蛇
-src/items.lua:2610		Snake Eyes hold score	蛇眼计分时将被留住
-src/items.lua:2627		The Mask	面具
-src/items.lua:2630		Combos with 6s hold score	包含6的组合计分时将被留住
-src/items.lua:2648		Black Eye	黑眼
-src/items.lua:2651		Spawn a Black Eyed Pea on Bust	Bust时生成一颗黑眼豆
-src/items.lua:2659		Pea!	豆子！
-src/items.lua:2665		Pain Tolerance	耐痛性
-src/items.lua:2668		+1 Mult on Bust	Bust时+1乘数
-src/items.lua:2676		+1 Mult	+1乘数
-src/items.lua:2682		Masochist Rock	自虐摇滚
-src/items.lua:2685		x2 Mult on Bust	Bust时x2乘数
-src/items.lua:2694		x2 Mult	x2乘数
-src/items.lua:2700		Palosanto	秘鲁圣木
-src/items.lua:2703		If Mult is over 10: +5 Mult	当计分时乘数大于10：+5乘数
-src/items.lua:2716		Chestnut	栗子
-src/items.lua:2719		+50 Points when any item triggers	任意物品触发时+50点数
-src/items.lua:2732		Dolphin	海豚
-src/items.lua:2735		Spawns a random snack each level	每回合随机生成一个零食
-src/items.lua:2759 (+1 others)		Snack!	零食！
-src/items.lua:2765		Lemonade Stand	柠檬水摊子
-src/items.lua:2768		Spawns a citrus slice each turn	每回合生成一片酸味水果片
-src/items.lua:2785		Crowd Pleaser	取悦群众者
-src/items.lua:2788		+50 Points per trinket on board	盘上每有一个玩意儿+50点数
-src/items.lua:2805		Double Down	落井下石
-src/items.lua:2808		Flipping a single coin x2 Mult	抛出单枚硬币x2乘数
-src/items.lua:2833		Just An Anxious Guy	有些焦虑的路人
-src/items.lua:2836		+4 Mult for Four Of A Kind	四条+4乘数
-src/items.lua:2850		Double Three Blibber	三眼巨人
-src/items.lua:2853		+3 Mult for Three Of A Kind	三条+3乘数
-src/items.lua:2866		Two Pair Mult Cat	两对乘数猫
-src/items.lua:2869		+4 Mult for Two Pair	两对+4乘数
-src/items.lua:2882		Pair Cat	对子猫
-src/items.lua:2885		+2 Mult for Pair, Two Pair and Three Pair	对子，两对，和三对+2乘数
-src/items.lua:2902		Threes Gobber	三头猛兽
-src/items.lua:2905		+100 Points for a combo containing Three Of A Kind	包含三条的组合+100点数
-src/items.lua:2938		Gay Moth	弯的蛾子
-src/items.lua:2941		+60 Points for rerolling a 6	重新投掷6时+60点数
-src/items.lua:2960		Mini Goob	小东西
-src/items.lua:2963		+0.1 Mult per die rolled	每投出一颗骰子+0.1乘数
-src/items.lua:2978		Faster	更快
-src/items.lua:2981		+1 Momentum	+1惯性
-src/items.lua:2989 (+1 others)		+1 momentum	+1惯性
-src/items.lua:2994		Spite	反骨
-src/items.lua:2997		On Bust, gain +1 Momentum	Bust时+1惯性
-src/items.lua:3012		Shortbread Biscuit	奶油酥饼
-src/items.lua:3015		+100 Points for rolling a single die	
-src/items.lua:3073		Banksia	班克木
-src/items.lua:3076		Rerolling a Pair recharges Power	重新投掷对子时回复能力值
-src/items.lua:3088 (+4 others)		Power Recharged	回复能力值
-src/items.lua:3095		Lycheye	荔枝眼
-src/items.lua:3096		Two Pair recharges Power	两对计分时将回复能力值
-src/items.lua:3115		Bump Jug	Bump壶
-src/items.lua:3118		Scoring a Full House recharges Power	满堂红计分时将回复能力值
-src/items.lua:3135		Full Send	放手一搏
-src/items.lua:3138		Rolling 5 or more dice recharges Power	
-src/items.lua:3155		God Give Me Strength	求神赐我力量
-src/items.lua:3158		Rolling a single die recharges Power	
-src/items.lua:3179		High Roller	豪赌客
-src/items.lua:3182		+1 Mult for each 6 scored	每计分一个6时 +1乘数
-src/items.lua:3197		Low Ball	出低价
-src/items.lua:3200		x2 Mult if all scored dice are 3 or under	当所有计分的面值均小于等于3时x2乘数
-src/items.lua:3223		Even Now	无独有偶
-src/items.lua:3226		+50 Points per scored even die	每计分一个偶数面值+50点数
-src/items.lua:3243		Flesh Ring	肉环
-src/items.lua:3246		+1 Mult per scored odd die	每计分一个奇数面值+1乘数
-src/items.lua:3262		Goldfish	金鱼
-src/items.lua:3265		+2 Mult for each scored 5	每计分一个5时 +2乘数
-src/items.lua:3280		Antler	鹿角
-src/items.lua:3283		+2 Mult for each scored 2	每计分一个2时 +2乘数
-src/items.lua:3298		Evil Eye	邪眼
-src/items.lua:3301		+1 Mult for each scored 1	每计分一个1时 +1乘数
-src/items.lua:3316		Lil Buddy	小兄弟
-src/items.lua:3319		+60 Points for each scored 6	每计分一个6时 +60点数
-src/items.lua:3334		Eagle's Claw	鹰爪
-src/items.lua:3337		+100 Points for each scored 1	每计分一个1时 +100点数
-src/items.lua:3352		Fast Glasses	超速眼镜
-src/items.lua:3355		+100 Points for each scored 2	每计分一个2时 +100点数
-src/items.lua:3370		Shard	碎片
-src/items.lua:3373		+1 Mult for each scored 3	每计分一个3时 +1乘数
-src/items.lua:3388		Shrimp	虾
-src/items.lua:3391		+40 Points for each scored 4	每计分一个4时 +40点数
-src/items.lua:3429		Stuck Bonus	卡住加点
-src/items.lua:3432		Each Stuck side scored gives +100 Points	每计分一个卡住面 +100点数
-src/items.lua:3451		Bonus Bonus	加点加点
-src/items.lua:3454		Each Bonus side scored gives +100 Points	每计分一个加点面 +100点数
-src/items.lua:3473		Power Bonus	能力加点
-src/items.lua:3476		Each Power side scored gives +100 Points	每计分一个能力面 +100点数
-src/items.lua:3519		Stuck Mult	卡住乘数
-src/items.lua:3522		Each Stuck side scored gives +4 Mult	每计分一个卡住面 +4乘数
-src/items.lua:3541		Bonus Mult	加点乘数
-src/items.lua:3544		Each Bonus side scored gives +3 Mult	每计分一个加点面 +3乘数
-src/items.lua:3562		Power Mult	能力乘数
-src/items.lua:3565		Each Power side scored gives +2 Mult	每计分一个能力面 +2乘数
-src/items.lua:3602		Rowan	花楸
-src/items.lua:3605		+5 Mult if the combo contains at least three 1s	包含至少3个1的组合+5乘数
-src/items.lua:3729		House Stamp	满堂红邮票
-src/items.lua:3732		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	重新投掷三条会将满堂红永久升级。随激活次数衰减。
-src/items.lua:3747 (+1 others)		Faded	已衰退
-src/items.lua:3761		Full House Upgraded	满堂红升级
-src/items.lua:3769		Stamp	邮票
-src/items.lua:3772		Rerolling a combo upgrades it permanently. Fades with use.	重新投掷任一组合会将其永久升级。随激活次数衰减。
-src/items.lua:3776		On Roll	已投掷
-src/items.lua:3804		${combo} Upgraded	${combo}升级
-src/items.lua:3817		Gouda	豪达奶酪
-src/items.lua:3820		Rerolling a Three Of A Kind gives 2¥	重新投掷三条时+2¥
-src/items.lua:3842		Pearl	珍珠
-src/items.lua:3845		+1¥ for every two scored 1s	每计分两个1时 +1¥
-src/items.lua:3868		Queen's Jug	皇后罐
-src/items.lua:3871		+1¥ for a Full House	满堂红计分时+1¥
-src/items.lua:3888		Star Biscuit	星星饼干
-src/items.lua:3891		Rolling 2+ dice while at 1 Bust gives 2¥	在只剩1 Bust时投出2+颗骰子将+2¥
-src/items.lua:3916		Overtime Star	加时饼干
-src/items.lua:3919		Gain a Bust Shield for scoring Star Bonanza	星星头彩计分时将获得Bust护盾
-src/items.lua:3932		Already shielded	已拥有护盾！
-src/items.lua:3939		Trotter	猪手
-src/items.lua:3942		Pig Points x2	猪点数x2
-src/items.lua:3957		Piglet	猪仔
-src/items.lua:3960		+3 Mult for rerolling 3 or more Pig sides	重新投掷3+个猪面时+3乘数
-src/items.lua:3979		Chew Toy	咀嚼玩具
-src/items.lua:3982		1 in 6 chance to spawn a coin when rerolling a Pig side	重新投掷猪面时有1/6概率生成一枚硬币
-src/items.lua:4037		Paw	爪子
-src/items.lua:4040		Rolling a single die adds +2 Mult	重新投出单颗骰子时+2乘数
-src/items.lua:4053		Incel	Incel
-src/items.lua:4056		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	重新投掷包含对子的任意组合时+100点数，+1乘数
-src/items.lua:4086		Scoring a Full House spawns a ghost die	满堂红计分时生成一颗幽灵骰子
-src/items.lua:4100 (+5 others)		Ghost!	幽灵！
-src/items.lua:4106		Ghostanza	幽灵兰
-src/items.lua:4109		Scoring a Star Bonanza spawns 4 ghost dice	星星头彩计分时生成4颗幽灵骰子
-src/items.lua:4129		Ghost Biscuit	幽灵饼干
-src/items.lua:4132		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	投出单颗骰子时 - 若投出面值为5或6，生成一颗幽灵骰子
-src/items.lua:4152		Coin Biscuit	硬币饼干
-src/items.lua:4155		Roll exactly 1 die - if it's a 2, +1¥	投出单颗骰子时 - 若投出面值为2，+1¥
-src/items.lua:4176		Mult Biscuit	乘数饼干
-src/items.lua:4179		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	投出单颗骰子时 - 若投出面值为3或4，+1乘数
-src/items.lua:4197		Flask Of Ghost	幽灵试剂
-src/items.lua:4200		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	重新投掷包含三条的任意组合时生成两颗幽灵骰子
-src/items.lua:4222		Bone	骨头
-src/items.lua:4225		Combos containing a ghost die score +100 Points	包含幽灵骰子的任意组合+100点数
-src/items.lua:4243		Razor	刀片
-src/items.lua:4246		1 in 3 chance to spawn a ghost die on Bust	Bust时有1/3机会生成一颗幽灵骰子
-src/items.lua:4269		Scared Straight	顺子菇
-src/items.lua:4272		Scoring a Straight spawns a ghost die	顺子计分时生成一颗幽灵骰子
-src/items.lua:4295		Cell	细胞
-src/items.lua:4298		Start each turn with a Bust Shield	每回合开始时获得一个Bust护盾
-src/items.lua:4309		shield!	护盾！
-src/items.lua:4318		Jade Bracelet	玉镯
-src/items.lua:4321		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	有3/4概率挡下instant wipe。\n还剩${dynamic}次。
-src/items.lua:4344		Shattered!	碎裂！
-src/items.lua:4359		Four Cell	四叶细胞
-src/items.lua:4362		If you would bust, each unrolled 4 gives a 20% chance to cancel it	将要Bust时，每有一个未被重投的4获得20%抵消Bust的机会
-src/items.lua:4389		Candle	蜡烛
-src/items.lua:4390		1 in 2 chance to turn an instant wipe into a single Bust	有二分之一机会将instant wipe转化成单个Bust
-src/items.lua:4401		oof	哎呦
-src/items.lua:4413		Reduced!	已减免！
-src/items.lua:4425		Anis Star	八角
-src/items.lua:4428		Bust Limit +1	Bust上限+1
-src/items.lua:4502		Soft Wipes	软wipe
-src/items.lua:4505		Wiping doesn't clear dice or score	Wipe时将保留骰子与计分状态
-src/items.lua:4524		Taro Jelly	芋头果冻
-src/items.lua:4527		Scoring 5s flips them to 6s	5被计分时将翻至6
-src/items.lua:4541		Osmanthus Jelly	桂花果冻
-src/items.lua:4544		Scoring 1s flips them to 3s	1被计分时将翻至3
-src/items.lua:4560		Sludge Jelly	废水果冻
-src/items.lua:4563		2s always reroll into 3s	2被重新投掷时将翻至3
-src/items.lua:4588		Bubblegum Jelly	泡泡果冻
-src/items.lua:4591		3s always reroll into 5s	3被重新投掷时将翻至5
-src/items.lua:4616		Flip Flop	翻来覆去
-src/items.lua:4620		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	奇数面被重新投掷时将翻至偶数面，反之亦然。\n不影响硬币。
-src/items.lua:4648		Second Chance Jelly	第二次机会果冻
-src/items.lua:4652		1s can't reroll into 1s\nDoesn't affect coins.	1无法被重新投掷为1\n不影响硬币。
-src/items.lua:4680		Knucklebone	指关节骨
-src/items.lua:4683		+1 Bust Limit, -1 Turn Limit 	+1 Bust上限，-1回合上限
-src/items.lua:4706		Turn Plus Bust Minus	加回合减bust
-src/items.lua:4709		-1 Bust Limit, +1 Turn Limit 	-1 Bust上限，+1回合上限
-src/items.lua:4732		Loopongo	回环菇
-src/items.lua:4735		Straights can loop	任意顺子均可循环
-src/items.lua:4773		Lotus Loan	莲子债
-src/items.lua:4776		Free money?	天上掉馅饼？
-src/items.lua:4843 (+2 others)		Even Bad	偶数坏
-src/items.lua:4844		-50 Points per scored even die	每有一个被计分的偶数面值-50点数
-src/items.lua:4863 (+2 others)		Odd Bad	奇数坏
-src/items.lua:4864		-1 Mult per scored odd die	每有一个被计分的奇数面值-1乘数
-src/items.lua:4883		-150 Points per scored even die	每有一个被计分的偶数面值-150点数
-src/items.lua:4902		-3 Mult per scored odd die	每有一个被计分的奇数面值-3乘数
-src/items.lua:4921 (+1 others)		-200 Points per scored even die	每有一个被计分的偶数面值-200点数
-src/items.lua:4940 (+1 others)		-5 Mult per scored odd die	每有一个被计分的奇数面值-5乘数
-src/items.lua:4958		Points -100	点数-100
-src/items.lua:4959 (+1 others)		-100 Points	-100点数
-src/items.lua:4973		Points -150	点数-150
-src/items.lua:4974		-150 Points	-150点数
-src/items.lua:4987		Points -250	点数-250
-src/items.lua:4988		-250 Points	-250点数
-src/items.lua:5001		Mult -1	乘数-1
-src/items.lua:5002		-1 Mult	-1乘数
-src/items.lua:5015		Mult -2	乘数-2
-src/items.lua:5016		-2 Mult	-2乘数
-src/items.lua:5029		Mult -4	乘数-4
-src/items.lua:5030		-4 Mult	-4乘数
-src/items.lua:5043		Half Points	点数减半
-src/items.lua:5044		Halves the Points	将点数减半
-src/items.lua:5059		Half Mult	乘数减半
-src/items.lua:5060		Halves the Mult	将乘数减半
-src/items.lua:5075 (+1 others)		Bad Momentum	坏惯性
-src/items.lua:5076		Start each turn with -2 Momentum	每回合开始时获得-2惯性
-src/items.lua:5086		-2 Momentum	-2惯性
-src/items.lua:5092		-1 Momentum on score	
-src/items.lua:5102		-1 Momentum	-1惯性
-src/items.lua:5107		Sore Loser	输不起
-src/items.lua:5108		Bust resets Momentum	Bust时重置惯性
-src/items.lua:5124		Two Left Feet	两只左脚
-src/items.lua:5125		-100 Points for rolling exactly 2 dice	
-src/items.lua:5141		6s and 4s to 1s	6和4变为1
-src/items.lua:5142		6s and 4s always reroll into 1s	6和4重新投掷时将翻至1
-src/items.lua:5172		6s to 1s	6变为1
-src/items.lua:5173		6s always reroll into 1s	6重新投掷时将翻至1
-src/items.lua:5204		Minus Max Bust	减bust上限
-src/items.lua:5205		Bust Limit -1	Bust上限-1
-src/items.lua:5222		Turn Down Power Up	减回合加能力
-src/items.lua:5223		Turn Limit -1, Power Limit +2	回合上限-1，能力值上限+2
-src/items.lua:5248 (+1 others)		Cursed Score	诅咒分数
-src/items.lua:5254 (+1 others)		Feels bad for you	感觉蛮对不起你的
-src/items.lua:5255		Each time you score, 1 random die takes damage	每次计分时，随机一颗骰子受到伤害
-src/items.lua:5272 (+1 others)		cursed!	诅咒！
-src/items.lua:5284		Each time you bank, 5 random dice take damage	每次bank时，随机5颗骰子受到伤害
-src/items.lua:5311		Small Minded	心胸狭隘
-src/items.lua:5312		Combos above 4 dice give no score	大于4颗骰子的组合不计分
-src/items.lua:5350		Bad Threes	三坏
-src/items.lua:5351		-3 Mult per scored 3	每计分一个3时-3乘数
-src/items.lua:5368		Bad Fours	四坏
-src/items.lua:5369		-4 Mult per scored 4	每计分一个4时-4乘数
-src/items.lua:5386		Bad Sixes	六坏
-src/items.lua:5387		-6 Mult per scored 6	每计分一个6时-6乘数
-src/items.lua:5405		Pair Aversion	坏事成双
-src/items.lua:5406		Combos containing a Pair -3 Mult	包含对子的组合-3乘数
-src/items.lua:5426		Triple Trouble	三个臭皮匠
-src/items.lua:5427		Combos containing Three Of A Kind -4 Mult	包含三条的组合-3乘数
-src/items.lua:5451		No Four Kind	禁止四条
-src/items.lua:5452		Four Of A Kind gives no score	四条不得分
-src/items.lua:5477		Empty House	禁止满堂红
-src/items.lua:5478		Full House gives no score	满堂红不得分
-src/items.lua:5504		No Bonanza	禁止头彩
-src/items.lua:5505		Star Bonanza gives no score	星星头彩不得分
-src/items.lua:5531		Slippery 6s	滑六六的
-src/items.lua:5532		Auto-reroll dice that show a 6	投出6的骰子自动重新投掷
-src/items.lua:5550		Stupid Dice	笨骰子
-src/items.lua:5551		Dice randomly reroll on their own.	骰子会自行随机重新投掷。
-src/items.lua:5641		Slippery Threes	三溜溜的
-src/items.lua:5642		Auto-reroll dice that show a 3, score 33 Points for each	投出3的骰子自动重新投掷，每次+33点数
-src/items.lua:5663 (+4 others)		Bad Tooth	坏齿
-src/items.lua:5664		-3 Mult	-3乘数
-src/items.lua:5692		Dice Limit -1	骰子上限-1
-src/items.lua:5753 (+12 others)		Dues	应缴债务
-src/items.lua:5754		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	重新投出所有骰子和硬币。\n每次投出骰子有5%几率触发。
-src/items.lua:5775		Rerolled!	重新投掷！
-src/items.lua:5781		Rerolls a single random coin.\n5% chance to activate on dice rolls.	重新抛出任意单枚硬币。\n每次投出骰子有5%几率触发。
-src/items.lua:5803		Coin rerolled!	抛出硬币！
-src/items.lua:5809		All dice roll 1s.\n5% chance to activate on dice rolls.	所有骰子投出1。\n每次投出骰子有5%几率触发。
-src/items.lua:5836		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	使所有骰子平分4点伤害。\n每次投出骰子有5%几率触发。
-src/items.lua:5853 (+1 others)		No dice!	没有骰子！
-src/items.lua:5862		Cursed!	诅咒！
-src/items.lua:5869		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	使所有骰子受到1点伤害。\n每次投出骰子有5%几率触发。
-src/items.lua:5893		Damaged!	受伤！
-src/items.lua:5899		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	使所选中的骰子受到2点伤害。\n每次投出骰子有5%几率触发。
-src/items.lua:5921 (+4 others)		Select 1 die	选择一颗骰子
-src/items.lua:5931		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	为选中的骰子增加1个Bust面。\n每次投出骰子有5%几率触发。
-src/items.lua:5964 (+2 others)		No free side	没有空余面
-src/items.lua:5975		Destroy the selected die.\n5% chance to activate on dice rolls.	毁灭所选中的骰子。\n每次投出骰子有5%几率触发。
-src/items.lua:6007		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	为选中的骰子增加1个开裂面。\n每次投出骰子有5%几率触发。
-src/items.lua:6051		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	为选中的骰子增加1个厄运面。\n每次投出骰子有5%几率触发。
-src/items.lua:6095		+1 Bust.\n5% chance to activate on dice rolls.	+1 Bust.\n每次投出骰子有5%几率触发。
-src/items.lua:6111		+1 Bust	+1 Bust
-src/items.lua:6122		+3 Bust.\n5% chance to activate on dice rolls.	+3 Bust.\n每次投出骰子有5%几率触发。
-src/items.lua:6138		+3 Bust	+3 Bust
-src/items.lua:6149		-1 Turn.\n5% chance to activate on dice rolls.	-1回合。\n每次投出骰子有5%几率触发。
-src/items.lua:6166		-1 Turn	-1回合
-src/items.lua:6179		Fish Bucket	鱼桶
-src/items.lua:6189		No fish power!	没有鱼力！
-src/items.lua:6199		+15 Fish!	+15条鱼！
-src/items.lua:6204		Fish Offering	上供
-src/items.lua:6205		-10 §, -5% difficulty	-10 §, -5% 难度
-src/items.lua:6214		Need 10 fish!	需要10条鱼！
-src/items.lua:6221		-5% difficulty!	-5%难度！
-src/items.lua:6226		Option Call	看涨期权
-src/items.lua:6236		Need 20 fish!	需要20条鱼！
-src/items.lua:6252		Pump	炒作
-src/items.lua:6253		+10 § price at the next market	下一场鱼市+10 § 价格
-src/items.lua:6263		Price pumped!	已炒作！
-src/items.lua:6268		Dump	砸盘
-src/items.lua:6269		-10 § price at the next market	下一场鱼市-10 § 价格
-src/items.lua:6279		Price dumped!	已砸盘！
-src/items.lua:6286		Roe	鱼籽
-src/items.lua:6287		+3 § at the start of each level	每关开始时+3 §
-src/items.lua:6308		Whale Oil	鲸鱼油
-src/items.lua:6309		+1 Points per § on score	计分时每有1 § ，+1点数
-src/items.lua:6323		Carp Aspic	水晶鲤鱼
-src/items.lua:6324		+1 Mult per 5 § spent this level	该关卡每消耗5 § ，+1点数
-src/items.lua:6332		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT}乘数，本关每消耗5 § ，+1
-src/items.lua:6355		Piranha	食人鱼
-src/items.lua:6356		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5乘数。\n回合开始时吃掉10 § 。\n如果你无法喂饱它，它会吃掉一颗骰子。
-src/items.lua:6377		Ate a die!	吃掉了骰子！
-src/items.lua:6379		Hungry!	好饿！
-src/items.lua:6389		Barnacle	藤壶
-src/items.lua:6390		+1 § per 10 § held at the start of each level	每关开始时每拥有10 § ，额外获得1 §
-src/items.lua:6413		Ball Gag	口球
-src/items.lua:6414		Dice pip becomes 1	蹭至1
-src/items.lua:6432		Peanut	花生
-src/items.lua:6433		Dice pip becomes 2	蹭至2
-src/items.lua:6451		Wood Sorrel	酢浆草
-src/items.lua:6452		Dice pip becomes 3	蹭至3
-src/items.lua:6470		Picture Frame	相框
-src/items.lua:6471		Dice pip becomes 4	蹭至4
-src/items.lua:6489		Paper Star	纸星星
-src/items.lua:6490		Dice pip becomes 5	蹭至5
-src/items.lua:6508		Honeycomb	蜂巢
-src/items.lua:6509		Dice pip becomes 6	蹭至6
-src/items.lua:6528		Scrambled Eggs	炒蛋
-src/items.lua:6529		Dice pip becomes ???	蹭至???
-src/items.lua:6556		Maths Test	数学考试
-src/items.lua:6559		Spawn 0-6 random numeracy foods	生成0-6个随机数理学食物
-src/items.lua:6589		Result: $grade / $total	得分：$grade / $total
-src/items.lua:6600		Clown Shoes	小丑鞋
-src/items.lua:6603		Nudge all dice either -1 or +3 pips	所有骰子蹭至-1至+3范围内的面值
-src/items.lua:6612 (+1 others)		roll dice first	先投出骰子
-src/items.lua:6630		Bamboozle	迷惑
-src/items.lua:6633		Nudge all dice individually between +0 and +2 pips.	所有骰子蹭至0至+2范围内的面值
+src/items.lua:1310		not rolled?	
+src/items.lua:1323		Bonus Puke	加点呕吐物
+src/items.lua:1343		Mult Puke	乘数呕吐物
+src/items.lua:1358		Mult Side Added	乘数面已增加
+src/items.lua:1363		Debust Puke	反bust呕吐物
+src/items.lua:1383		Pig Puke	猪呕吐物
+src/items.lua:1403		Power Puke	能力呕吐物
+src/items.lua:1424		Stuck Puke	卡住呕吐物
+src/items.lua:1425		Add 1 Stuck side	增加1个卡住面
+src/items.lua:1439		Stuck Side Added	卡住面已增加
+src/items.lua:1444		Money Puke	金钱呕吐物
+src/items.lua:1459		Golden Side Added	金色面已增加
+src/items.lua:1464		Skip Puke	跳过呕吐物
+src/items.lua:1484		Mirror Puke	镜面呕吐物
+src/items.lua:1485		Add 1 Mirror side	增加1个镜面
+src/items.lua:1499		Mirror Side Added	镜面已增加
+src/items.lua:1504		Cracked Puke	开裂呕吐物
+src/items.lua:1505		Add 1 Cracked side	增加1个开裂面
+src/items.lua:1519 (+2 others)		Cracked Side Added	开裂面已增加
+src/items.lua:1524		Hardy Puke	耐揍呕吐物
+src/items.lua:1525		Add 1 Hardy side	增加1个耐揍面
+src/items.lua:1539		Hardy Side Added	耐揍面已增加
+src/items.lua:1544		Doom Puke	厄运呕吐物
+src/items.lua:1545		Add 1 Doom side	增加1个厄运面
+src/items.lua:1559 (+2 others)		Doom Side Added	厄运面已增加
+src/items.lua:1564		Bust Puke	Bust呕吐物
+src/items.lua:1565		Add 1 Bust side	增加1个Bust面
+src/items.lua:1579 (+2 others)		Bust Side Added	Bust面已增加
+src/items.lua:1584		Finger	手指
+src/items.lua:1585		Puke a special effect out	吐出1个特殊效果
+src/items.lua:1609		Emetique (TM)	催吐剂
+src/items.lua:1610		Puke all special effects out	吐出所有特殊效果
+src/items.lua:1650		Pig Run	猪肚
+src/items.lua:1653		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	猪面计分时+${dynamic}点数，本回合每重新投掷一个猪面该数值+5。每回合重置。
+src/items.lua:1677		pig bonus +${amount}!	猪加成 +${amount}！
+src/items.lua:1682		Thurible	香炉
+src/items.lua:1685		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic}乘数，每当有骰子被毁灭时+1乘数
+src/items.lua:1699 (+1 others)		+1 mult	+1乘数
+src/items.lua:1712		Aging Baby	衰老宝宝
+src/items.lua:1715		+${dynamic} Points, loses 10 each time it activates	+${dynamic}点数，每次激活-10
+src/items.lua:1738		Growing Baby	成长中宝宝
+src/items.lua:1741		+${dynamic} Points, gains +1 for each die rolled	+${dynamic}点数，每投出一颗骰子+1
+src/items.lua:1757		+${amount} pts!	+${amount}点数！
+src/items.lua:1768		Bleeding Baby	流血宝宝
+src/items.lua:1771		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	Bust以获得+${dynamic}乘数，wipe时重置
+src/items.lua:1801		Grudge Baby	记仇宝宝
+src/items.lua:1804		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic}点数，每次bank时-1乘数
+src/items.lua:1820		-1 mult	-1乘数
+src/items.lua:1832		Glass Gecko	玻璃壁虎
+src/items.lua:1833		+10 Mult, destroyed on Bust	+10乘数，Bust时自爆
+src/items.lua:1850		Belly	肚皮
+src/items.lua:1853		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic}乘数，每吃一个零食+0.1乘数
+src/items.lua:1868		+0.1 mult	+0.1乘数
+src/items.lua:1886		Worm	蚯蚓
+src/items.lua:1889		+2 Mult	+2乘数
+src/items.lua:1900		Mahjong Tile	麻将砖
+src/items.lua:1903		+4 Mult	
+src/items.lua:1915		Clam	蛤蜊
+src/items.lua:1918		+50 Points	+50点数
+src/items.lua:1930		CD	CD
+src/items.lua:1933		+10 Mult, -2 Mult for each die scored	+10乘数，计分时每计一颗骰子-2乘数
+src/items.lua:1950		Papa	老爹
+src/items.lua:1953		+1 Mult per die scored	每计分一颗骰子+1乘数
+src/items.lua:1969		Powered Claw	强而有力的爪子
+src/items.lua:1972		+5 Mult, uses 1 Power	消耗1能力，+5乘数
+src/items.lua:1987		POY SIAN	八仙鼻通
+src/items.lua:1990		+40 Points for each unrolled 4	每有一个未被重新投掷的4，+40点数
+src/items.lua:2008		Hold The Ones	百里挑一
+src/items.lua:2011		+1 Mult for each unrolled 1	每有一个未被重新投掷的1，+1乘数
+src/items.lua:2032		Zero Bust Turbo	零Bust全速
+src/items.lua:2035		Banking with no Busts starts next turn with 10 Momentum	在没有Bust时Bank时，在下回合的开始获得10惯性
+src/items.lua:2050		10 momentum!	10惯性！
+src/items.lua:2057		Mushieltador	护盾菇
+src/items.lua:2060		Gain a Bust Shield when banking if your last combo was any Straight	回合开始时，若上一个计分的组合是任意顺子，则获得Bust护盾
+src/items.lua:2086		Survival Instinct	生存本能
+src/items.lua:2089		x2 Mult on 1 turn left	只剩1回合时x2乘数
+src/items.lua:2120		Mandarin Peel	橘皮
+src/items.lua:2123		+5 Mult for your first scored combo each turn	每回合第一次计分时+5乘数
+src/items.lua:2144		Octopus Ting	章鱼触手
+src/items.lua:2147		x3 Mult for your first scored combo each level	每关第一次计分时x3乘数
+src/items.lua:2172		Four Legged Star	四脚星
+src/items.lua:2175		+300 Points for a combo containing Four Of A Kind	包含四条的组合+300点数
+src/items.lua:2194		Minnesota Fats	肥菇
+src/items.lua:2197		+200 Points for any Straight	所有顺子均+200点数
+src/items.lua:2210		Bimber	宾堡
+src/items.lua:2213		+200 Points for a Full House	满堂红+200点数
+src/items.lua:2227		Kind Berry Three	三条树莓
+src/items.lua:2230		+200 Points for Three Of A Kind	三条+200点数
+src/items.lua:2244		Two Pair Cat	两对猫
+src/items.lua:2247		+200 Points for a combo containing Two Pair	包含两对的组合+200点数
+src/items.lua:2261		Just A Pair	好事成双
+src/items.lua:2264		+100 Points for a Pair	对子+100点数
+src/items.lua:2282		Fifteen Sum	凑十五
+src/items.lua:2285		x3 Mult if the scored dice sum to 15	如被计分的骰子面值总和为15则x3乘数
+src/items.lua:2305		Sumush	凑数菇
+src/items.lua:2308		x2 Mult if the scored dice sum to 10	如被计分的骰子面值总和为10则x2乘数
+src/items.lua:2327		Lil' Choy	小白菜
+src/items.lua:2330		x2 Mult when scoring 3 or fewer dice	当为小于等于三颗骰子计分时x2乘数
+src/items.lua:2348		Toad Hut	蘑菇屋
+src/items.lua:2351		x2 Mult for a combo containing Four Of A Kind	包含四条的组合x2乘数
+src/items.lua:2373		Pink Top	粉伞菌
+src/items.lua:2376		x2 Mult for any Straight	所有顺子均x2乘数
+src/items.lua:2391		Absinthe	苦艾酒
+src/items.lua:2394		x2 Mult for a Full House	满堂红x2乘数
+src/items.lua:2409		Three Legged Pirate	三腿海盗
+src/items.lua:2412		x2 Mult for Three Of A Kind	三条x2乘数
+src/items.lua:2428		Two Pair Fat Cat	两对胖猫
+src/items.lua:2431		x1.5 Mult for a combo containing Two Pair	包含两对的组合x1.5乘数
+src/items.lua:2447		Pair Mult Dog	对子乘数狗
+src/items.lua:2450		x1.5 Mult for Pair, Two Pair and Three Pair	对子，两对，和三对x1.5乘数
+src/items.lua:2467		Poppy	罂粟
+src/items.lua:2470		x2 Mult for a combo containing three 6s	如组合内有三个6，则x2乘数
+src/items.lua:2486		Sunnies	太阳镜
+src/items.lua:2489		+0.5x Mult for each scored 2	每一个被计分的2 +0.5x乘数
+src/items.lua:2507		Cactus	仙人球
+src/items.lua:2510		+0.5x Mult per scored die	每颗被计分的骰子+0.5x乘数
+src/items.lua:2528		Yolk	蛋黄
+src/items.lua:2531		Flipping a single coin +5 Mult	抛出单枚硬币时+5乘数
+src/items.lua:2547		Lucky Leaf	幸运叶片
+src/items.lua:2550		x2 Mult if a coin is scored	当硬币被计分时x2乘数
+src/items.lua:2567		Soy Fish	酱油鱼
+src/items.lua:2570		+1 Mult per scored coin	每枚被计分的硬币+1乘数
+src/items.lua:2581 (+1 others)		+${amount} mult	+${amount} mult
+src/items.lua:2588		Sardine	沙丁鱼
+src/items.lua:2591		+50 Points per scored coin	每枚被计分的硬币+50点数
+src/items.lua:2602		+${amount} pts	+${amount} pts
+src/items.lua:2611		Snake Hold	留住蛇
+src/items.lua:2614		Snake Eyes hold score	蛇眼计分时将被留住
+src/items.lua:2631		The Mask	面具
+src/items.lua:2634		Combos with 6s hold score	包含6的组合计分时将被留住
+src/items.lua:2652		Black Eye	黑眼
+src/items.lua:2655		Spawn a Black Eyed Pea on Bust	Bust时生成一颗黑眼豆
+src/items.lua:2663		Pea!	豆子！
+src/items.lua:2669		Pain Tolerance	耐痛性
+src/items.lua:2672		+1 Mult on Bust	Bust时+1乘数
+src/items.lua:2680		+1 Mult	+1乘数
+src/items.lua:2686		Masochist Rock	自虐摇滚
+src/items.lua:2689		x2 Mult on Bust	Bust时x2乘数
+src/items.lua:2698		x2 Mult	x2乘数
+src/items.lua:2704		Palosanto	秘鲁圣木
+src/items.lua:2707		If Mult is over 10: +5 Mult	当计分时乘数大于10：+5乘数
+src/items.lua:2720		Chestnut	栗子
+src/items.lua:2723		+50 Points when any item triggers	任意物品触发时+50点数
+src/items.lua:2736		Dolphin	海豚
+src/items.lua:2739		Spawns a random snack each level	每回合随机生成一个零食
+src/items.lua:2763 (+1 others)		Snack!	零食！
+src/items.lua:2769		Lemonade Stand	柠檬水摊子
+src/items.lua:2772		Spawns a citrus slice each turn	每回合生成一片酸味水果片
+src/items.lua:2789		Crowd Pleaser	取悦群众者
+src/items.lua:2792		+50 Points per trinket on board	盘上每有一个玩意儿+50点数
+src/items.lua:2809		Double Down	落井下石
+src/items.lua:2812		Flipping a single coin x2 Mult	抛出单枚硬币x2乘数
+src/items.lua:2837		Just An Anxious Guy	有些焦虑的路人
+src/items.lua:2840		+4 Mult for Four Of A Kind	四条+4乘数
+src/items.lua:2854		Double Three Blibber	三眼巨人
+src/items.lua:2857		+3 Mult for Three Of A Kind	三条+3乘数
+src/items.lua:2870		Two Pair Mult Cat	两对乘数猫
+src/items.lua:2873		+4 Mult for Two Pair	两对+4乘数
+src/items.lua:2886		Pair Cat	对子猫
+src/items.lua:2889		+2 Mult for Pair, Two Pair and Three Pair	对子，两对，和三对+2乘数
+src/items.lua:2906		Threes Gobber	三头猛兽
+src/items.lua:2909		+100 Points for a combo containing Three Of A Kind	包含三条的组合+100点数
+src/items.lua:2942		Gay Moth	弯的蛾子
+src/items.lua:2945		+60 Points for rerolling a 6	重新投掷6时+60点数
+src/items.lua:2964		Mini Goob	小东西
+src/items.lua:2967		+0.1 Mult per die rolled	每投出一颗骰子+0.1乘数
+src/items.lua:2982		Faster	更快
+src/items.lua:2985		+1 Momentum	+1惯性
+src/items.lua:2993 (+1 others)		+1 momentum	+1惯性
+src/items.lua:2998		Spite	反骨
+src/items.lua:3001		On Bust, gain +1 Momentum	Bust时+1惯性
+src/items.lua:3016		Shortbread Biscuit	奶油酥饼
+src/items.lua:3019		+100 Points for rolling a single die	
+src/items.lua:3077		Banksia	班克木
+src/items.lua:3080		Rerolling a Pair recharges Power	重新投掷对子时回复能力值
+src/items.lua:3092 (+4 others)		Power Recharged	回复能力值
+src/items.lua:3099		Lycheye	荔枝眼
+src/items.lua:3100		Two Pair recharges Power	两对计分时将回复能力值
+src/items.lua:3119		Bump Jug	Bump壶
+src/items.lua:3122		Scoring a Full House recharges Power	满堂红计分时将回复能力值
+src/items.lua:3139		Full Send	放手一搏
+src/items.lua:3142		Rolling 5 or more dice recharges Power	
+src/items.lua:3159		God Give Me Strength	求神赐我力量
+src/items.lua:3162		Rolling a single die recharges Power	
+src/items.lua:3183		High Roller	豪赌客
+src/items.lua:3186		+1 Mult for each 6 scored	每计分一个6时 +1乘数
+src/items.lua:3201		Low Ball	出低价
+src/items.lua:3204		x2 Mult if all scored dice are 3 or under	当所有计分的面值均小于等于3时x2乘数
+src/items.lua:3227		Even Now	无独有偶
+src/items.lua:3230		+50 Points per scored even die	每计分一个偶数面值+50点数
+src/items.lua:3247		Flesh Ring	肉环
+src/items.lua:3250		+1 Mult per scored odd die	每计分一个奇数面值+1乘数
+src/items.lua:3266		Goldfish	金鱼
+src/items.lua:3269		+2 Mult for each scored 5	每计分一个5时 +2乘数
+src/items.lua:3284		Antler	鹿角
+src/items.lua:3287		+2 Mult for each scored 2	每计分一个2时 +2乘数
+src/items.lua:3302		Evil Eye	邪眼
+src/items.lua:3305		+1 Mult for each scored 1	每计分一个1时 +1乘数
+src/items.lua:3320		Lil Buddy	小兄弟
+src/items.lua:3323		+60 Points for each scored 6	每计分一个6时 +60点数
+src/items.lua:3338		Eagle's Claw	鹰爪
+src/items.lua:3341		+100 Points for each scored 1	每计分一个1时 +100点数
+src/items.lua:3356		Fast Glasses	超速眼镜
+src/items.lua:3359		+100 Points for each scored 2	每计分一个2时 +100点数
+src/items.lua:3374		Shard	碎片
+src/items.lua:3377		+1 Mult for each scored 3	每计分一个3时 +1乘数
+src/items.lua:3392		Shrimp	虾
+src/items.lua:3395		+40 Points for each scored 4	每计分一个4时 +40点数
+src/items.lua:3433		Stuck Bonus	卡住加点
+src/items.lua:3436		Each Stuck side scored gives +100 Points	每计分一个卡住面 +100点数
+src/items.lua:3455		Bonus Bonus	加点加点
+src/items.lua:3458		Each Bonus side scored gives +100 Points	每计分一个加点面 +100点数
+src/items.lua:3477		Power Bonus	能力加点
+src/items.lua:3480		Each Power side scored gives +100 Points	每计分一个能力面 +100点数
+src/items.lua:3523		Stuck Mult	卡住乘数
+src/items.lua:3526		Each Stuck side scored gives +4 Mult	每计分一个卡住面 +4乘数
+src/items.lua:3545		Bonus Mult	加点乘数
+src/items.lua:3548		Each Bonus side scored gives +3 Mult	每计分一个加点面 +3乘数
+src/items.lua:3566		Power Mult	能力乘数
+src/items.lua:3569		Each Power side scored gives +2 Mult	每计分一个能力面 +2乘数
+src/items.lua:3606		Rowan	花楸
+src/items.lua:3609		+5 Mult if the combo contains at least three 1s	包含至少3个1的组合+5乘数
+src/items.lua:3733		House Stamp	满堂红邮票
+src/items.lua:3736		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	重新投掷三条会将满堂红永久升级。随激活次数衰减。
+src/items.lua:3751 (+1 others)		Faded	已衰退
+src/items.lua:3765		Full House Upgraded	满堂红升级
+src/items.lua:3773		Stamp	邮票
+src/items.lua:3776		Rerolling a combo upgrades it permanently. Fades with use.	重新投掷任一组合会将其永久升级。随激活次数衰减。
+src/items.lua:3780		On Roll	已投掷
+src/items.lua:3808		${combo} Upgraded	${combo}升级
+src/items.lua:3821		Gouda	豪达奶酪
+src/items.lua:3824		Rerolling a Three Of A Kind gives 2¥	重新投掷三条时+2¥
+src/items.lua:3846		Pearl	珍珠
+src/items.lua:3849		+1¥ for every two scored 1s	每计分两个1时 +1¥
+src/items.lua:3872		Queen's Jug	皇后罐
+src/items.lua:3875		+1¥ for a Full House	满堂红计分时+1¥
+src/items.lua:3892		Star Biscuit	星星饼干
+src/items.lua:3895		Rolling 2+ dice while at 1 Bust gives 2¥	在只剩1 Bust时投出2+颗骰子将+2¥
+src/items.lua:3920		Overtime Star	加时饼干
+src/items.lua:3923		Gain a Bust Shield for scoring Star Bonanza	星星头彩计分时将获得Bust护盾
+src/items.lua:3936		Already shielded	已拥有护盾！
+src/items.lua:3943		Trotter	猪手
+src/items.lua:3946		Pig Points x2	猪点数x2
+src/items.lua:3961		Piglet	猪仔
+src/items.lua:3964		+3 Mult for rerolling 3 or more Pig sides	重新投掷3+个猪面时+3乘数
+src/items.lua:3983		Chew Toy	咀嚼玩具
+src/items.lua:3986		1 in 6 chance to spawn a coin when rerolling a Pig side	重新投掷猪面时有1/6概率生成一枚硬币
+src/items.lua:4041		Paw	爪子
+src/items.lua:4044		Rolling a single die adds +2 Mult	重新投出单颗骰子时+2乘数
+src/items.lua:4057		Incel	Incel
+src/items.lua:4060		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	重新投掷包含对子的任意组合时+100点数，+1乘数
+src/items.lua:4090		Scoring a Full House spawns a ghost die	满堂红计分时生成一颗幽灵骰子
+src/items.lua:4104 (+5 others)		Ghost!	幽灵！
+src/items.lua:4110		Ghostanza	幽灵兰
+src/items.lua:4113		Scoring a Star Bonanza spawns 4 ghost dice	星星头彩计分时生成4颗幽灵骰子
+src/items.lua:4133		Ghost Biscuit	幽灵饼干
+src/items.lua:4136		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	投出单颗骰子时 - 若投出面值为5或6，生成一颗幽灵骰子
+src/items.lua:4156		Coin Biscuit	硬币饼干
+src/items.lua:4159		Roll exactly 1 die - if it's a 2, +1¥	投出单颗骰子时 - 若投出面值为2，+1¥
+src/items.lua:4180		Mult Biscuit	乘数饼干
+src/items.lua:4183		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	投出单颗骰子时 - 若投出面值为3或4，+1乘数
+src/items.lua:4201		Flask Of Ghost	幽灵试剂
+src/items.lua:4204		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	重新投掷包含三条的任意组合时生成两颗幽灵骰子
+src/items.lua:4226		Bone	骨头
+src/items.lua:4229		Combos containing a ghost die score +100 Points	包含幽灵骰子的任意组合+100点数
+src/items.lua:4247		Razor	刀片
+src/items.lua:4250		1 in 3 chance to spawn a ghost die on Bust	Bust时有1/3机会生成一颗幽灵骰子
+src/items.lua:4273		Scared Straight	顺子菇
+src/items.lua:4276		Scoring a Straight spawns a ghost die	顺子计分时生成一颗幽灵骰子
+src/items.lua:4299		Cell	细胞
+src/items.lua:4302		Start each turn with a Bust Shield	每回合开始时获得一个Bust护盾
+src/items.lua:4313		shield!	护盾！
+src/items.lua:4322		Jade Bracelet	玉镯
+src/items.lua:4325		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	有3/4概率挡下instant wipe。\n还剩${dynamic}次。
+src/items.lua:4348		Shattered!	碎裂！
+src/items.lua:4363		Four Cell	四叶细胞
+src/items.lua:4366		If you would bust, each unrolled 4 gives a 20% chance to cancel it	将要Bust时，每有一个未被重投的4获得20%抵消Bust的机会
+src/items.lua:4393		Candle	蜡烛
+src/items.lua:4394		1 in 2 chance to turn an instant wipe into a single Bust	有二分之一机会将instant wipe转化成单个Bust
+src/items.lua:4405		oof	哎呦
+src/items.lua:4417		Reduced!	已减免！
+src/items.lua:4429		Anis Star	八角
+src/items.lua:4432		Bust Limit +1	Bust上限+1
+src/items.lua:4506		Soft Wipes	软wipe
+src/items.lua:4509		Wiping doesn't clear dice or score	Wipe时将保留骰子与计分状态
+src/items.lua:4528		Taro Jelly	芋头果冻
+src/items.lua:4531		Scoring 5s flips them to 6s	5被计分时将翻至6
+src/items.lua:4545		Osmanthus Jelly	桂花果冻
+src/items.lua:4548		Scoring 1s flips them to 3s	1被计分时将翻至3
+src/items.lua:4564		Sludge Jelly	废水果冻
+src/items.lua:4567		2s always reroll into 3s	2被重新投掷时将翻至3
+src/items.lua:4592		Bubblegum Jelly	泡泡果冻
+src/items.lua:4595		3s always reroll into 5s	3被重新投掷时将翻至5
+src/items.lua:4620		Flip Flop	翻来覆去
+src/items.lua:4624		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	奇数面被重新投掷时将翻至偶数面，反之亦然。\n不影响硬币。
+src/items.lua:4652		Second Chance Jelly	第二次机会果冻
+src/items.lua:4656		1s can't reroll into 1s\nDoesn't affect coins.	1无法被重新投掷为1\n不影响硬币。
+src/items.lua:4684		Knucklebone	指关节骨
+src/items.lua:4687		+1 Bust Limit, -1 Turn Limit 	+1 Bust上限，-1回合上限
+src/items.lua:4710		Turn Plus Bust Minus	加回合减bust
+src/items.lua:4713		-1 Bust Limit, +1 Turn Limit 	-1 Bust上限，+1回合上限
+src/items.lua:4736		Loopongo	回环菇
+src/items.lua:4739		Straights can loop	任意顺子均可循环
+src/items.lua:4777		Lotus Loan	莲子债
+src/items.lua:4780		Free money?	天上掉馅饼？
+src/items.lua:4847 (+2 others)		Even Bad	偶数坏
+src/items.lua:4848		-50 Points per scored even die	每有一个被计分的偶数面值-50点数
+src/items.lua:4867 (+2 others)		Odd Bad	奇数坏
+src/items.lua:4868		-1 Mult per scored odd die	每有一个被计分的奇数面值-1乘数
+src/items.lua:4887		-150 Points per scored even die	每有一个被计分的偶数面值-150点数
+src/items.lua:4906		-3 Mult per scored odd die	每有一个被计分的奇数面值-3乘数
+src/items.lua:4925 (+1 others)		-200 Points per scored even die	每有一个被计分的偶数面值-200点数
+src/items.lua:4944 (+1 others)		-5 Mult per scored odd die	每有一个被计分的奇数面值-5乘数
+src/items.lua:4962		Points -100	点数-100
+src/items.lua:4963 (+1 others)		-100 Points	-100点数
+src/items.lua:4977		Points -150	点数-150
+src/items.lua:4978		-150 Points	-150点数
+src/items.lua:4991		Points -250	点数-250
+src/items.lua:4992		-250 Points	-250点数
+src/items.lua:5005		Mult -1	乘数-1
+src/items.lua:5006		-1 Mult	-1乘数
+src/items.lua:5019		Mult -2	乘数-2
+src/items.lua:5020		-2 Mult	-2乘数
+src/items.lua:5033		Mult -4	乘数-4
+src/items.lua:5034		-4 Mult	-4乘数
+src/items.lua:5047		Half Points	点数减半
+src/items.lua:5048		Halves the Points	将点数减半
+src/items.lua:5063		Half Mult	乘数减半
+src/items.lua:5064		Halves the Mult	将乘数减半
+src/items.lua:5079 (+1 others)		Bad Momentum	坏惯性
+src/items.lua:5080		Start each turn with -2 Momentum	每回合开始时获得-2惯性
+src/items.lua:5090		-2 Momentum	-2惯性
+src/items.lua:5096		-1 Momentum on score	
+src/items.lua:5106		-1 Momentum	-1惯性
+src/items.lua:5111		Sore Loser	输不起
+src/items.lua:5112		Bust resets Momentum	Bust时重置惯性
+src/items.lua:5128		Two Left Feet	两只左脚
+src/items.lua:5129		-100 Points for rolling exactly 2 dice	
+src/items.lua:5145		6s and 4s to 1s	6和4变为1
+src/items.lua:5146		6s and 4s always reroll into 1s	6和4重新投掷时将翻至1
+src/items.lua:5176		6s to 1s	6变为1
+src/items.lua:5177		6s always reroll into 1s	6重新投掷时将翻至1
+src/items.lua:5208		Minus Max Bust	减bust上限
+src/items.lua:5209		Bust Limit -1	Bust上限-1
+src/items.lua:5226		Turn Down Power Up	减回合加能力
+src/items.lua:5227		Turn Limit -1, Power Limit +2	回合上限-1，能力值上限+2
+src/items.lua:5252 (+1 others)		Cursed Score	诅咒分数
+src/items.lua:5258 (+1 others)		Feels bad for you	感觉蛮对不起你的
+src/items.lua:5259		Each time you score, 1 random die takes damage	每次计分时，随机一颗骰子受到伤害
+src/items.lua:5276 (+1 others)		cursed!	诅咒！
+src/items.lua:5288		Each time you bank, 5 random dice take damage	每次bank时，随机5颗骰子受到伤害
+src/items.lua:5315		Small Minded	心胸狭隘
+src/items.lua:5316		Combos above 4 dice give no score	大于4颗骰子的组合不计分
+src/items.lua:5354		Bad Threes	三坏
+src/items.lua:5355		-3 Mult per scored 3	每计分一个3时-3乘数
+src/items.lua:5372		Bad Fours	四坏
+src/items.lua:5373		-4 Mult per scored 4	每计分一个4时-4乘数
+src/items.lua:5390		Bad Sixes	六坏
+src/items.lua:5391		-6 Mult per scored 6	每计分一个6时-6乘数
+src/items.lua:5409		Pair Aversion	坏事成双
+src/items.lua:5410		Combos containing a Pair -3 Mult	包含对子的组合-3乘数
+src/items.lua:5430		Triple Trouble	三个臭皮匠
+src/items.lua:5431		Combos containing Three Of A Kind -4 Mult	包含三条的组合-3乘数
+src/items.lua:5455		No Four Kind	禁止四条
+src/items.lua:5456		Four Of A Kind gives no score	四条不得分
+src/items.lua:5481		Empty House	禁止满堂红
+src/items.lua:5482		Full House gives no score	满堂红不得分
+src/items.lua:5508		No Bonanza	禁止头彩
+src/items.lua:5509		Star Bonanza gives no score	星星头彩不得分
+src/items.lua:5535		Slippery 6s	滑六六的
+src/items.lua:5536		Auto-reroll dice that show a 6	投出6的骰子自动重新投掷
+src/items.lua:5554		Stupid Dice	笨骰子
+src/items.lua:5555		Dice randomly reroll on their own.	骰子会自行随机重新投掷。
+src/items.lua:5645		Slippery Threes	三溜溜的
+src/items.lua:5646		Auto-reroll dice that show a 3, score 33 Points for each	投出3的骰子自动重新投掷，每次+33点数
+src/items.lua:5667 (+4 others)		Bad Tooth	坏齿
+src/items.lua:5668		-3 Mult	-3乘数
+src/items.lua:5696		Dice Limit -1	骰子上限-1
+src/items.lua:5757 (+12 others)		Dues	应缴债务
+src/items.lua:5758		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	重新投出所有骰子和硬币。\n每次投出骰子有5%几率触发。
+src/items.lua:5779		Rerolled!	重新投掷！
+src/items.lua:5785		Rerolls a single random coin.\n5% chance to activate on dice rolls.	重新抛出任意单枚硬币。\n每次投出骰子有5%几率触发。
+src/items.lua:5807		Coin rerolled!	抛出硬币！
+src/items.lua:5813		All dice roll 1s.\n5% chance to activate on dice rolls.	所有骰子投出1。\n每次投出骰子有5%几率触发。
+src/items.lua:5840		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	使所有骰子平分4点伤害。\n每次投出骰子有5%几率触发。
+src/items.lua:5857 (+1 others)		No dice!	没有骰子！
+src/items.lua:5866		Cursed!	诅咒！
+src/items.lua:5873		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	使所有骰子受到1点伤害。\n每次投出骰子有5%几率触发。
+src/items.lua:5897		Damaged!	受伤！
+src/items.lua:5903		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	使所选中的骰子受到2点伤害。\n每次投出骰子有5%几率触发。
+src/items.lua:5925 (+4 others)		Select 1 die	选择一颗骰子
+src/items.lua:5935		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	为选中的骰子增加1个Bust面。\n每次投出骰子有5%几率触发。
+src/items.lua:5968 (+2 others)		No free side	没有空余面
+src/items.lua:5979		Destroy the selected die.\n5% chance to activate on dice rolls.	毁灭所选中的骰子。\n每次投出骰子有5%几率触发。
+src/items.lua:6011		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	为选中的骰子增加1个开裂面。\n每次投出骰子有5%几率触发。
+src/items.lua:6055		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	为选中的骰子增加1个厄运面。\n每次投出骰子有5%几率触发。
+src/items.lua:6099		+1 Bust.\n5% chance to activate on dice rolls.	+1 Bust.\n每次投出骰子有5%几率触发。
+src/items.lua:6115		+1 Bust	+1 Bust
+src/items.lua:6126		+3 Bust.\n5% chance to activate on dice rolls.	+3 Bust.\n每次投出骰子有5%几率触发。
+src/items.lua:6142		+3 Bust	+3 Bust
+src/items.lua:6153		-1 Turn.\n5% chance to activate on dice rolls.	-1回合。\n每次投出骰子有5%几率触发。
+src/items.lua:6170		-1 Turn	-1回合
+src/items.lua:6183		Fish Bucket	鱼桶
+src/items.lua:6193		No fish power!	没有鱼力！
+src/items.lua:6203		+15 Fish!	+15条鱼！
+src/items.lua:6208		Fish Offering	上供
+src/items.lua:6209		-10 §, -5% difficulty	-10 §, -5% 难度
+src/items.lua:6218		Need 10 fish!	需要10条鱼！
+src/items.lua:6225		-5% difficulty!	-5%难度！
+src/items.lua:6230		Option Call	看涨期权
+src/items.lua:6240		Need 20 fish!	需要20条鱼！
+src/items.lua:6256		Pump	炒作
+src/items.lua:6257		+10 § price at the next market	下一场鱼市+10 § 价格
+src/items.lua:6267		Price pumped!	已炒作！
+src/items.lua:6272		Dump	砸盘
+src/items.lua:6273		-10 § price at the next market	下一场鱼市-10 § 价格
+src/items.lua:6283		Price dumped!	已砸盘！
+src/items.lua:6290		Roe	鱼籽
+src/items.lua:6291		+3 § at the start of each level	每关开始时+3 §
+src/items.lua:6312		Whale Oil	鲸鱼油
+src/items.lua:6313		+1 Points per § on score	计分时每有1 § ，+1点数
+src/items.lua:6327		Carp Aspic	水晶鲤鱼
+src/items.lua:6328		+1 Mult per 5 § spent this level	该关卡每消耗5 § ，+1点数
+src/items.lua:6336		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT}乘数，本关每消耗5 § ，+1
+src/items.lua:6359		Piranha	食人鱼
+src/items.lua:6360		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5乘数。\n回合开始时吃掉10 § 。\n如果你无法喂饱它，它会吃掉一颗骰子。
+src/items.lua:6381		Ate a die!	吃掉了骰子！
+src/items.lua:6383		Hungry!	好饿！
+src/items.lua:6393		Barnacle	藤壶
+src/items.lua:6394		+1 § per 10 § held at the start of each level	每关开始时每拥有10 § ，额外获得1 §
+src/items.lua:6417		Ball Gag	口球
+src/items.lua:6418		Dice pip becomes 1	蹭至1
+src/items.lua:6436		Peanut	花生
+src/items.lua:6437		Dice pip becomes 2	蹭至2
+src/items.lua:6455		Wood Sorrel	酢浆草
+src/items.lua:6456		Dice pip becomes 3	蹭至3
+src/items.lua:6474		Picture Frame	相框
+src/items.lua:6475		Dice pip becomes 4	蹭至4
+src/items.lua:6493		Paper Star	纸星星
+src/items.lua:6494		Dice pip becomes 5	蹭至5
+src/items.lua:6512		Honeycomb	蜂巢
+src/items.lua:6513		Dice pip becomes 6	蹭至6
+src/items.lua:6532		Scrambled Eggs	炒蛋
+src/items.lua:6533		Dice pip becomes ???	蹭至???
+src/items.lua:6560		Maths Test	数学考试
+src/items.lua:6563		Spawn 0-6 random numeracy foods	生成0-6个随机数理学食物
+src/items.lua:6593		Result: $grade / $total	得分：$grade / $total
+src/items.lua:6604		Clown Shoes	小丑鞋
+src/items.lua:6607		Nudge all dice either -1 or +3 pips	所有骰子蹭至-1至+3范围内的面值
+src/items.lua:6616 (+1 others)		roll dice first	先投出骰子
+src/items.lua:6634		Bamboozle	迷惑
+src/items.lua:6637		Nudge all dice individually between +0 and +2 pips.	所有骰子蹭至0至+2范围内的面值
 src/keybinds.lua:3 (+2 others)		Roll	投掷
 src/keybinds.lua:4 (+2 others)		Score	计分
 src/keybinds.lua:5 (+1 others)		BANK	BANK
@@ -1412,20 +1413,20 @@ src/states/outside.lua:19		this was a game about waking up	这是一个关于醒
 src/states/scoreboard.lua:40		Steam Offline!	
 src/states/scoreboard.lua:46		Scoreboards need to be connected to Steam to function! Restarting the game through steam while online should fix this <3\n\n(Press any key to go back)	
 src/states/scoreboard.lua:73		Loading Scores...	分数加载中。。
-src/states/scoreboard.lua:150		# player	# player
-src/states/scoreboard.lua:167		lemme try	我来试试
-src/states/scoreboard.lua:236		Your Luck	你的运气
-src/states/scoreboard.lua:241		luckier than ${percent}%	超过了%${percent}的玩家
-src/states/scoreboard.lua:249		need more rolls	需要投出更多骰子
-src/states/scoreboard.lua:257		rolls	投掷次数
-src/states/scoreboard.lua:261		busts	bust次数
-src/states/scoreboard.lua:265		your bust rate	你的bust率
-src/states/scoreboard.lua:269		expected	期望值
-src/states/scoreboard.lua:273		player average	玩家平均值
-src/states/scoreboard.lua:278		Guts Completion	内脏完成度
-src/states/scoreboard.lua:288		runs played	游玩次数
-src/states/scoreboard.lua:292		runs won	通关次数
-src/states/scoreboard.lua:296		achievements	成就
+src/states/scoreboard.lua:151		# player	# player
+src/states/scoreboard.lua:168		lemme try	我来试试
+src/states/scoreboard.lua:237		Your Luck	你的运气
+src/states/scoreboard.lua:242		luckier than ${percent}%	超过了%${percent}的玩家
+src/states/scoreboard.lua:250		need more rolls	需要投出更多骰子
+src/states/scoreboard.lua:258		rolls	投掷次数
+src/states/scoreboard.lua:262		busts	bust次数
+src/states/scoreboard.lua:266		your bust rate	你的bust率
+src/states/scoreboard.lua:270		expected	期望值
+src/states/scoreboard.lua:274		player average	玩家平均值
+src/states/scoreboard.lua:279		Guts Completion	内脏完成度
+src/states/scoreboard.lua:289		runs played	游玩次数
+src/states/scoreboard.lua:293		runs won	通关次数
+src/states/scoreboard.lua:297		achievements	成就
 src/states/tax_audit.lua:43		--  TAX AUDIT  --	— 查水表了 —
 src/states/tax_audit.lua:79		You haven't paid your debt.\nPay ${debt} § or bribe your way out.	你有段时间没还债了。\n要么还${debt} § ，要么给点封口费。
 src/states/tax_audit.lua:102		Pay ${debt} §	还钱 ${debt} §
@@ -1493,7 +1494,7 @@ src/sync_scoreboards.lua:115		The End Any%	终点 Any%
 src/sync_scoreboards.lua:120		runs	游玩次数
 src/sync_scoreboards.lua:144		luck	运气
 src/sync_scoreboards.lua:183		999. you	
-src/sync_scoreboards.lua:206 (+1 others)	dialogue	you	你
+src/sync_scoreboards.lua:215 (+1 others)	dialogue	you	你
 src/ui/character_body.lua:306 (+2 others)	ui	LOCKED	未解锁
 src/ui/combination_table.lua:34 (+1 others)	ui	flush	同花
 src/ui/combination_table.lua:51	ui	Combinations	组合
@@ -1506,22 +1507,22 @@ src/ui/game_setup_options.lua:28	ui	hard wager	困难下注
 src/ui/game_setup_options.lua:29	ui	increase difficulty by 3	难度增加3
 src/ui/help_screen.lua:18	ui	HELP ME!	帮帮我！
 src/ui/help_screen.lua:74	ui	INFO DUMP :)	腹泻式教程 :)
-src/ui/help_screen.lua:119	ui	BUST	BUST
-src/ui/help_screen.lua:120	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	每颗骰子都有一个红色的Bust面。\n投出Bust面将会克扣你的Bust条。\n\n当Bust条归零时，你将WIPE。\n所有未bank的分数都将消失，回合结束。
-src/ui/help_screen.lua:123	ui	ALL BUST - INSTANT WIPE	ALL BUST - INSTANT WIPE
-src/ui/help_screen.lua:124	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	麻烦的环节！\n\n当你单次投出的所有骰子都显示为Bust时，\n你将立刻INSTANT WIPE，无论Bust条时什么状态都是如此。\n\n例：3个骰子均投出了Bust
-src/ui/help_screen.lua:127	ui	BANKING	BANK
-src/ui/help_screen.lua:128	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	BANK时将收获分数并完全恢复Bust条。\n每次BANK都将结束该回合。
-src/ui/help_screen.lua:131	ui	TURN	回合
-src/ui/help_screen.lua:132	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	每关你都将获得一定回合。\n回合在BANK或WIPE时将结束。\n当不剩任何回合时，游戏结束。\n每回合BUST条和能力值都将重置。
-src/ui/help_screen.lua:137	ui	SCORING	计分
-src/ui/help_screen.lua:138	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	选中形成任一组合的骰子，就可以将其计分。\n点数 x 乘数 = 分数。\n更大的组合获得的分数将指数级上升。\n同一回合内计分多次将会增加惯性，获得额外点数和乘数。
-src/ui/help_screen.lua:141	ui	TRINKETS, SPELLS & SNACKS	玩意儿，咒语，和零食
-src/ui/help_screen.lua:142	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- 玩意儿均为被动，将会自动触发。\n- 咒语是需要主动使用的一次性物品。\n- 将零食拖拽至骰子上方喂给骰子，为其增加特殊效果。
-src/ui/help_screen.lua:145	ui	CHARACTER POWER	角色能力
-src/ui/help_screen.lua:146	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	每位角色都拥有独特的能力。可以使用它们改造骰子，规避风险，或者获得更好的组合。\n\n能力值每回合都会恢复，也可以使用特殊骰子面的效果或者其他物品恢复。
-src/ui/help_screen.lua:149	ui	BASIC TACTICS	基础技巧
-src/ui/help_screen.lua:150	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	单次投出的骰子越多，Bust的概率越大，但全Bust的概率会变小。\n\n重新投出单颗骰子可需要些胆量！可以优先选择重新投掷空骰子。一次性计分大组合比一直计分对子要好。
+src/ui/help_screen.lua:118	ui	BUST	BUST
+src/ui/help_screen.lua:119	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	每颗骰子都有一个红色的Bust面。\n投出Bust面将会克扣你的Bust条。\n\n当Bust条归零时，你将WIPE。\n所有未bank的分数都将消失，回合结束。
+src/ui/help_screen.lua:122	ui	ALL BUST - INSTANT WIPE	ALL BUST - INSTANT WIPE
+src/ui/help_screen.lua:123	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	麻烦的环节！\n\n当你单次投出的所有骰子都显示为Bust时，\n你将立刻INSTANT WIPE，无论Bust条时什么状态都是如此。\n\n例：3个骰子均投出了Bust
+src/ui/help_screen.lua:126	ui	BANKING	BANK
+src/ui/help_screen.lua:127	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	BANK时将收获分数并完全恢复Bust条。\n每次BANK都将结束该回合。
+src/ui/help_screen.lua:130	ui	TURN	回合
+src/ui/help_screen.lua:131	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	每关你都将获得一定回合。\n回合在BANK或WIPE时将结束。\n当不剩任何回合时，游戏结束。\n每回合BUST条和能力值都将重置。
+src/ui/help_screen.lua:136	ui	SCORING	计分
+src/ui/help_screen.lua:137	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	选中形成任一组合的骰子，就可以将其计分。\n点数 x 乘数 = 分数。\n更大的组合获得的分数将指数级上升。\n同一回合内计分多次将会增加惯性，获得额外点数和乘数。
+src/ui/help_screen.lua:140	ui	TRINKETS, SPELLS & SNACKS	玩意儿，咒语，和零食
+src/ui/help_screen.lua:141	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- 玩意儿均为被动，将会自动触发。\n- 咒语是需要主动使用的一次性物品。\n- 将零食拖拽至骰子上方喂给骰子，为其增加特殊效果。
+src/ui/help_screen.lua:144	ui	CHARACTER POWER	角色能力
+src/ui/help_screen.lua:145	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	每位角色都拥有独特的能力。可以使用它们改造骰子，规避风险，或者获得更好的组合。\n\n能力值每回合都会恢复，也可以使用特殊骰子面的效果或者其他物品恢复。
+src/ui/help_screen.lua:148	ui	BASIC TACTICS	基础技巧
+src/ui/help_screen.lua:149	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	单次投出的骰子越多，Bust的概率越大，但全Bust的概率会变小。\n\n重新投出单颗骰子可需要些胆量！可以优先选择重新投掷空骰子。一次性计分大组合比一直计分对子要好。
 src/ui/item_hover.lua:76 (+4 others)	ui	SPELL	咒语
 src/ui/level_map.lua:65	ui	LEVEL MAP	关卡地图
 src/ui/level_map.lua:165		Level ${level}	关卡 ${level}
