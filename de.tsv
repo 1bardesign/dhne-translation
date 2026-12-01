@@ -225,20 +225,20 @@ src/coloured_text.lua:31 (+5 others)		points	punkte
 src/coloured_text.lua:35 (+10 others)		mult	multi
 src/coloured_text.lua:39 (+9 others)		bonus	bonus
 src/coloured_text.lua:43 (+6 others)		debust	debust
-src/coloured_text.lua:46 (+18 others)		pig	schwein
+src/coloured_text.lua:46 (+18 others)		pig	schweine
 src/coloured_text.lua:49 (+12 others)	ui	power	power
-src/coloured_text.lua:52		golden	golden
+src/coloured_text.lua:52		golden	goldene
 src/coloured_text.lua:55		momentum	momentum
 src/coloured_text.lua:58 (+3 others)		coin	münze
 src/coloured_text.lua:61		coins	münzen
 src/coloured_text.lua:73		shield	schild
 src/coloured_text.lua:77 (+10 others)		skip	skip
 src/coloured_text.lua:80 (+3 others)		mirror	spiegel
-src/coloured_text.lua:83 (+24 others)		cracked	brüchig
-src/coloured_text.lua:86 (+3 others)		hardy	zäh
+src/coloured_text.lua:83 (+24 others)		cracked	brüchige
+src/coloured_text.lua:86 (+3 others)		hardy	zähe
 src/coloured_text.lua:89 (+6 others)		doom	unheil
 src/coloured_text.lua:92 (+1 others)		negative	negativ
-src/coloured_text.lua:95 (+13 others)		stuck	klebrig
+src/coloured_text.lua:95 (+13 others)		stuck	klebrige
 src/coloured_text.lua:98 (+2 others)		empty	leer
 src/display_loc.lua:3		Normal	Normal
 src/display_loc.lua:4		Pixel	Pixel
