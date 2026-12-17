@@ -351,26 +351,27 @@ src/entities/fish_spawner.lua:215		Cool Fish Available	Cooler Fisch Verfügbar
 src/entities/god_shop.lua:68		CHOOSE	WÄHLE
 src/entities/god_shop.lua:499		reroll %d ¤	neue ware %d ¤
 src/entities/item.lua:498		Tooth ${count}/${limit}	Zahn ${count}/${limit}
-src/entities/item.lua:513		a to use spells	a um zu zaubern
+src/entities/item.lua:513		circle to use spells	
+src/entities/item.lua:513		b to use spells	
 src/entities/item.lua:515		right click to use spells	rechtsklick um zu zaubern
 src/entities/item.lua:518		drag snacks over rolled dice	ziehe snacks auf geworfene würfel
-src/entities/power_ui.lua:114	ui	Use	Benutzen
-src/entities/power_ui.lua:141 (+1 others)		greed	Gier
-src/entities/power_ui.lua:149	ui	Power recharges each turn\nSelect a die with Left Click then press this button to use it	Power lädt sich jeden Zug wieder auf.\nWähl einen Würfel und drücke diesen Knopf um sie zu benutzen.
-src/entities/power_ui.lua:329 (+1 others)	ui	closed	geschlossen
+src/entities/power_ui.lua:115	ui	Use	Benutzen
+src/entities/power_ui.lua:153 (+1 others)		greed	Gier
+src/entities/power_ui.lua:161	ui	Power recharges each turn\nSelect a die with Left Click then press this button to use it	Power lädt sich jeden Zug wieder auf.\nWähl einen Würfel und drücke diesen Knopf um sie zu benutzen.
+src/entities/power_ui.lua:341 (+1 others)	ui	closed	geschlossen
 src/entities/shop.lua:82		TAB: ${total} ¥	DECKEL: ${total} ¥
 src/entities/shop.lua:107		Dice $count/$limit	Würfel $count/$limit
 src/entities/shop.lua:136		Trinkets $count/$limit	Glücksbr. $count/$limit
 src/entities/shop.lua:165		Actives $count/$limit	Vorräte $count/$limit
-src/entities/shop.lua:1317		cant sell eternal	ewiges ist nicht verkäuflich
-src/entities/shop.lua:1329		sell cursed	fluch verkaufen
-src/entities/shop.lua:1341		too many dice	zu viele würfel
-src/entities/shop.lua:1353		too many trinkets	zu viele glücksbringer
-src/entities/shop.lua:1367		too many actives	zu viele vorräte
-src/entities/shop.lua:1388		pay up	bezahlen
-src/entities/shop.lua:1388		take change	wechselgeld
-src/entities/shop.lua:1463		bye	bye
-src/entities/shop.lua:1521		Reroll - ${current_cost}¥	Neue Ware - ${current_cost}¥
+src/entities/shop.lua:1328		cant sell eternal	ewiges ist nicht verkäuflich
+src/entities/shop.lua:1340		sell cursed	fluch verkaufen
+src/entities/shop.lua:1352		too many dice	zu viele würfel
+src/entities/shop.lua:1364		too many trinkets	zu viele glücksbringer
+src/entities/shop.lua:1378		too many actives	zu viele vorräte
+src/entities/shop.lua:1399		pay up	bezahlen
+src/entities/shop.lua:1399		take change	wechselgeld
+src/entities/shop.lua:1481		bye	bye
+src/entities/shop.lua:1539		Reroll - ${current_cost}¥	Neue Ware - ${current_cost}¥
 src/entities/tape.lua:453		- web	- webseite
 src/entities/title_text.lua:3		DICE HAVE\nNO EYES	DICE HAVE\nNO EYES
 src/entities/title_text.lua:5		DICE HAVE\nNÕ EYES	DICE HAVE\nNÕ EYES
@@ -1055,28 +1056,28 @@ src/items.lua:6381		Ate a die!	Würfel gefressen!
 src/items.lua:6383		Hungry!	Hungrig!
 src/items.lua:6393		Barnacle	Seepocke
 src/items.lua:6394		+1 § per 10 § held at the start of each level	+1 § pro 10 § am Anfang jedes Levels
-src/items.lua:6417		Ball Gag	Ballknebel
-src/items.lua:6418		Dice pip becomes 1	Würfelauge wird 1
-src/items.lua:6436		Peanut	Erdnuss
-src/items.lua:6437		Dice pip becomes 2	Würfelauge wird 2
-src/items.lua:6455		Wood Sorrel	Sauerklee
-src/items.lua:6456		Dice pip becomes 3	Würfelauge wird 3
-src/items.lua:6474		Picture Frame	Bilderrahmen
-src/items.lua:6475		Dice pip becomes 4	Würfelauge wird 4
-src/items.lua:6493		Paper Star	Papierstern
-src/items.lua:6494		Dice pip becomes 5	Würfelauge wird 5
-src/items.lua:6512		Honeycomb	Bienenwabe
-src/items.lua:6513		Dice pip becomes 6	Würfelauge wird 6
-src/items.lua:6532		Scrambled Eggs	Rührei
-src/items.lua:6533		Dice pip becomes ???	Würfelauge wird ???
-src/items.lua:6560		Maths Test	Mathetest
-src/items.lua:6563		Spawn 0-6 random numeracy foods	Erzeugt 0-6 zufällige Rechnen-Snacks
-src/items.lua:6593		Result: $grade / $total	Ergebnis: $grade / $total
-src/items.lua:6604		Clown Shoes	Clown-Schuhe
-src/items.lua:6607		Nudge all dice either -1 or +3 pips	Kippt alle Würfel entweder -1 oder +3 Augen
-src/items.lua:6616 (+1 others)		roll dice first	keine geworfenen würfel
-src/items.lua:6634		Bamboozle	Austricksen
-src/items.lua:6637		Nudge all dice individually between +0 and +2 pips.	Kippt jeden Würfel einzeln von +0 bis +2 Augen
+src/items.lua:6427		Ball Gag	Ballknebel
+src/items.lua:6428		Dice pip becomes 1	Würfelauge wird 1
+src/items.lua:6446		Peanut	Erdnuss
+src/items.lua:6447		Dice pip becomes 2	Würfelauge wird 2
+src/items.lua:6465		Wood Sorrel	Sauerklee
+src/items.lua:6466		Dice pip becomes 3	Würfelauge wird 3
+src/items.lua:6484		Picture Frame	Bilderrahmen
+src/items.lua:6485		Dice pip becomes 4	Würfelauge wird 4
+src/items.lua:6503		Paper Star	Papierstern
+src/items.lua:6504		Dice pip becomes 5	Würfelauge wird 5
+src/items.lua:6522		Honeycomb	Bienenwabe
+src/items.lua:6523		Dice pip becomes 6	Würfelauge wird 6
+src/items.lua:6542		Scrambled Eggs	Rührei
+src/items.lua:6543		Dice pip becomes ???	Würfelauge wird ???
+src/items.lua:6570		Maths Test	Mathetest
+src/items.lua:6573		Spawn 0-6 random numeracy foods	Erzeugt 0-6 zufällige Rechnen-Snacks
+src/items.lua:6603		Result: $grade / $total	Ergebnis: $grade / $total
+src/items.lua:6614		Clown Shoes	Clown-Schuhe
+src/items.lua:6617		Nudge all dice either -1 or +3 pips	Kippt alle Würfel entweder -1 oder +3 Augen
+src/items.lua:6626 (+1 others)		roll dice first	keine geworfenen würfel
+src/items.lua:6644		Bamboozle	Austricksen
+src/items.lua:6647		Nudge all dice individually between +0 and +2 pips.	Kippt jeden Würfel einzeln von +0 bis +2 Augen
 src/keybinds.lua:3 (+2 others)		Roll	Würfeln
 src/keybinds.lua:4 (+2 others)		Score	Werten
 src/keybinds.lua:5 (+1 others)		BANK	BANK
@@ -1148,15 +1149,16 @@ src/special_conditions.lua:245		Three Pair	Drei Paare
 src/special_conditions.lua:256		Flush	Flush
 src/special_conditions.lua:273		Straight Flush	Straight Flush
 src/special_conditions.lua:315		Triple 7	777
-src/special_conditions.lua:329		JACKPOT	JACKPOT
-src/special_conditions.lua:330		gain a gold star	du bekommst einen goldenen stern
-src/special_conditions.lua:338		Triple 8	888
-src/special_conditions.lua:351		BLESSED 	GESEGNET
-src/special_conditions.lua:352		-1 bust	-1 BUST
-src/special_conditions.lua:360		Lucky 8	Glückszahl 8
-src/special_conditions.lua:371		Unlucky 13	Unglückszahl 13
-src/special_conditions.lua:382		Lucky 88	Glückszahl 88
-src/special_conditions.lua:383		How?	Wie?
+src/special_conditions.lua:342		JACKPOT	JACKPOT
+src/special_conditions.lua:343		gain a gold star	du bekommst einen goldenen stern
+src/special_conditions.lua:343		gain a star	
+src/special_conditions.lua:351		Triple 8	888
+src/special_conditions.lua:364		BLESSED 	GESEGNET
+src/special_conditions.lua:365		-1 bust	-1 BUST
+src/special_conditions.lua:373		Lucky 8	Glückszahl 8
+src/special_conditions.lua:384		Unlucky 13	Unglückszahl 13
+src/special_conditions.lua:395		Lucky 88	Glückszahl 88
+src/special_conditions.lua:396		How?	Wie?
 src/states/catalogue.lua:50 (+7 others)		< back	< zurück
 src/states/catalogue.lua:86 (+4 others)		dawn mode	dämmerung
 src/states/catalogue.lua:86 (+4 others)		night mode	mitternacht
@@ -1185,9 +1187,9 @@ src/states/customisation.lua:461		stretch	strecken
 src/states/customisation.lua:461		squash	stauchen
 src/states/customisation.lua:468		Dye	Färbung
 src/states/customisation.lua:469		recolour	umfärben
-src/states/ending.lua:252 (+6 others)		hit that shit?	zieh den scheiß?
-src/states/ending.lua:311 (+4 others)		play	spielen
-src/states/ending.lua:513 (+4 others)		done	fertig
+src/states/ending.lua:256 (+6 others)		hit that shit?	zieh den scheiß?
+src/states/ending.lua:315 (+4 others)		play	spielen
+src/states/ending.lua:523 (+4 others)		done	fertig
 src/states/ending_bet.lua:60 (+1 others)		--  Run Summary  --	-- Zusammenfassung --
 src/states/ending_bet.lua:74 (+1 others)		Level reached:	Level erreicht:
 src/states/ending_bet.lua:75 (+1 others)		Points scored:	Punkte gesammelt:
@@ -1247,84 +1249,84 @@ src/states/ending_finale.lua:300		I can't do it	Ich kann es nicht tun
 src/states/fish_market.lua:92		--  Fish Market  --	-- Fischmarkt --
 src/states/fish_market.lua:198		Sell Fish	Fisch Verkaufen
 src/states/fish_market.lua:227		Buy Fish	Fisch Kaufen
-src/states/fish_market.lua:276		Next!	Weiter!
-src/states/game.lua:158 (+1 others)		back	zurück
-src/states/game.lua:172		PAUSE II	PAUSE II
-src/states/game.lua:180 (+1 others)		Continue	Weiter
-src/states/game.lua:184 (+1 others)		Cannot Restart Wager Runs	Neustart unmöglich bei Wetten
-src/states/game.lua:187		Restart	Neustart
-src/states/game.lua:189		Restart the run from scratch\nand lose all gained stars?	Willst du den Run neu starten\nund alle gesammelten Sterne verlieren?
-src/states/game.lua:195 (+3 others)		Options	Optionen
-src/states/game.lua:203		Save and Quit	Speichern und Beenden
-src/states/game.lua:204		(Cant Save Right Now)	(Speichern gerade unmöglich)
-src/states/game.lua:209		No escape	Kein Ausweg
-src/states/game.lua:212		Skip Tutorial	Tutorial Überspringen
-src/states/game.lua:212		Abandon	Aufgeben
-src/states/game.lua:220		Quit to menu and lose all gained stars?	Willst du ins Hauptmenü zurückkehren\nund alle gesammelten Sterne verlieren?
-src/states/game.lua:225		No way out	Kein Ausweg
-src/states/game.lua:536		secure the points\nend the turn\nrecharge character power\nclear momentum	sichert die punkte\nbeendet den zug\nlädt charakter power auf\nsetzt momentum zurück
-src/states/game.lua:641		you must have some points to bank	du kannst ohne punkte nicht in die BANK einzahlen
-src/states/game.lua:743		momentum: ${amount}	momentum: ${amount}
-src/states/game.lua:748		adds extra ${momentum} points and mult	fügt ${momentum} extra punkte und multi hinzu
-src/states/game.lua:933		Losing all Busts ends the turn.\nBusts refill at the start of each Turn	Alle Busts zu verlieren\nbeendet deinen Zug.\nBusts werden am Anfang eines Zuges wieder aufgefüllt.
-src/states/game.lua:937		Blocks up to ${count} busts, disappears when damaged	Blockt bis zu ${count} Busts gleichzeitig, verschwindet danach
-src/states/game.lua:956		ALL BUST BLOCKED	ALLE BUSTS GEBLOCKT
-src/states/game.lua:972		SHIELD OVERLOADED	SCHILD ÜBERLADEN
-src/states/game.lua:973		${count} BUSTS BLOCKED	${count} BUSTS GEBLOCKT
-src/states/game.lua:973		${count} BUST BLOCKED	${count} BUST GEBLOCKT
-src/states/game.lua:1023		wager ${amount} ¤	${amount} ¤ gewettet
-src/states/game.lua:1026		${STARS} Stars Unbanked	${STARS} Sterne nicht gesichert
-src/states/game.lua:1028		bank stars after each nightmare level or win the run to secure them	zahle sterne in die nank nach einem albtraum-level oder gewinne den run um sie zu sichern
-src/states/game.lua:1109		praying...	betet...
-src/states/game.lua:1109		pray	beten
-src/states/game.lua:1187		Losing all Turns ends the game.\nTurns refill at the start of each level.	Alle Züge zu verlieren\nbeendet deinen Run.\nZüge werden am Anfang jedes Levels wieder aufgefüllt.
-src/states/game.lua:1463 (+1 others)		MERGED	VERSCHMOLZEN
-src/states/game.lua:1670		pause	pause
-src/states/game.lua:1961 (+2 others)		Level $level/$count $name	Level $level/$count $name
-src/states/game.lua:2013		NIGHTMARE LEVEL	ALBTRAUM-LEVEL
-src/states/game.lua:2135 (+1 others)		Rift	Riss
-src/states/game.lua:2321		this coin is an affront to life itself	diese münze ist eine beleidigung an das leben
-src/states/game.lua:2322		this die is an affront to life itself	dieser würfel ist eine beleidigung an das leben
-src/states/game.lua:2323		we shall not suffer such an unholy thing	wir werden solch unheiliger dinge nicht erliegen
-src/states/game.lua:2324		thou shalt not shy from risk	du sollst nicht vor risiko scheuen
-src/states/game.lua:2325		you thought you could get away with this?	dachtest du, du kommst damit davon?
-src/states/game.lua:2326		extremely naughty	extrem ungezogen
-src/states/game.lua:2329	dialogue	no downside not allowed	kein nachteil? nicht erlaubt
-src/states/game.lua:2347	dialogue	WHAT	WAS
-src/states/game.lua:2369		refilled	aufgefüllt
-src/states/game.lua:2396		LAST TURN	LETZTER ZUG
-src/states/game.lua:2515		- Out Of Dice -	- Keine Würfel Mehr -
-src/states/game.lua:2516		never	niemals
-src/states/game.lua:2518		Looks like you're cooked\n\nGive up?	Sieht so aus als ob du cooked bist\n\nAufgeben?
-src/states/game.lua:2668		INSTANT WIPE	INSTANT WIPE
-src/states/game.lua:2669		${rolled} OUT OF ${rolled} DICE ROLLED BUST	${rolled} VON ${rolled} WÜRFELN HABEN BUST GEWORFEN
-src/states/game.lua:2686		W I P E	W I P E
-src/states/game.lua:3118		SKIP ${pip}	SKIP ${pip}
-src/states/game.lua:3132		SKIP LOOPED	SKIP SCHLEIFE
-src/states/game.lua:3362		Level Complete	Level Geschafft
-src/states/game.lua:3403		Overshoot! +${amount} stars	Überschuss! +${amount} Sterne
-src/states/game.lua:3436		Level Coins	Level-Münzen
-src/states/game.lua:3447		Extra Turn Coins	Extra-Zug-Münzen
-src/states/game.lua:3459		Combine Coins	Münzen Kombiniert
-src/states/game.lua:3476		Wager bonus! +${amount} stars	Wettgewinn! +${amount} Sterne
-src/states/game.lua:3526		--  Level ${number} Complete!  --	--  Level ${number} Geschafft!  --
-src/states/game.lua:3542		Score:	Punktzahl:
-src/states/game.lua:3544		Reward:	Belohnung:
-src/states/game.lua:3545		Extra turns:	Extra-Züge:
-src/states/game.lua:3546		Wager bonus:	Wettgewinn:
-src/states/game.lua:3547		Overshoot:	Überschuss:
-src/states/game.lua:3549		Total:	Gesamt:
-src/states/game.lua:3648		don't lose it	verlier sie nicht
-src/states/game.lua:3648		Soul on line	Seele auf dem Spiel
-src/states/game.lua:3655		¤${BET} wagered	¤${BET} gewettet
-src/states/game.lua:3659		¤ Banked	¤ in der BANK
-src/states/game.lua:3660		Bank ¤${KEPT}?	¤${KEPT} sichern?
-src/states/game.lua:3661		Win To Bank ¤	Gewinne, um ¤ in der BANK zu sichern
-src/states/game.lua:3662		Bank ¤ in ${LEVELS} lvl	¤ sichern in ${LEVELS} lvl
-src/states/game.lua:3676		Secure your Stars for the run\nyou won't be able to gain more this run	Sichere deine Sterne für diesen Run.\nDanach kannst du in diesem Run keine Sterne mehr sammeln.
-src/states/game.lua:3678		Stars already banked this run	Sterne in diesem Run schon gesichert
-src/states/game.lua:3680		Securing Stars available after each nightmare level	Sterne zu sichern ist nach jedem Albtraum-Level möglich
-src/states/game.lua:3741 (+7 others)		no	nein
+src/states/fish_market.lua:312		Next!	Weiter!
+src/states/game.lua:162 (+1 others)		back	zurück
+src/states/game.lua:176		PAUSE II	PAUSE II
+src/states/game.lua:184 (+1 others)		Continue	Weiter
+src/states/game.lua:188 (+1 others)		Cannot Restart Wager Runs	Neustart unmöglich bei Wetten
+src/states/game.lua:191		Restart	Neustart
+src/states/game.lua:193		Restart the run from scratch\nand lose all gained stars?	Willst du den Run neu starten\nund alle gesammelten Sterne verlieren?
+src/states/game.lua:199 (+3 others)		Options	Optionen
+src/states/game.lua:207		Save and Quit	Speichern und Beenden
+src/states/game.lua:208		(Cant Save Right Now)	(Speichern gerade unmöglich)
+src/states/game.lua:213		No escape	Kein Ausweg
+src/states/game.lua:216		Skip Tutorial	Tutorial Überspringen
+src/states/game.lua:216		Abandon	Aufgeben
+src/states/game.lua:224		Quit to menu and lose all gained stars?	Willst du ins Hauptmenü zurückkehren\nund alle gesammelten Sterne verlieren?
+src/states/game.lua:229		No way out	Kein Ausweg
+src/states/game.lua:540		secure the points\nend the turn\nrecharge character power\nclear momentum	sichert die punkte\nbeendet den zug\nlädt charakter power auf\nsetzt momentum zurück
+src/states/game.lua:645		you must have some points to bank	du kannst ohne punkte nicht in die BANK einzahlen
+src/states/game.lua:747		momentum: ${amount}	momentum: ${amount}
+src/states/game.lua:752		adds extra ${momentum} points and mult	fügt ${momentum} extra punkte und multi hinzu
+src/states/game.lua:937		Losing all Busts ends the turn.\nBusts refill at the start of each Turn	Alle Busts zu verlieren\nbeendet deinen Zug.\nBusts werden am Anfang eines Zuges wieder aufgefüllt.
+src/states/game.lua:941		Blocks up to ${count} busts, disappears when damaged	Blockt bis zu ${count} Busts gleichzeitig, verschwindet danach
+src/states/game.lua:960		ALL BUST BLOCKED	ALLE BUSTS GEBLOCKT
+src/states/game.lua:976		SHIELD OVERLOADED	SCHILD ÜBERLADEN
+src/states/game.lua:977		${count} BUSTS BLOCKED	${count} BUSTS GEBLOCKT
+src/states/game.lua:977		${count} BUST BLOCKED	${count} BUST GEBLOCKT
+src/states/game.lua:1027		wager ${amount} ¤	${amount} ¤ gewettet
+src/states/game.lua:1030		${STARS} Stars Unbanked	${STARS} Sterne nicht gesichert
+src/states/game.lua:1032		bank stars after each nightmare level or win the run to secure them	zahle sterne in die nank nach einem albtraum-level oder gewinne den run um sie zu sichern
+src/states/game.lua:1113		praying...	betet...
+src/states/game.lua:1113		pray	beten
+src/states/game.lua:1191		Losing all Turns ends the game.\nTurns refill at the start of each level.	Alle Züge zu verlieren\nbeendet deinen Run.\nZüge werden am Anfang jedes Levels wieder aufgefüllt.
+src/states/game.lua:1469 (+1 others)		MERGED	VERSCHMOLZEN
+src/states/game.lua:1678		pause	pause
+src/states/game.lua:1969 (+2 others)		Level $level/$count $name	Level $level/$count $name
+src/states/game.lua:2021		NIGHTMARE LEVEL	ALBTRAUM-LEVEL
+src/states/game.lua:2143 (+1 others)		Rift	Riss
+src/states/game.lua:2329		this coin is an affront to life itself	diese münze ist eine beleidigung an das leben
+src/states/game.lua:2330		this die is an affront to life itself	dieser würfel ist eine beleidigung an das leben
+src/states/game.lua:2331		we shall not suffer such an unholy thing	wir werden solch unheiliger dinge nicht erliegen
+src/states/game.lua:2332		thou shalt not shy from risk	du sollst nicht vor risiko scheuen
+src/states/game.lua:2333		you thought you could get away with this?	dachtest du, du kommst damit davon?
+src/states/game.lua:2334		extremely naughty	extrem ungezogen
+src/states/game.lua:2337	dialogue	no downside not allowed	kein nachteil? nicht erlaubt
+src/states/game.lua:2355	dialogue	WHAT	WAS
+src/states/game.lua:2377		refilled	aufgefüllt
+src/states/game.lua:2404		LAST TURN	LETZTER ZUG
+src/states/game.lua:2523		- Out Of Dice -	- Keine Würfel Mehr -
+src/states/game.lua:2524		never	niemals
+src/states/game.lua:2526		Looks like you're cooked\n\nGive up?	Sieht so aus als ob du cooked bist\n\nAufgeben?
+src/states/game.lua:2683		INSTANT WIPE	INSTANT WIPE
+src/states/game.lua:2684		${rolled} OUT OF ${rolled} DICE ROLLED BUST	${rolled} VON ${rolled} WÜRFELN HABEN BUST GEWORFEN
+src/states/game.lua:2701		W I P E	W I P E
+src/states/game.lua:3133		SKIP ${pip}	SKIP ${pip}
+src/states/game.lua:3147		SKIP LOOPED	SKIP SCHLEIFE
+src/states/game.lua:3377		Level Complete	Level Geschafft
+src/states/game.lua:3418		Overshoot! +${amount} stars	Überschuss! +${amount} Sterne
+src/states/game.lua:3451		Level Coins	Level-Münzen
+src/states/game.lua:3462		Extra Turn Coins	Extra-Zug-Münzen
+src/states/game.lua:3474		Combine Coins	Münzen Kombiniert
+src/states/game.lua:3491		Wager bonus! +${amount} stars	Wettgewinn! +${amount} Sterne
+src/states/game.lua:3541		--  Level ${number} Complete!  --	--  Level ${number} Geschafft!  --
+src/states/game.lua:3557		Score:	Punktzahl:
+src/states/game.lua:3559		Reward:	Belohnung:
+src/states/game.lua:3560		Extra turns:	Extra-Züge:
+src/states/game.lua:3561		Wager bonus:	Wettgewinn:
+src/states/game.lua:3562		Overshoot:	Überschuss:
+src/states/game.lua:3564		Total:	Gesamt:
+src/states/game.lua:3663		don't lose it	verlier sie nicht
+src/states/game.lua:3663		Soul on line	Seele auf dem Spiel
+src/states/game.lua:3670		¤${BET} wagered	¤${BET} gewettet
+src/states/game.lua:3674		¤ Banked	¤ in der BANK
+src/states/game.lua:3675		Bank ¤${KEPT}?	¤${KEPT} sichern?
+src/states/game.lua:3676		Win To Bank ¤	Gewinne, um ¤ in der BANK zu sichern
+src/states/game.lua:3677		Bank ¤ in ${LEVELS} lvl	¤ sichern in ${LEVELS} lvl
+src/states/game.lua:3691		Secure your Stars for the run\nyou won't be able to gain more this run	Sichere deine Sterne für diesen Run.\nDanach kannst du in diesem Run keine Sterne mehr sammeln.
+src/states/game.lua:3693		Stars already banked this run	Sterne in diesem Run schon gesichert
+src/states/game.lua:3695		Securing Stars available after each nightmare level	Sterne zu sichern ist nach jedem Albtraum-Level möglich
+src/states/game.lua:3756 (+7 others)		no	nein
 src/states/game_setup.lua:161		play!	spielen!
 src/states/game_setup.lua:164		need ${stars} ¤	${stars} ¤ benötigt
 src/states/game_setup.lua:197		the young will inherit the earth	die jugend wird die erde erben
@@ -1448,7 +1450,7 @@ src/states/title.lua:266		Play	Spielen
 src/states/title.lua:270		feeling lucky?	glück im spiel...
 src/states/title.lua:290 (+1 others)		Tutorial	Tutorial
 src/states/title.lua:297 (+1 others)		learn to play	spielen lernen
-src/states/title.lua:301		Star Guts	Sternereien
+src/states/title.lua:301 (+1 others)		Star Guts	Sternereien
 src/states/title.lua:305		unlock stuff	zeug freischalten
 src/states/title.lua:369 (+1 others)		game setup	konfigurieren
 src/states/title.lua:374 (+1 others)		Quit	Beenden
@@ -1460,21 +1462,25 @@ src/states/title.lua:634		Welcome To 1.0!	Willkommen in der 1.0 Version!
 src/states/title.lua:635		thanks so much for supporting the game ♥\nyou are looking fabulous today\n\nlots has changed since early access\nwe recommend starting 1.0 with a fresh save, but its up to you	vielen dank für deine unterstützung ♥\ndu siehst heute gut aus\n\nvieles hat sich seit early access geändert\nwir empfehlen dir, 1.0 mit einem frischen Spielstand zu starten, aber das ist dir überlassen
 src/states/title.lua:636		sure, delete it!	klar, lösch ihn!
 src/states/title.lua:637		yikes, no thanks	ihh, nein danke
-src/states/unlock.lua:83		representations are still solidifying - physical form is meaningless - you're imagining it	darstellungen noch schwammig - form ist bedeutungslos - du bildest es dir ein
-src/states/unlock.lua:100 (+3 others)		SNACK	SNACK
-src/states/unlock.lua:195		Upgrades	Upgrades
-src/states/unlock.lua:196		buy upgrades with ¤	freischalten mit ¤
-src/states/unlock.lua:214		you have to do something to unlock this :)	du musst etwas tun um dies freizuschalten :)
-src/states/unlock.lua:216		coming in a future update <3	kommt in einem zukünftigen update <3
-src/states/unlock.lua:219		only available in the full game <3	gibt's nur in der vollversion <3
-src/states/unlock.lua:223		debug: 	debug:
-src/states/unlock.lua:243		playable character	spielbarer charakter
-src/states/unlock.lua:253		new depths	neue tiefen
-src/states/unlock.lua:556		feed	füttern
-src/states/unlock.lua:625 (+1 others)		ban	verbannen
-src/states/unlock.lua:674		Customise	Anpassen
-src/states/unlock.lua:1040		Tape Worm	Bandwurm
-src/states/unlock.lua:1041		gold in, pink out	gold rein, pink raus
+src/states/unlock.lua:84		representations are still solidifying - physical form is meaningless - you're imagining it	darstellungen noch schwammig - form ist bedeutungslos - du bildest es dir ein
+src/states/unlock.lua:101 (+3 others)		SNACK	SNACK
+src/states/unlock.lua:197		buy upgrades with ¤	freischalten mit ¤
+src/states/unlock.lua:215		you have to do something to unlock this :)	du musst etwas tun um dies freizuschalten :)
+src/states/unlock.lua:217		coming in a future update <3	kommt in einem zukünftigen update <3
+src/states/unlock.lua:220		only available in the full game <3	gibt's nur in der vollversion <3
+src/states/unlock.lua:224		debug: 	debug:
+src/states/unlock.lua:244		playable character	spielbarer charakter
+src/states/unlock.lua:254		new depths	neue tiefen
+src/states/unlock.lua:358		${got}/${total} unlocked	
+src/states/unlock.lua:362		${percent}% complete	
+src/states/unlock.lua:384		+${count} more	
+src/states/unlock.lua:388		banned items	
+src/states/unlock.lua:391		nothing banned	
+src/states/unlock.lua:596		feed	füttern
+src/states/unlock.lua:726		ban list	
+src/states/unlock.lua:759		Customise	Anpassen
+src/states/unlock.lua:1125		Tape Worm	Bandwurm
+src/states/unlock.lua:1126		gold in, pink out	gold rein, pink raus
 src/sync_scoreboards.lua:16		Most Stars	Gesicherte Sterne
 src/sync_scoreboards.lua:21		stars held	sterne
 src/sync_scoreboards.lua:29		Highest Level	Erreichtes Level
@@ -1495,6 +1501,10 @@ src/sync_scoreboards.lua:120		runs	runs
 src/sync_scoreboards.lua:144		luck	Glück
 src/sync_scoreboards.lua:183		999. you	999. du
 src/sync_scoreboards.lua:215 (+1 others)	dialogue	you	du
+src/ui/bans_panel.lua:89	ui	Active Unlocked	
+src/ui/bans_panel.lua:90	ui	Banned	
+src/ui/bans_panel.lua:198 (+2 others)		ban	verbannen
+src/ui/bans_panel.lua:198		unban	
 src/ui/character_body.lua:306 (+2 others)	ui	LOCKED	GESPERRT
 src/ui/combination_table.lua:34 (+1 others)	ui	flush	flush
 src/ui/combination_table.lua:51	ui	Combinations	Kombinationen

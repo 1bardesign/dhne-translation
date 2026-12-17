@@ -351,26 +351,27 @@ src/entities/fish_spawner.lua:215		Cool Fish Available	Blubb Bloop Glubbl
 src/entities/god_shop.lua:68		CHOOSE	FLUBB
 src/entities/god_shop.lua:499		reroll %d ¤	reblubba %d ¤
 src/entities/item.lua:498		Tooth ${count}/${limit}	Blup ${count}/${limit}
-src/entities/item.lua:513		a to use spells	bu blo glubb glims
+src/entities/item.lua:513		circle to use spells	
+src/entities/item.lua:513		b to use spells	
 src/entities/item.lua:515		right click to use spells	bloop brubbl blo glubb glims
 src/entities/item.lua:518		drag snacks over rolled dice	glupp nombls splubb glorp blobbs
-src/entities/power_ui.lua:114	ui	Use	Glubb
-src/entities/power_ui.lua:141 (+1 others)		greed	plupp
-src/entities/power_ui.lua:149	ui	Power recharges each turn\nSelect a die with Left Click then press this button to use it	Brubbl plupp glubb glubbo\nPlopp bu blobb blith Flubb Brubbl flubb flubb brubbl blup blo glubb blupp
-src/entities/power_ui.lua:329 (+1 others)	ui	closed	
+src/entities/power_ui.lua:115	ui	Use	Glubb
+src/entities/power_ui.lua:153 (+1 others)		greed	plupp
+src/entities/power_ui.lua:161	ui	Power recharges each turn\nSelect a die with Left Click then press this button to use it	Brubbl plupp glubb glubbo\nPlopp bu blobb blith Flubb Brubbl flubb flubb brubbl blup blo glubb blupp
+src/entities/power_ui.lua:341 (+1 others)	ui	closed	
 src/entities/shop.lua:82		TAB: ${total} ¥	BLUPP: ${total} ¥
 src/entities/shop.lua:107		Dice $count/$limit	Blobbs $count/$limit
 src/entities/shop.lua:136		Trinkets $count/$limit	Blinkles $count/$limit
 src/entities/shop.lua:165		Actives $count/$limit	Splubb $count/$limit
-src/entities/shop.lua:1317		cant sell eternal	brrl blup brubbl
-src/entities/shop.lua:1329		sell cursed	blup brubbl
-src/entities/shop.lua:1341		too many dice	blubb brubbl blobbs
-src/entities/shop.lua:1353		too many trinkets	blubb brubbl blinkles
-src/entities/shop.lua:1367		too many actives	
-src/entities/shop.lua:1388		pay up	blubb blup
-src/entities/shop.lua:1388		take change	blubb plupp
-src/entities/shop.lua:1463		bye	flubb
-src/entities/shop.lua:1521		Reroll - ${current_cost}¥	Reblubba - ${current_cost}¥
+src/entities/shop.lua:1328		cant sell eternal	brrl blup brubbl
+src/entities/shop.lua:1340		sell cursed	blup brubbl
+src/entities/shop.lua:1352		too many dice	blubb brubbl blobbs
+src/entities/shop.lua:1364		too many trinkets	blubb brubbl blinkles
+src/entities/shop.lua:1378		too many actives	
+src/entities/shop.lua:1399		pay up	blubb blup
+src/entities/shop.lua:1399		take change	blubb plupp
+src/entities/shop.lua:1481		bye	flubb
+src/entities/shop.lua:1539		Reroll - ${current_cost}¥	Reblubba - ${current_cost}¥
 src/entities/tape.lua:453		- web	- blorp
 src/entities/title_text.lua:3		DICE HAVE\nNO EYES	BLOBBS GLORP\nGLUPP BLORP
 src/entities/title_text.lua:5		DICE HAVE\nNÕ EYES	BLOBBS GLORP\nGLUPP BLORP
@@ -1055,28 +1056,28 @@ src/items.lua:6381		Ate a die!	Plopp bu blobb!
 src/items.lua:6383		Hungry!	Glubb!
 src/items.lua:6393		Barnacle	Glupp
 src/items.lua:6394		+1 § per 10 § held at the start of each level	+1 § brubbl 10 § brrl splubb bl brrl blov glubb blubbo
-src/items.lua:6417		Ball Gag	Blorp Glupp
-src/items.lua:6418		Dice pip becomes 1	Blobbs glupp plupp 1
-src/items.lua:6436		Peanut	Glubbl
-src/items.lua:6437		Dice pip becomes 2	Blobbs glupp plupp 2
-src/items.lua:6455		Wood Sorrel	Brubbl Plupp
-src/items.lua:6456		Dice pip becomes 3	Blobbs glupp plupp 3
-src/items.lua:6474		Picture Frame	Plupp Flubb
-src/items.lua:6475		Dice pip becomes 4	Blobbs glupp plupp 4
-src/items.lua:6493		Paper Star	Splubb Plopp
-src/items.lua:6494		Dice pip becomes 5	Blobbs glupp plupp 5
-src/items.lua:6512		Honeycomb	Glorp
-src/items.lua:6513		Dice pip becomes 6	Blobbs glupp plupp 6
-src/items.lua:6532		Scrambled Eggs	Blorp Plupp
-src/items.lua:6533		Dice pip becomes ???	Blobbs glupp plupp ???
-src/items.lua:6560		Maths Test	Blubb Splubb
-src/items.lua:6563		Spawn 0-6 random numeracy foods	Plupp 0-6 glubb glupp glubbl
-src/items.lua:6593		Result: $grade / $total	Blup: $grade / $total
-src/items.lua:6604		Clown Shoes	Glorp Plupp
-src/items.lua:6607		Nudge all dice either -1 or +3 pips	Blupp glupp blobbs glubb -1 glor +3 brubbl
-src/items.lua:6616 (+1 others)		roll dice first	blubba blobbs plopp
-src/items.lua:6634		Bamboozle	Plupp
-src/items.lua:6637		Nudge all dice individually between +0 and +2 pips.	Blupp glupp blobbs glorpglupp blup +0 blan +2 brubbl.
+src/items.lua:6427		Ball Gag	Blorp Glupp
+src/items.lua:6428		Dice pip becomes 1	Blobbs glupp plupp 1
+src/items.lua:6446		Peanut	Glubbl
+src/items.lua:6447		Dice pip becomes 2	Blobbs glupp plupp 2
+src/items.lua:6465		Wood Sorrel	Brubbl Plupp
+src/items.lua:6466		Dice pip becomes 3	Blobbs glupp plupp 3
+src/items.lua:6484		Picture Frame	Plupp Flubb
+src/items.lua:6485		Dice pip becomes 4	Blobbs glupp plupp 4
+src/items.lua:6503		Paper Star	Splubb Plopp
+src/items.lua:6504		Dice pip becomes 5	Blobbs glupp plupp 5
+src/items.lua:6522		Honeycomb	Glorp
+src/items.lua:6523		Dice pip becomes 6	Blobbs glupp plupp 6
+src/items.lua:6542		Scrambled Eggs	Blorp Plupp
+src/items.lua:6543		Dice pip becomes ???	Blobbs glupp plupp ???
+src/items.lua:6570		Maths Test	Blubb Splubb
+src/items.lua:6573		Spawn 0-6 random numeracy foods	Plupp 0-6 glubb glupp glubbl
+src/items.lua:6603		Result: $grade / $total	Blup: $grade / $total
+src/items.lua:6614		Clown Shoes	Glorp Plupp
+src/items.lua:6617		Nudge all dice either -1 or +3 pips	Blupp glupp blobbs glubb -1 glor +3 brubbl
+src/items.lua:6626 (+1 others)		roll dice first	blubba blobbs plopp
+src/items.lua:6644		Bamboozle	Plupp
+src/items.lua:6647		Nudge all dice individually between +0 and +2 pips.	Blupp glupp blobbs glorpglupp blup +0 blan +2 brubbl.
 src/keybinds.lua:3 (+2 others)		Roll	Blubba
 src/keybinds.lua:4 (+2 others)		Score	Glupp
 src/keybinds.lua:5 (+1 others)		BANK	BLOOBA
@@ -1148,15 +1149,16 @@ src/special_conditions.lua:245		Three Pair	Blubbl Blupp
 src/special_conditions.lua:256		Flush	Glubb
 src/special_conditions.lua:273		Straight Flush	Blup Glubb
 src/special_conditions.lua:315		Triple 7	Glubbl 7
-src/special_conditions.lua:329		JACKPOT	PLUPP
-src/special_conditions.lua:330		gain a gold star	brrl bu brubbl plopp
-src/special_conditions.lua:338		Triple 8	Glubbl 8
-src/special_conditions.lua:351		BLESSED 	PLOPP
-src/special_conditions.lua:352		-1 bust	-1 glupp
-src/special_conditions.lua:360		Lucky 8	Flubb 8
-src/special_conditions.lua:371		Unlucky 13	Brrl 13
-src/special_conditions.lua:382		Lucky 88	Flubb 88
-src/special_conditions.lua:383		How?	Bloop?
+src/special_conditions.lua:342		JACKPOT	PLUPP
+src/special_conditions.lua:343		gain a gold star	brrl bu brubbl plopp
+src/special_conditions.lua:343		gain a star	
+src/special_conditions.lua:351		Triple 8	Glubbl 8
+src/special_conditions.lua:364		BLESSED 	PLOPP
+src/special_conditions.lua:365		-1 bust	-1 glupp
+src/special_conditions.lua:373		Lucky 8	Flubb 8
+src/special_conditions.lua:384		Unlucky 13	Brrl 13
+src/special_conditions.lua:395		Lucky 88	Flubb 88
+src/special_conditions.lua:396		How?	Bloop?
 src/states/catalogue.lua:50 (+7 others)		< back	< blupp
 src/states/catalogue.lua:86 (+4 others)		dawn mode	splubb blup
 src/states/catalogue.lua:86 (+4 others)		night mode	bloop blup
@@ -1185,9 +1187,9 @@ src/states/customisation.lua:461		stretch	glubbl
 src/states/customisation.lua:461		squash	plupp
 src/states/customisation.lua:468		Dye	Blupp
 src/states/customisation.lua:469		recolour	plopp
-src/states/ending.lua:252 (+6 others)		hit that shit?	blubb flubb glorp?
-src/states/ending.lua:311 (+4 others)		play	blubb!
-src/states/ending.lua:513 (+4 others)		done	plopp
+src/states/ending.lua:256 (+6 others)		hit that shit?	blubb flubb glorp?
+src/states/ending.lua:315 (+4 others)		play	blubb!
+src/states/ending.lua:523 (+4 others)		done	plopp
 src/states/ending_bet.lua:60 (+1 others)		--  Run Summary  --	--  Plupp Blubbl  --
 src/states/ending_bet.lua:74 (+1 others)		Level reached:	Blubbo brubbl:
 src/states/ending_bet.lua:75 (+1 others)		Points scored:	Blips blup:
@@ -1247,84 +1249,84 @@ src/states/ending_finale.lua:300		I can't do it	GLU brubbl blubbl blupp
 src/states/fish_market.lua:92		--  Fish Market  --	--  Bloop Splubb  --
 src/states/fish_market.lua:198		Sell Fish	Blup Bloop
 src/states/fish_market.lua:227		Buy Fish	Glubbl Bloop
-src/states/fish_market.lua:276		Next!	Glubb!
-src/states/game.lua:158 (+1 others)		back	blupp
-src/states/game.lua:172		PAUSE II	BLUBB FLUBB
-src/states/game.lua:180 (+1 others)		Continue	Splubb
-src/states/game.lua:184 (+1 others)		Cannot Restart Wager Runs	Plopp Blorp Bloop Bloop
-src/states/game.lua:187		Restart	Blorp
-src/states/game.lua:189		Restart the run from scratch\nand lose all gained stars?	Blorp bl plupp glupp glorp\nblan glorp glupp glubbl plopps?
-src/states/game.lua:195 (+3 others)		Options	Plopp
-src/states/game.lua:203		Save and Quit	Blooba blan plopp
-src/states/game.lua:204		(Cant Save Right Now)	(Brrl Brrl Bloop Blorp)
-src/states/game.lua:209		No escape	Glupp glupp
-src/states/game.lua:212		Skip Tutorial	Glubbl Blubbablubb
-src/states/game.lua:212		Abandon	Splubb
-src/states/game.lua:220		Quit to menu and lose all gained stars?	Brubbl blo glubbl blan glorp glupp glubbl plopps?
-src/states/game.lua:225		No way out	Glupp glupp blubb
-src/states/game.lua:536		secure the points\nend the turn\nrecharge character power\nclear momentum	plopp bl blips\nblorp bl glubbo\nblup blorp brubbl\nplupp bubbl
-src/states/game.lua:641		you must have some points to bank	blu brubbl glorp bloop blips blo blooba
-src/states/game.lua:743		momentum: ${amount}	bubbl: ${amount}
-src/states/game.lua:748		adds extra ${momentum} points and mult	glubbl blorp ${momentum} blips blan glubbi
-src/states/game.lua:933		Losing all Busts ends the turn.\nBusts refill at the start of each Turn	Plopp glupp Glupps brubbl bl glubbo.\nGlupps blorp splubb bl brrl blov glubb Glubbo
-src/states/game.lua:937		Blocks up to ${count} busts, disappears when damaged	Blup blup blo ${count} glupps, brubblglubb plupp blubb
-src/states/game.lua:956		ALL BUST BLOCKED	GLUPP GLUPP PLOPP
-src/states/game.lua:972		SHIELD OVERLOADED	PLUPP GLUBBBLUBBL
-src/states/game.lua:973		${count} BUSTS BLOCKED	${count} GLUPPS PLOPP
-src/states/game.lua:973		${count} BUST BLOCKED	${count} GLUPP PLOPP
-src/states/game.lua:1023		wager ${amount} ¤	bloop ${amount} ¤
-src/states/game.lua:1026		${STARS} Stars Unbanked	${STARS} Plopps Blup
-src/states/game.lua:1028		bank stars after each nightmare level or win the run to secure them	blooba plopps glupp glubb plupp blubbo glor plupp bl plupp blo plopp blupp
-src/states/game.lua:1109		praying...	blup...
-src/states/game.lua:1109		pray	bloop
-src/states/game.lua:1187		Losing all Turns ends the game.\nTurns refill at the start of each level.	Plopp glupp Glubbos brubbl bl glupp.\nGlubbos blorp splubb bl brrl blov glubb blubbo.
-src/states/game.lua:1463 (+1 others)		MERGED	FLUBB
-src/states/game.lua:1670		pause	brrl
-src/states/game.lua:1961 (+2 others)		Level $level/$count $name	Blubbo $level/$count $name
-src/states/game.lua:2013		NIGHTMARE LEVEL	PLUPP BLUBBO
-src/states/game.lua:2135 (+1 others)		Rift	Blorp
-src/states/game.lua:2321		this coin is an affront to life itself	brubbl pling blis bu blubb blo brrl glubb
-src/states/game.lua:2322		this die is an affront to life itself	brubbl blobb blis bu blubb blo brrl glubb
-src/states/game.lua:2323		we shall not suffer such an unholy thing	glorp blorp glupp glubb glubbl bu blorp glubbl
-src/states/game.lua:2324		thou shalt not shy from risk	glorp blup glupp brubbl glupp blorp
-src/states/game.lua:2325		you thought you could get away with this?	blu glubbl blu plopp blupp glorp blith brubbl?
-src/states/game.lua:2326		extremely naughty	blubb blubb
-src/states/game.lua:2329	dialogue	no downside not allowed	glupp glubb glupp glorp
-src/states/game.lua:2347	dialogue	WHAT	PLUPP
-src/states/game.lua:2369		refilled	glorp
-src/states/game.lua:2396		LAST TURN	BRUBBL GLUBBO
-src/states/game.lua:2515		- Out Of Dice -	- Blubb Blov Blobbs -
-src/states/game.lua:2516		never	brubbl
-src/states/game.lua:2518		Looks like you're cooked\n\nGive up?	Blubb blup glorp plupp\n\nGlupp blup?
-src/states/game.lua:2668		INSTANT WIPE	BRRL SPLATT
-src/states/game.lua:2669		${rolled} OUT OF ${rolled} DICE ROLLED BUST	${rolled} BLUBB BLOV ${rolled} BLOBBS GLORP GLUPP
-src/states/game.lua:2686		W I P E	BRUBBL GLU BRRL GLUBBL
-src/states/game.lua:3118		SKIP ${pip}	GLUBBL ${pip}
-src/states/game.lua:3132		SKIP LOOPED	GLUBBL GLUBB
-src/states/game.lua:3362		Level Complete	Blubbo Blubbl
-src/states/game.lua:3403		Overshoot! +${amount} stars	Blubbl! +${amount} plopps
-src/states/game.lua:3436		Level Coins	Blubbo Plings
-src/states/game.lua:3447		Extra Turn Coins	Blorp Glubbo Plings
-src/states/game.lua:3459		Combine Coins	Glubb Plings
-src/states/game.lua:3476		Wager bonus! +${amount} stars	Bloop blup! +${amount} plopps
-src/states/game.lua:3526		--  Level ${number} Complete!  --	--  Blubbo ${number} Blubbl!  --
-src/states/game.lua:3542		Score:	Glupp:
-src/states/game.lua:3544		Reward:	Splubb:
-src/states/game.lua:3545		Extra turns:	Blorp glubbos:
-src/states/game.lua:3546		Wager bonus:	Bloop blup:
-src/states/game.lua:3547		Overshoot:	Blubbl:
-src/states/game.lua:3549		Total:	Plopp:
-src/states/game.lua:3648		don't lose it	splubb glorp blupp
-src/states/game.lua:3648		Soul on line	Flubb glon glubbl
-src/states/game.lua:3655		¤${BET} wagered	¤${BET} glorp
-src/states/game.lua:3659		¤ Banked	¤ Glupp
-src/states/game.lua:3660		Bank ¤${KEPT}?	Blooba ¤${KEPT}?
-src/states/game.lua:3661		Win To Bank ¤	Plupp Blo Blooba ¤
-src/states/game.lua:3662		Bank ¤ in ${LEVELS} lvl	Blooba ¤ blin ${LEVELS} blubb
-src/states/game.lua:3676		Secure your Stars for the run\nyou won't be able to gain more this run	Plopp bluu Plopps flor bl plupp\nblu blorp glubbl brrl blo brrl blupp brubbl plupp
-src/states/game.lua:3678		Stars already banked this run	Plopps plopp glupp brubbl plupp
-src/states/game.lua:3680		Securing Stars available after each nightmare level	Blupp Plopps glubbl glupp glubb plupp blubbo
-src/states/game.lua:3741 (+7 others)		no	glupp
+src/states/fish_market.lua:312		Next!	Glubb!
+src/states/game.lua:162 (+1 others)		back	blupp
+src/states/game.lua:176		PAUSE II	BLUBB FLUBB
+src/states/game.lua:184 (+1 others)		Continue	Splubb
+src/states/game.lua:188 (+1 others)		Cannot Restart Wager Runs	Plopp Blorp Bloop Bloop
+src/states/game.lua:191		Restart	Blorp
+src/states/game.lua:193		Restart the run from scratch\nand lose all gained stars?	Blorp bl plupp glupp glorp\nblan glorp glupp glubbl plopps?
+src/states/game.lua:199 (+3 others)		Options	Plopp
+src/states/game.lua:207		Save and Quit	Blooba blan plopp
+src/states/game.lua:208		(Cant Save Right Now)	(Brrl Brrl Bloop Blorp)
+src/states/game.lua:213		No escape	Glupp glupp
+src/states/game.lua:216		Skip Tutorial	Glubbl Blubbablubb
+src/states/game.lua:216		Abandon	Splubb
+src/states/game.lua:224		Quit to menu and lose all gained stars?	Brubbl blo glubbl blan glorp glupp glubbl plopps?
+src/states/game.lua:229		No way out	Glupp glupp blubb
+src/states/game.lua:540		secure the points\nend the turn\nrecharge character power\nclear momentum	plopp bl blips\nblorp bl glubbo\nblup blorp brubbl\nplupp bubbl
+src/states/game.lua:645		you must have some points to bank	blu brubbl glorp bloop blips blo blooba
+src/states/game.lua:747		momentum: ${amount}	bubbl: ${amount}
+src/states/game.lua:752		adds extra ${momentum} points and mult	glubbl blorp ${momentum} blips blan glubbi
+src/states/game.lua:937		Losing all Busts ends the turn.\nBusts refill at the start of each Turn	Plopp glupp Glupps brubbl bl glubbo.\nGlupps blorp splubb bl brrl blov glubb Glubbo
+src/states/game.lua:941		Blocks up to ${count} busts, disappears when damaged	Blup blup blo ${count} glupps, brubblglubb plupp blubb
+src/states/game.lua:960		ALL BUST BLOCKED	GLUPP GLUPP PLOPP
+src/states/game.lua:976		SHIELD OVERLOADED	PLUPP GLUBBBLUBBL
+src/states/game.lua:977		${count} BUSTS BLOCKED	${count} GLUPPS PLOPP
+src/states/game.lua:977		${count} BUST BLOCKED	${count} GLUPP PLOPP
+src/states/game.lua:1027		wager ${amount} ¤	bloop ${amount} ¤
+src/states/game.lua:1030		${STARS} Stars Unbanked	${STARS} Plopps Blup
+src/states/game.lua:1032		bank stars after each nightmare level or win the run to secure them	blooba plopps glupp glubb plupp blubbo glor plupp bl plupp blo plopp blupp
+src/states/game.lua:1113		praying...	blup...
+src/states/game.lua:1113		pray	bloop
+src/states/game.lua:1191		Losing all Turns ends the game.\nTurns refill at the start of each level.	Plopp glupp Glubbos brubbl bl glupp.\nGlubbos blorp splubb bl brrl blov glubb blubbo.
+src/states/game.lua:1469 (+1 others)		MERGED	FLUBB
+src/states/game.lua:1678		pause	brrl
+src/states/game.lua:1969 (+2 others)		Level $level/$count $name	Blubbo $level/$count $name
+src/states/game.lua:2021		NIGHTMARE LEVEL	PLUPP BLUBBO
+src/states/game.lua:2143 (+1 others)		Rift	Blorp
+src/states/game.lua:2329		this coin is an affront to life itself	brubbl pling blis bu blubb blo brrl glubb
+src/states/game.lua:2330		this die is an affront to life itself	brubbl blobb blis bu blubb blo brrl glubb
+src/states/game.lua:2331		we shall not suffer such an unholy thing	glorp blorp glupp glubb glubbl bu blorp glubbl
+src/states/game.lua:2332		thou shalt not shy from risk	glorp blup glupp brubbl glupp blorp
+src/states/game.lua:2333		you thought you could get away with this?	blu glubbl blu plopp blupp glorp blith brubbl?
+src/states/game.lua:2334		extremely naughty	blubb blubb
+src/states/game.lua:2337	dialogue	no downside not allowed	glupp glubb glupp glorp
+src/states/game.lua:2355	dialogue	WHAT	PLUPP
+src/states/game.lua:2377		refilled	glorp
+src/states/game.lua:2404		LAST TURN	BRUBBL GLUBBO
+src/states/game.lua:2523		- Out Of Dice -	- Blubb Blov Blobbs -
+src/states/game.lua:2524		never	brubbl
+src/states/game.lua:2526		Looks like you're cooked\n\nGive up?	Blubb blup glorp plupp\n\nGlupp blup?
+src/states/game.lua:2683		INSTANT WIPE	BRRL SPLATT
+src/states/game.lua:2684		${rolled} OUT OF ${rolled} DICE ROLLED BUST	${rolled} BLUBB BLOV ${rolled} BLOBBS GLORP GLUPP
+src/states/game.lua:2701		W I P E	BRUBBL GLU BRRL GLUBBL
+src/states/game.lua:3133		SKIP ${pip}	GLUBBL ${pip}
+src/states/game.lua:3147		SKIP LOOPED	GLUBBL GLUBB
+src/states/game.lua:3377		Level Complete	Blubbo Blubbl
+src/states/game.lua:3418		Overshoot! +${amount} stars	Blubbl! +${amount} plopps
+src/states/game.lua:3451		Level Coins	Blubbo Plings
+src/states/game.lua:3462		Extra Turn Coins	Blorp Glubbo Plings
+src/states/game.lua:3474		Combine Coins	Glubb Plings
+src/states/game.lua:3491		Wager bonus! +${amount} stars	Bloop blup! +${amount} plopps
+src/states/game.lua:3541		--  Level ${number} Complete!  --	--  Blubbo ${number} Blubbl!  --
+src/states/game.lua:3557		Score:	Glupp:
+src/states/game.lua:3559		Reward:	Splubb:
+src/states/game.lua:3560		Extra turns:	Blorp glubbos:
+src/states/game.lua:3561		Wager bonus:	Bloop blup:
+src/states/game.lua:3562		Overshoot:	Blubbl:
+src/states/game.lua:3564		Total:	Plopp:
+src/states/game.lua:3663		don't lose it	splubb glorp blupp
+src/states/game.lua:3663		Soul on line	Flubb glon glubbl
+src/states/game.lua:3670		¤${BET} wagered	¤${BET} glorp
+src/states/game.lua:3674		¤ Banked	¤ Glupp
+src/states/game.lua:3675		Bank ¤${KEPT}?	Blooba ¤${KEPT}?
+src/states/game.lua:3676		Win To Bank ¤	Plupp Blo Blooba ¤
+src/states/game.lua:3677		Bank ¤ in ${LEVELS} lvl	Blooba ¤ blin ${LEVELS} blubb
+src/states/game.lua:3691		Secure your Stars for the run\nyou won't be able to gain more this run	Plopp bluu Plopps flor bl plupp\nblu blorp glubbl brrl blo brrl blupp brubbl plupp
+src/states/game.lua:3693		Stars already banked this run	Plopps plopp glupp brubbl plupp
+src/states/game.lua:3695		Securing Stars available after each nightmare level	Blupp Plopps glubbl glupp glubb plupp blubbo
+src/states/game.lua:3756 (+7 others)		no	glupp
 src/states/game_setup.lua:161		play!	bloop!
 src/states/game_setup.lua:164		need ${stars} ¤	brrl ${stars} ¤
 src/states/game_setup.lua:197		the young will inherit the earth	bl plupp splubb plopp bl bloop
@@ -1448,7 +1450,7 @@ src/states/title.lua:266		Play	Blubb!
 src/states/title.lua:270		feeling lucky?	plupp flubb?
 src/states/title.lua:290 (+1 others)		Tutorial	Blubbablubb
 src/states/title.lua:297 (+1 others)		learn to play	brrl blo bloop
-src/states/title.lua:301		Star Guts	Ploppglurgl
+src/states/title.lua:301 (+1 others)		Star Guts	Ploppglurgl
 src/states/title.lua:305		unlock stuff	splubb plupp
 src/states/title.lua:369 (+1 others)		game setup	glupp splubb
 src/states/title.lua:374 (+1 others)		Quit	Plopp!
@@ -1460,21 +1462,25 @@ src/states/title.lua:634		Welcome To 1.0!	Blubbalo Blup 1.0!
 src/states/title.lua:635		thanks so much for supporting the game ♥\nyou are looking fabulous today\n\nlots has changed since early access\nwe recommend starting 1.0 with a fresh save, but its up to you	blubb blubbl glubb blor glupping bl blubb ♥\nblu blar blupping glubbulous bloday\n\nblots blaz glubbed blince blarly blaccess\nblu blupp glarting 1.0 blith bl blresh blave, blup blits blup blu blu
 src/states/title.lua:636		sure, delete it!	blubb, glubbl blit!
 src/states/title.lua:637		yikes, no thanks	glurp, glupp blubb
-src/states/unlock.lua:83		representations are still solidifying - physical form is meaningless - you're imagining it	splubbglubbl blar blupp gluppsplubb - blubb glubbl blis blorpglubbl - glorp flubb blupp
-src/states/unlock.lua:100 (+3 others)		SNACK	NOMBL
-src/states/unlock.lua:195		Upgrades	Glubbl
-src/states/unlock.lua:196		buy upgrades with ¤	glubbl glubbl blith ¤
-src/states/unlock.lua:214		you have to do something to unlock this :)	blu glorp blo blubbl glubbl blo splubb brubbl :)
-src/states/unlock.lua:216		coming in a future update <3	flubb blin bu plopp brubbl <3
-src/states/unlock.lua:219		only available in the full game <3	glupp glubbl blin bl blubbl glupp <3
-src/states/unlock.lua:223		debug: 	blorp:
-src/states/unlock.lua:243		playable character	glubb blorp
-src/states/unlock.lua:253		new depths	blubb blupp
-src/states/unlock.lua:556		feed	glorp
-src/states/unlock.lua:625 (+1 others)		ban	glubbl
-src/states/unlock.lua:674		Customise	Plopp
-src/states/unlock.lua:1040		Tape Worm	Bloop Flubb
-src/states/unlock.lua:1041		gold in, pink out	brubbl blin, plupp blubb
+src/states/unlock.lua:84		representations are still solidifying - physical form is meaningless - you're imagining it	splubbglubbl blar blupp gluppsplubb - blubb glubbl blis blorpglubbl - glorp flubb blupp
+src/states/unlock.lua:101 (+3 others)		SNACK	NOMBL
+src/states/unlock.lua:197		buy upgrades with ¤	glubbl glubbl blith ¤
+src/states/unlock.lua:215		you have to do something to unlock this :)	blu glorp blo blubbl glubbl blo splubb brubbl :)
+src/states/unlock.lua:217		coming in a future update <3	flubb blin bu plopp brubbl <3
+src/states/unlock.lua:220		only available in the full game <3	glupp glubbl blin bl blubbl glupp <3
+src/states/unlock.lua:224		debug: 	blorp:
+src/states/unlock.lua:244		playable character	glubb blorp
+src/states/unlock.lua:254		new depths	blubb blupp
+src/states/unlock.lua:358		${got}/${total} unlocked	
+src/states/unlock.lua:362		${percent}% complete	
+src/states/unlock.lua:384		+${count} more	
+src/states/unlock.lua:388		banned items	
+src/states/unlock.lua:391		nothing banned	
+src/states/unlock.lua:596		feed	glorp
+src/states/unlock.lua:726		ban list	
+src/states/unlock.lua:759		Customise	Plopp
+src/states/unlock.lua:1125		Tape Worm	Bloop Flubb
+src/states/unlock.lua:1126		gold in, pink out	brubbl blin, plupp blubb
 src/sync_scoreboards.lua:16		Most Stars	Plupp Plopps
 src/sync_scoreboards.lua:21		stars held	plopps brrl
 src/sync_scoreboards.lua:29		Highest Level	Flubb Blubbo
@@ -1495,6 +1501,10 @@ src/sync_scoreboards.lua:120		runs	bloop
 src/sync_scoreboards.lua:144		luck	bloop
 src/sync_scoreboards.lua:183		999. you	
 src/sync_scoreboards.lua:215 (+1 others)	dialogue	you	blu
+src/ui/bans_panel.lua:89	ui	Active Unlocked	
+src/ui/bans_panel.lua:90	ui	Banned	
+src/ui/bans_panel.lua:198 (+2 others)		ban	glubbl
+src/ui/bans_panel.lua:198		unban	
 src/ui/character_body.lua:306 (+2 others)	ui	LOCKED	GLUBBL
 src/ui/combination_table.lua:34 (+1 others)	ui	flush	glubb
 src/ui/combination_table.lua:51	ui	Combinations	Glubbglubbl

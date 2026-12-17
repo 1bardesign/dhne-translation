@@ -351,26 +351,27 @@ src/entities/fish_spawner.lua:215		Cool Fish Available	Cool fisk finns
 src/entities/god_shop.lua:68		CHOOSE	VÄLJ
 src/entities/god_shop.lua:499		reroll %d ¤	kasta om för %d ¤
 src/entities/item.lua:498		Tooth ${count}/${limit}	Tand ${count}/${limit}
-src/entities/item.lua:513		a to use spells	a för att använda magi
+src/entities/item.lua:513		circle to use spells	
+src/entities/item.lua:513		b to use spells	
 src/entities/item.lua:515		right click to use spells	högerklicka för att använda magi
 src/entities/item.lua:518		drag snacks over rolled dice	dra snacks över kastade tärningar
-src/entities/power_ui.lua:114	ui	Use	Använd
-src/entities/power_ui.lua:141 (+1 others)		greed	girighet
-src/entities/power_ui.lua:149	ui	Power recharges each turn\nSelect a die with Left Click then press this button to use it	Kraft laddas varje runda\nMarkera en tärning med vänsterklick och tryck sedan på den här knappen för att använda kraften
-src/entities/power_ui.lua:329 (+1 others)	ui	closed	
+src/entities/power_ui.lua:115	ui	Use	Använd
+src/entities/power_ui.lua:153 (+1 others)		greed	girighet
+src/entities/power_ui.lua:161	ui	Power recharges each turn\nSelect a die with Left Click then press this button to use it	Kraft laddas varje runda\nMarkera en tärning med vänsterklick och tryck sedan på den här knappen för att använda kraften
+src/entities/power_ui.lua:341 (+1 others)	ui	closed	
 src/entities/shop.lua:82		TAB: ${total} ¥	NOTA: ${total} ¥
 src/entities/shop.lua:107		Dice $count/$limit	Tärningar $count/$limit
 src/entities/shop.lua:136		Trinkets $count/$limit	Krimskrams $count/$limit
 src/entities/shop.lua:165		Actives $count/$limit	Aktiva $count/$limit
-src/entities/shop.lua:1317		cant sell eternal	kan inte sälja eviga grejer
-src/entities/shop.lua:1329		sell cursed	sälj förhäxad
-src/entities/shop.lua:1341		too many dice	för många tärningar
-src/entities/shop.lua:1353		too many trinkets	för mycket krimskrams
-src/entities/shop.lua:1367		too many actives	
-src/entities/shop.lua:1388		pay up	betala
-src/entities/shop.lua:1388		take change	ta växeln
-src/entities/shop.lua:1463		bye	Hej svejs
-src/entities/shop.lua:1521		Reroll - ${current_cost}¥	Kasta om - ${current_cost}¥
+src/entities/shop.lua:1328		cant sell eternal	kan inte sälja eviga grejer
+src/entities/shop.lua:1340		sell cursed	sälj förhäxad
+src/entities/shop.lua:1352		too many dice	för många tärningar
+src/entities/shop.lua:1364		too many trinkets	för mycket krimskrams
+src/entities/shop.lua:1378		too many actives	
+src/entities/shop.lua:1399		pay up	betala
+src/entities/shop.lua:1399		take change	ta växeln
+src/entities/shop.lua:1481		bye	Hej svejs
+src/entities/shop.lua:1539		Reroll - ${current_cost}¥	Kasta om - ${current_cost}¥
 src/entities/tape.lua:453		- web	- webb
 src/entities/title_text.lua:3		DICE HAVE\nNO EYES	TÄRNINGAR HAR\nINGA ÖGON
 src/entities/title_text.lua:5		DICE HAVE\nNÕ EYES	TÄRNINGAR HAR\nINGA ÖGON
@@ -1055,28 +1056,28 @@ src/items.lua:6381		Ate a die!	Åt en tärning!
 src/items.lua:6383		Hungry!	Hungrig!
 src/items.lua:6393		Barnacle	Havstulpan
 src/items.lua:6394		+1 § per 10 § held at the start of each level	+1 § per 10 § du har i början av varje nivå
-src/items.lua:6417		Ball Gag	Munkavle
-src/items.lua:6418		Dice pip becomes 1	Tärningens prickvärde blir 1
-src/items.lua:6436		Peanut	Jordnöt
-src/items.lua:6437		Dice pip becomes 2	Tärningens prickvärde blir 2
-src/items.lua:6455		Wood Sorrel	Harsyra
-src/items.lua:6456		Dice pip becomes 3	Tärningens prickvärde blir 3
-src/items.lua:6474		Picture Frame	Tavelram
-src/items.lua:6475		Dice pip becomes 4	Tärningens prickvärde blir 4
-src/items.lua:6493		Paper Star	Pappersstjärna
-src/items.lua:6494		Dice pip becomes 5	Tärningens prickvärde blir 5
-src/items.lua:6512		Honeycomb	Vaxkaka
-src/items.lua:6513		Dice pip becomes 6	Tärningens prickvärde blir 6
-src/items.lua:6532		Scrambled Eggs	Äggröra
-src/items.lua:6533		Dice pip becomes ???	Tärningens prickvärde blir ???
-src/items.lua:6560		Maths Test	Matteprov
-src/items.lua:6563		Spawn 0-6 random numeracy foods	Skapa 0-6 slumpmässiga siffersnacks
-src/items.lua:6593		Result: $grade / $total	Resultat: $grade / $total
-src/items.lua:6604		Clown Shoes	Clownskor
-src/items.lua:6607		Nudge all dice either -1 or +3 pips	Ändra alla tärningar med antingen -1 eller +3 prickar
-src/items.lua:6616 (+1 others)		roll dice first	kasta tärningarna först
-src/items.lua:6634		Bamboozle	Villervalla
-src/items.lua:6637		Nudge all dice individually between +0 and +2 pips.	Öka varje tärning med mellan +0 och +2 prickar.
+src/items.lua:6427		Ball Gag	Munkavle
+src/items.lua:6428		Dice pip becomes 1	Tärningens prickvärde blir 1
+src/items.lua:6446		Peanut	Jordnöt
+src/items.lua:6447		Dice pip becomes 2	Tärningens prickvärde blir 2
+src/items.lua:6465		Wood Sorrel	Harsyra
+src/items.lua:6466		Dice pip becomes 3	Tärningens prickvärde blir 3
+src/items.lua:6484		Picture Frame	Tavelram
+src/items.lua:6485		Dice pip becomes 4	Tärningens prickvärde blir 4
+src/items.lua:6503		Paper Star	Pappersstjärna
+src/items.lua:6504		Dice pip becomes 5	Tärningens prickvärde blir 5
+src/items.lua:6522		Honeycomb	Vaxkaka
+src/items.lua:6523		Dice pip becomes 6	Tärningens prickvärde blir 6
+src/items.lua:6542		Scrambled Eggs	Äggröra
+src/items.lua:6543		Dice pip becomes ???	Tärningens prickvärde blir ???
+src/items.lua:6570		Maths Test	Matteprov
+src/items.lua:6573		Spawn 0-6 random numeracy foods	Skapa 0-6 slumpmässiga siffersnacks
+src/items.lua:6603		Result: $grade / $total	Resultat: $grade / $total
+src/items.lua:6614		Clown Shoes	Clownskor
+src/items.lua:6617		Nudge all dice either -1 or +3 pips	Ändra alla tärningar med antingen -1 eller +3 prickar
+src/items.lua:6626 (+1 others)		roll dice first	kasta tärningarna först
+src/items.lua:6644		Bamboozle	Villervalla
+src/items.lua:6647		Nudge all dice individually between +0 and +2 pips.	Öka varje tärning med mellan +0 och +2 prickar.
 src/keybinds.lua:3 (+2 others)		Roll	Kasta
 src/keybinds.lua:4 (+2 others)		Score	Ta poäng
 src/keybinds.lua:5 (+1 others)		BANK	SÄKRA
@@ -1148,15 +1149,16 @@ src/special_conditions.lua:245		Three Pair	Trepar
 src/special_conditions.lua:256		Flush	Färg
 src/special_conditions.lua:273		Straight Flush	Färgstege
 src/special_conditions.lua:315		Triple 7	Trippel-7
-src/special_conditions.lua:329		JACKPOT	JACKPOTT
-src/special_conditions.lua:330		gain a gold star	få en guldstjärna
-src/special_conditions.lua:338		Triple 8	Trippel-8
-src/special_conditions.lua:351		BLESSED 	VÄLSIGNAD
-src/special_conditions.lua:352		-1 bust	-1 nit
-src/special_conditions.lua:360		Lucky 8	Tur-8
-src/special_conditions.lua:371		Unlucky 13	Otur-13
-src/special_conditions.lua:382		Lucky 88	Tur-88
-src/special_conditions.lua:383		How?	Hur?
+src/special_conditions.lua:342		JACKPOT	JACKPOTT
+src/special_conditions.lua:343		gain a gold star	få en guldstjärna
+src/special_conditions.lua:343		gain a star	
+src/special_conditions.lua:351		Triple 8	Trippel-8
+src/special_conditions.lua:364		BLESSED 	VÄLSIGNAD
+src/special_conditions.lua:365		-1 bust	-1 nit
+src/special_conditions.lua:373		Lucky 8	Tur-8
+src/special_conditions.lua:384		Unlucky 13	Otur-13
+src/special_conditions.lua:395		Lucky 88	Tur-88
+src/special_conditions.lua:396		How?	Hur?
 src/states/catalogue.lua:50 (+7 others)		< back	< tillbaka
 src/states/catalogue.lua:86 (+4 others)		dawn mode	ljust tema
 src/states/catalogue.lua:86 (+4 others)		night mode	mörkt tema
@@ -1185,9 +1187,9 @@ src/states/customisation.lua:461		stretch	sträck
 src/states/customisation.lua:461		squash	tryck ihop
 src/states/customisation.lua:468		Dye	Färg
 src/states/customisation.lua:469		recolour	färga om
-src/states/ending.lua:252 (+6 others)		hit that shit?	ska vi köra skiten?
-src/states/ending.lua:311 (+4 others)		play	spela
-src/states/ending.lua:513 (+4 others)		done	klar
+src/states/ending.lua:256 (+6 others)		hit that shit?	ska vi köra skiten?
+src/states/ending.lua:315 (+4 others)		play	spela
+src/states/ending.lua:523 (+4 others)		done	klar
 src/states/ending_bet.lua:60 (+1 others)		--  Run Summary  --	— Omgångs\nsammanfattning —
 src/states/ending_bet.lua:74 (+1 others)		Level reached:	Nådd nivå:
 src/states/ending_bet.lua:75 (+1 others)		Points scored:	Tagna poäng:
@@ -1247,84 +1249,84 @@ src/states/ending_finale.lua:300		I can't do it	Jag klarar det inte
 src/states/fish_market.lua:92		--  Fish Market  --	--  Fiskmarknad  --
 src/states/fish_market.lua:198		Sell Fish	Sälj fisk
 src/states/fish_market.lua:227		Buy Fish	Köp fisk
-src/states/fish_market.lua:276		Next!	Nästa!
-src/states/game.lua:158 (+1 others)		back	tillbaka
-src/states/game.lua:172		PAUSE II	PAUS II
-src/states/game.lua:180 (+1 others)		Continue	Fortsätt
-src/states/game.lua:184 (+1 others)		Cannot Restart Wager Runs	Kan inte starta om omgångar med vad
-src/states/game.lua:187		Restart	Starta om
-src/states/game.lua:189		Restart the run from scratch\nand lose all gained stars?	Starta om spelomgången från början\noch förlora alla intjänade stjärnor?
-src/states/game.lua:195 (+3 others)		Options	Inställningar
-src/states/game.lua:203		Save and Quit	Spara och Avsluta
-src/states/game.lua:204		(Cant Save Right Now)	(Kan inte spara just nu)
-src/states/game.lua:209		No escape	Ingen utväg
-src/states/game.lua:212		Skip Tutorial	Skippa introt
-src/states/game.lua:212		Abandon	Ge upp
-src/states/game.lua:220		Quit to menu and lose all gained stars?	Gå till menyn och förlora alla intjänade stjärnor?
-src/states/game.lua:225		No way out	Ingen utväg
-src/states/game.lua:536		secure the points\nend the turn\nrecharge character power\nclear momentum	säkra poängen\navsluta rundan\nladda karaktärens kraft\nnollställ flytet
-src/states/game.lua:641		you must have some points to bank	du måste ha poäng för att säkra dem
-src/states/game.lua:743		momentum: ${amount}	flyt: ${amount}
-src/states/game.lua:748		adds extra ${momentum} points and mult	ger ${momentum} extra poäng och multi
-src/states/game.lua:933		Losing all Busts ends the turn.\nBusts refill at the start of each Turn	När alla nitar är slut avslutas rundan.\nNitar fylls på i början av varje runda
-src/states/game.lua:937		Blocks up to ${count} busts, disappears when damaged	Blockerar upp till ${count} nitar, försvinner vid skada
-src/states/game.lua:956		ALL BUST BLOCKED	ALLA NITAR BLOCKERADE
-src/states/game.lua:972		SHIELD OVERLOADED	SKÖLD ÖVERBELASTAD
-src/states/game.lua:973		${count} BUSTS BLOCKED	${count} NITAR BLOCKERADE
-src/states/game.lua:973		${count} BUST BLOCKED	${count} NIT BLOCKERAD
-src/states/game.lua:1023		wager ${amount} ¤	satsa ${amount} ¤
-src/states/game.lua:1026		${STARS} Stars Unbanked	${STARS} osäkrade stjärnor
-src/states/game.lua:1028		bank stars after each nightmare level or win the run to secure them	säkra stjärnor efter varje mardrömsnivå eller vinn spelomgången för att behålla dem
-src/states/game.lua:1109		praying...	ber...
-src/states/game.lua:1109		pray	be
-src/states/game.lua:1187		Losing all Turns ends the game.\nTurns refill at the start of each level.	När alla rundor är slut är spelet över.\nRundor fylls på i början av varje nivå.
-src/states/game.lua:1463 (+1 others)		MERGED	SAMMANSLAGET
-src/states/game.lua:1670		pause	paus
-src/states/game.lua:1961 (+2 others)		Level $level/$count $name	Nivå $level/$count $name
-src/states/game.lua:2013		NIGHTMARE LEVEL	MARDRÖMSNIVÅ
-src/states/game.lua:2135 (+1 others)		Rift	Reva
-src/states/game.lua:2321		this coin is an affront to life itself	detta mynt är en skymf mot livet självt
-src/states/game.lua:2322		this die is an affront to life itself	denna tärning är en skymf mot livet självt
-src/states/game.lua:2323		we shall not suffer such an unholy thing	vi skall inte tåla något så oheligt
-src/states/game.lua:2324		thou shalt not shy from risk	du skall inte rygga för risker
-src/states/game.lua:2325		you thought you could get away with this?	trodde du att du skulle komma undan med det här?
-src/states/game.lua:2326		extremely naughty	oerhört olydigt
-src/states/game.lua:2329	dialogue	no downside not allowed	inga nackdelar är inte tillåtet
-src/states/game.lua:2347	dialogue	WHAT	VA
-src/states/game.lua:2369		refilled	påfyllt
-src/states/game.lua:2396		LAST TURN	SISTA RUNDAN
-src/states/game.lua:2515		- Out Of Dice -	- Slut på tärningar -
-src/states/game.lua:2516		never	aldrig
-src/states/game.lua:2518		Looks like you're cooked\n\nGive up?	Det ser kört för dig\n\nGe upp?
-src/states/game.lua:2668		INSTANT WIPE	DIREKT BOM
-src/states/game.lua:2669		${rolled} OUT OF ${rolled} DICE ROLLED BUST	${rolled} AV ${rolled} TÄRNINGAR SLOG NIT
-src/states/game.lua:2686		W I P E	B O M
-src/states/game.lua:3118		SKIP ${pip}	SKIPPA ${pip}
-src/states/game.lua:3132		SKIP LOOPED	SKIPPA RUNT
-src/states/game.lua:3362		Level Complete	Nivå avklarad
-src/states/game.lua:3403		Overshoot! +${amount} stars	Med råge! +${amount} stjärnor
-src/states/game.lua:3436		Level Coins	Nivåmynt
-src/states/game.lua:3447		Extra Turn Coins	Mynt för extra rundor
-src/states/game.lua:3459		Combine Coins	Kombomynt
-src/states/game.lua:3476		Wager bonus! +${amount} stars	Insatsbonus! +${amount} stjärnor
-src/states/game.lua:3526		--  Level ${number} Complete!  --	--  Nivå ${number} avklarad!  --
-src/states/game.lua:3542		Score:	Poäng:
-src/states/game.lua:3544		Reward:	Belöning:
-src/states/game.lua:3545		Extra turns:	Extra rundor:
-src/states/game.lua:3546		Wager bonus:	Insatsbonus:
-src/states/game.lua:3547		Overshoot:	Överskott:
-src/states/game.lua:3549		Total:	Totalt:
-src/states/game.lua:3648		don't lose it	tappa inte bort den
-src/states/game.lua:3648		Soul on line	Själen på spel
-src/states/game.lua:3655		¤${BET} wagered	¤${BET} satsade
-src/states/game.lua:3659		¤ Banked	¤ säkrade
-src/states/game.lua:3660		Bank ¤${KEPT}?	Säkra ¤${KEPT}?
-src/states/game.lua:3661		Win To Bank ¤	Vinn för att säkra ¤
-src/states/game.lua:3662		Bank ¤ in ${LEVELS} lvl	Säkra ¤ om ${LEVELS} niv.
-src/states/game.lua:3676		Secure your Stars for the run\nyou won't be able to gain more this run	Säkra dina stjärnor för spelomgången\ndu kan inte tjäna fler under denna spelomgång
-src/states/game.lua:3678		Stars already banked this run	Stjärnorna är redan säkrade denna spelomgång
-src/states/game.lua:3680		Securing Stars available after each nightmare level	Du kan säkra stjärnor efter varje mardrömsnivå
-src/states/game.lua:3741 (+7 others)		no	nej
+src/states/fish_market.lua:312		Next!	Nästa!
+src/states/game.lua:162 (+1 others)		back	tillbaka
+src/states/game.lua:176		PAUSE II	PAUS II
+src/states/game.lua:184 (+1 others)		Continue	Fortsätt
+src/states/game.lua:188 (+1 others)		Cannot Restart Wager Runs	Kan inte starta om omgångar med vad
+src/states/game.lua:191		Restart	Starta om
+src/states/game.lua:193		Restart the run from scratch\nand lose all gained stars?	Starta om spelomgången från början\noch förlora alla intjänade stjärnor?
+src/states/game.lua:199 (+3 others)		Options	Inställningar
+src/states/game.lua:207		Save and Quit	Spara och Avsluta
+src/states/game.lua:208		(Cant Save Right Now)	(Kan inte spara just nu)
+src/states/game.lua:213		No escape	Ingen utväg
+src/states/game.lua:216		Skip Tutorial	Skippa introt
+src/states/game.lua:216		Abandon	Ge upp
+src/states/game.lua:224		Quit to menu and lose all gained stars?	Gå till menyn och förlora alla intjänade stjärnor?
+src/states/game.lua:229		No way out	Ingen utväg
+src/states/game.lua:540		secure the points\nend the turn\nrecharge character power\nclear momentum	säkra poängen\navsluta rundan\nladda karaktärens kraft\nnollställ flytet
+src/states/game.lua:645		you must have some points to bank	du måste ha poäng för att säkra dem
+src/states/game.lua:747		momentum: ${amount}	flyt: ${amount}
+src/states/game.lua:752		adds extra ${momentum} points and mult	ger ${momentum} extra poäng och multi
+src/states/game.lua:937		Losing all Busts ends the turn.\nBusts refill at the start of each Turn	När alla nitar är slut avslutas rundan.\nNitar fylls på i början av varje runda
+src/states/game.lua:941		Blocks up to ${count} busts, disappears when damaged	Blockerar upp till ${count} nitar, försvinner vid skada
+src/states/game.lua:960		ALL BUST BLOCKED	ALLA NITAR BLOCKERADE
+src/states/game.lua:976		SHIELD OVERLOADED	SKÖLD ÖVERBELASTAD
+src/states/game.lua:977		${count} BUSTS BLOCKED	${count} NITAR BLOCKERADE
+src/states/game.lua:977		${count} BUST BLOCKED	${count} NIT BLOCKERAD
+src/states/game.lua:1027		wager ${amount} ¤	satsa ${amount} ¤
+src/states/game.lua:1030		${STARS} Stars Unbanked	${STARS} osäkrade stjärnor
+src/states/game.lua:1032		bank stars after each nightmare level or win the run to secure them	säkra stjärnor efter varje mardrömsnivå eller vinn spelomgången för att behålla dem
+src/states/game.lua:1113		praying...	ber...
+src/states/game.lua:1113		pray	be
+src/states/game.lua:1191		Losing all Turns ends the game.\nTurns refill at the start of each level.	När alla rundor är slut är spelet över.\nRundor fylls på i början av varje nivå.
+src/states/game.lua:1469 (+1 others)		MERGED	SAMMANSLAGET
+src/states/game.lua:1678		pause	paus
+src/states/game.lua:1969 (+2 others)		Level $level/$count $name	Nivå $level/$count $name
+src/states/game.lua:2021		NIGHTMARE LEVEL	MARDRÖMSNIVÅ
+src/states/game.lua:2143 (+1 others)		Rift	Reva
+src/states/game.lua:2329		this coin is an affront to life itself	detta mynt är en skymf mot livet självt
+src/states/game.lua:2330		this die is an affront to life itself	denna tärning är en skymf mot livet självt
+src/states/game.lua:2331		we shall not suffer such an unholy thing	vi skall inte tåla något så oheligt
+src/states/game.lua:2332		thou shalt not shy from risk	du skall inte rygga för risker
+src/states/game.lua:2333		you thought you could get away with this?	trodde du att du skulle komma undan med det här?
+src/states/game.lua:2334		extremely naughty	oerhört olydigt
+src/states/game.lua:2337	dialogue	no downside not allowed	inga nackdelar är inte tillåtet
+src/states/game.lua:2355	dialogue	WHAT	VA
+src/states/game.lua:2377		refilled	påfyllt
+src/states/game.lua:2404		LAST TURN	SISTA RUNDAN
+src/states/game.lua:2523		- Out Of Dice -	- Slut på tärningar -
+src/states/game.lua:2524		never	aldrig
+src/states/game.lua:2526		Looks like you're cooked\n\nGive up?	Det ser kört för dig\n\nGe upp?
+src/states/game.lua:2683		INSTANT WIPE	DIREKT BOM
+src/states/game.lua:2684		${rolled} OUT OF ${rolled} DICE ROLLED BUST	${rolled} AV ${rolled} TÄRNINGAR SLOG NIT
+src/states/game.lua:2701		W I P E	B O M
+src/states/game.lua:3133		SKIP ${pip}	SKIPPA ${pip}
+src/states/game.lua:3147		SKIP LOOPED	SKIPPA RUNT
+src/states/game.lua:3377		Level Complete	Nivå avklarad
+src/states/game.lua:3418		Overshoot! +${amount} stars	Med råge! +${amount} stjärnor
+src/states/game.lua:3451		Level Coins	Nivåmynt
+src/states/game.lua:3462		Extra Turn Coins	Mynt för extra rundor
+src/states/game.lua:3474		Combine Coins	Kombomynt
+src/states/game.lua:3491		Wager bonus! +${amount} stars	Insatsbonus! +${amount} stjärnor
+src/states/game.lua:3541		--  Level ${number} Complete!  --	--  Nivå ${number} avklarad!  --
+src/states/game.lua:3557		Score:	Poäng:
+src/states/game.lua:3559		Reward:	Belöning:
+src/states/game.lua:3560		Extra turns:	Extra rundor:
+src/states/game.lua:3561		Wager bonus:	Insatsbonus:
+src/states/game.lua:3562		Overshoot:	Överskott:
+src/states/game.lua:3564		Total:	Totalt:
+src/states/game.lua:3663		don't lose it	tappa inte bort den
+src/states/game.lua:3663		Soul on line	Själen på spel
+src/states/game.lua:3670		¤${BET} wagered	¤${BET} satsade
+src/states/game.lua:3674		¤ Banked	¤ säkrade
+src/states/game.lua:3675		Bank ¤${KEPT}?	Säkra ¤${KEPT}?
+src/states/game.lua:3676		Win To Bank ¤	Vinn för att säkra ¤
+src/states/game.lua:3677		Bank ¤ in ${LEVELS} lvl	Säkra ¤ om ${LEVELS} niv.
+src/states/game.lua:3691		Secure your Stars for the run\nyou won't be able to gain more this run	Säkra dina stjärnor för spelomgången\ndu kan inte tjäna fler under denna spelomgång
+src/states/game.lua:3693		Stars already banked this run	Stjärnorna är redan säkrade denna spelomgång
+src/states/game.lua:3695		Securing Stars available after each nightmare level	Du kan säkra stjärnor efter varje mardrömsnivå
+src/states/game.lua:3756 (+7 others)		no	nej
 src/states/game_setup.lua:161		play!	spela!
 src/states/game_setup.lua:164		need ${stars} ¤	behöver ${stars} ¤
 src/states/game_setup.lua:197		the young will inherit the earth	de unga skall ärva jorden
@@ -1448,7 +1450,7 @@ src/states/title.lua:266		Play	Spela
 src/states/title.lua:270		feeling lucky?	känner du dig tursam?
 src/states/title.lua:290 (+1 others)		Tutorial	Intro
 src/states/title.lua:297 (+1 others)		learn to play	lär dig spela
-src/states/title.lua:301		Star Guts	Stjärntarmen
+src/states/title.lua:301 (+1 others)		Star Guts	Stjärntarmen
 src/states/title.lua:305		unlock stuff	lås upp grejer
 src/states/title.lua:369 (+1 others)		game setup	spelupplägg
 src/states/title.lua:374 (+1 others)		Quit	Avsluta
@@ -1460,21 +1462,25 @@ src/states/title.lua:634		Welcome To 1.0!	Välkommen till 1.0!
 src/states/title.lua:635		thanks so much for supporting the game ♥\nyou are looking fabulous today\n\nlots has changed since early access\nwe recommend starting 1.0 with a fresh save, but its up to you	tack så mycket för att du stöttar spelet ♥\ndu är strålande fin idag\n\nmycket har ändrats sedan early access\nvi rekommenderar att börja 1.0 med en ny sparfil, men du bestämmer
 src/states/title.lua:636		sure, delete it!	visst, radera den!
 src/states/title.lua:637		yikes, no thanks	oj då, nej tack
-src/states/unlock.lua:83		representations are still solidifying - physical form is meaningless - you're imagining it	gestalterna tar fortfarande form - fysisk form saknar betydelse - du inbillar dig
-src/states/unlock.lua:100 (+3 others)		SNACK	SNACKS
-src/states/unlock.lua:195		Upgrades	Uppgraderingar
-src/states/unlock.lua:196		buy upgrades with ¤	köp uppgraderingar med ¤
-src/states/unlock.lua:214		you have to do something to unlock this :)	du måste göra något för att låsa upp detta :)
-src/states/unlock.lua:216		coming in a future update <3	kommer i en framtida uppdatering <3
-src/states/unlock.lua:219		only available in the full game <3	finns bara i hela spelet <3
-src/states/unlock.lua:223		debug: 	felsökning:
-src/states/unlock.lua:243		playable character	spelbar karaktär
-src/states/unlock.lua:253		new depths	nya djup
-src/states/unlock.lua:556		feed	mata
-src/states/unlock.lua:625 (+1 others)		ban	bannlys
-src/states/unlock.lua:674		Customise	Anpassa
-src/states/unlock.lua:1040		Tape Worm	Binnikemask
-src/states/unlock.lua:1041		gold in, pink out	guld in, rosa ut
+src/states/unlock.lua:84		representations are still solidifying - physical form is meaningless - you're imagining it	gestalterna tar fortfarande form - fysisk form saknar betydelse - du inbillar dig
+src/states/unlock.lua:101 (+3 others)		SNACK	SNACKS
+src/states/unlock.lua:197		buy upgrades with ¤	köp uppgraderingar med ¤
+src/states/unlock.lua:215		you have to do something to unlock this :)	du måste göra något för att låsa upp detta :)
+src/states/unlock.lua:217		coming in a future update <3	kommer i en framtida uppdatering <3
+src/states/unlock.lua:220		only available in the full game <3	finns bara i hela spelet <3
+src/states/unlock.lua:224		debug: 	felsökning:
+src/states/unlock.lua:244		playable character	spelbar karaktär
+src/states/unlock.lua:254		new depths	nya djup
+src/states/unlock.lua:358		${got}/${total} unlocked	
+src/states/unlock.lua:362		${percent}% complete	
+src/states/unlock.lua:384		+${count} more	
+src/states/unlock.lua:388		banned items	
+src/states/unlock.lua:391		nothing banned	
+src/states/unlock.lua:596		feed	mata
+src/states/unlock.lua:726		ban list	
+src/states/unlock.lua:759		Customise	Anpassa
+src/states/unlock.lua:1125		Tape Worm	Binnikemask
+src/states/unlock.lua:1126		gold in, pink out	guld in, rosa ut
 src/sync_scoreboards.lua:16		Most Stars	Flest stjärnor
 src/sync_scoreboards.lua:21		stars held	innehavda stjärnor
 src/sync_scoreboards.lua:29		Highest Level	Högsta nivå
@@ -1495,6 +1501,10 @@ src/sync_scoreboards.lua:120		runs	spelomgångar
 src/sync_scoreboards.lua:144		luck	tur
 src/sync_scoreboards.lua:183		999. you	
 src/sync_scoreboards.lua:215 (+1 others)	dialogue	you	du
+src/ui/bans_panel.lua:89	ui	Active Unlocked	
+src/ui/bans_panel.lua:90	ui	Banned	
+src/ui/bans_panel.lua:198 (+2 others)		ban	bannlys
+src/ui/bans_panel.lua:198		unban	
 src/ui/character_body.lua:306 (+2 others)	ui	LOCKED	LÅST
 src/ui/combination_table.lua:34 (+1 others)	ui	flush	färg
 src/ui/combination_table.lua:51	ui	Combinations	Kombos
