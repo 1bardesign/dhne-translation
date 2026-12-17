@@ -1,0 +1,1534 @@
+location	extra context	en	it
+src/are_you_sure.lua:14 (+3 others)		Are you sure?	Confermi?
+src/are_you_sure.lua:15 (+12 others)		yes	sì
+src/are_you_sure.lua:17		really?	davvero?
+src/board_unlocks.lua:7		chill vibes	relax totale
+src/board_unlocks.lua:17		the real game begins	il vero gioco inizia
+src/board_unlocks.lua:27		something smells fishy	c'è puzza di pesce
+src/board_unlocks.lua:48		all in	tutto o niente
+src/boards/easy.lua:2		Shallows	Secche
+src/boards/easy.lua:3		Chill Vibes. Short run, extra bust limit.	Relax totale. Partita breve, limite di sballi extra.
+src/boards/easy.lua:4		the friendliest pond around	lo stagno più amichevole che ci sia
+src/boards/fish_board.lua:2		The Bay	La Baia
+src/boards/fish_board.lua:3		Smells Fishy	Puzza di pesce
+src/boards/fish_board.lua:4		come for the fish, stay for the fish	vieni per il pesce, resta per il pesce
+src/boards/normal.lua:2		Lands Adrift	Terre alla deriva
+src/boards/normal.lua:3		Real game begins.	Il vero gioco inizia.
+src/boards/normal.lua:4		you'll never want to leave	non vorrai più andartene
+src/boards/rift.lua:3		Decide how deep you can go.	Decidi quanto in fondo puoi spingerti.
+src/boards/rift.lua:4		please mind the gap	attenzione al vuoto
+src/boards/the_end.lua:2		The End	La Fine
+src/boards/the_end.lua:3		This is it.	Ci siamo.
+src/boards/the_end.lua:4		thank you for visiting	grazie della visita
+src/character_unlocks.lua:10		the crown hung heavy from before he was born	la corona gli pesava già prima di nascere
+src/character_unlocks.lua:21		tries her best	ci mette tutto l'impegno
+src/character_unlocks.lua:31		likes watching you bust	adora vederti sballare
+src/character_unlocks.lua:42		just a dude	un tizio qualunque
+src/character_unlocks.lua:53		gets away with it	la fa sempre franca
+src/character_unlocks.lua:63		god's strongest warrior	la guerriera più forte di dio
+src/character_unlocks.lua:74		woof	bau
+src/character_unlocks.lua:84 (+1 others)	dialogue	woof?	bau?
+src/character_unlocks.lua:95		he's so cool	è troppo figo
+src/character_unlocks.lua:105		slimy	viscido
+src/character_unlocks.lua:115		say aaaaaaaa	di' aaaaaaaa
+src/character_unlocks.lua:131		Plasticine	Plastilina
+src/character_unlocks.lua:132		like putty in your hands\ncharacter customisation option	come creta nelle tue mani\nopzione di personalizzazione del personaggio
+src/character_unlocks.lua:145		Wagers	Scommesse
+src/character_unlocks.lua:146		wager ¤ to increase difficulty and reward	scommetti ¤ per aumentare difficoltà e ricompensa
+src/characters/anais.lua:2		Anais	Anais
+src/characters/anais.lua:39		Biblically Accurate	Biblicamente accurata
+src/characters/anais.lua:57 (+11 others)		${count} levels til the end	${count} livelli alla fine
+src/characters/anais.lua:60 (+11 others)	dialogue	The teeth trail will lead you to her	La scia di denti ti condurrà da lei
+src/characters/anais.lua:62	dialogue	Kill what you love	Uccidi ciò che ami
+src/characters/anais.lua:78	dialogue	Not yet	Non ancora
+src/characters/anais.lua:80		Rise again for $cost ¤. Something will follow you back.	Risorgi per $cost ¤. Qualcosa ti seguirà al ritorno.
+src/characters/anais.lua:83 (+9 others)		Yes	Sì
+src/characters/anais.lua:84 (+9 others)		No	No
+src/characters/anais.lua:86	dialogue	Rest then	Riposa, allora
+src/characters/anais.lua:99	dialogue	Be not afraid	Non temere
+src/characters/business_fish.lua:2		Business Fish	Pesce d'Affari
+src/characters/business_fish.lua:34		Promotion	Promozione
+src/characters/business_fish.lua:41		Gains	Guadagni
+src/characters/business_fish.lua:75 (+1 others)	dialogue	You're playing shallows?	Giochi nelle Secche?
+src/characters/business_fish.lua:76 (+1 others)	dialogue	This ain't it	Non ci siamo
+src/characters/business_fish.lua:77 (+1 others)	dialogue	Take me into deep waters baby.	Portami in acque profonde, baby.
+src/characters/business_fish.lua:79	dialogue	Tuff' day in fish business	Giornata dura nel business del pesce
+src/characters/business_fish.lua:105	dialogue	Let's talk business	Parliamo d'affari
+src/characters/business_fish.lua:107		I'll revive you for $cost ¤ and $amount dues, payable later.	Ti rianimo per $cost ¤ e $amount rate, da pagare più avanti.
+src/characters/business_fish.lua:114	dialogue	Bad investment	Pessimo investimento
+src/characters/business_fish.lua:126	dialogue	Pleasure doing business	Un piacere fare affari con te
+src/characters/cool_fish.lua:2		Cool Fish	Pesce Figo
+src/characters/cool_fish.lua:35		Good Ol' Herrington	Il caro vecchio Herrington
+src/characters/cool_fish.lua:42		Winter Fit	Look invernale
+src/characters/cool_fish.lua:49		Ciggy	Sigaretta
+src/characters/cool_fish.lua:90	dialogue	Oh, this jacket?\nIt was 3000¥	Oh, questa giacca?\nL'ho pagata 3000¥
+src/characters/cool_fish.lua:91	dialogue	It's from Japan yeah	Sì, viene dal Giappone
+src/characters/cool_fish.lua:112	dialogue	Nice coins	Belle monete
+src/characters/cool_fish.lua:114		I'll revive you for all your $yen ¥ and $cost ¤	Ti rianimo per tutti i tuoi $yen ¥ e $cost ¤
+src/characters/cool_fish.lua:121	dialogue	Uncool	Poco figo
+src/characters/cool_fish.lua:134	dialogue	Stay cool	Resta figo
+src/characters/dog.lua:2		Dog	Cane
+src/characters/dog.lua:35		So Fancy	Che eleganza
+src/characters/dog.lua:42		Stick	Bastone
+src/characters/god.lua:11	dialogue	unworthy	non sei all'altezza
+src/characters/god.lua:15	dialogue	fall back	mi tiro indietro
+src/characters/god.lua:34	dialogue	begone	vattene
+src/characters/god.lua:40		wager your soul	scommetti la tua anima
+src/characters/god.lua:41		Wager your Soul?	Scommettere la tua anima?
+src/characters/god.lua:42		You are wagering your soul.\nIf you lose, your save is gone forever.	Stai scommettendo la tua anima.\nSe perdi, il tuo salvataggio sparirà per sempre.
+src/characters/god.lua:51	dialogue	i hope you are feeling lucky	spero che la fortuna sia dalla tua
+src/characters/god.lua:70		but you have earned nothing	ma non hai guadagnato nulla
+src/characters/god.lua:72		but you need ${stars} ¤	ma ti servono ${stars} ¤
+src/characters/god.lua:77		wager a gold ¤	scommetti una ¤ d'oro
+src/characters/god.lua:79		wager ${stars} ¤	scommetti ${stars} ¤
+src/characters/god.lua:81		wager all ${stars} ¤ and ${gold} gold ¤	scommetti tutte le ${stars} ¤ e ${gold} ¤ d'oro
+src/characters/god.lua:83		wager all ${stars} ¤	scommetti tutte le ${stars} ¤
+src/characters/god.lua:85		wager all ${gold} gold ¤	scommetti tutte le ${gold} ¤ d'oro
+src/characters/god.lua:87		wager everything	scommetti tutto
+src/characters/god.lua:97	dialogue	you always were my bravest child	sei sempre stata la mia creatura più coraggiosa
+src/characters/god.lua:102		God?	Dio?
+src/characters/god.lua:135	dialogue	cheating? me? god?	barare? con me? con dio?
+src/characters/god.lua:136	dialogue	i appreciate the boldness	apprezzo l'audacia
+src/characters/god.lua:137	dialogue	it will not work again	non funzionerà una seconda volta
+src/characters/god.lua:161	dialogue	no tickle	niente solletico
+src/characters/god.lua:288		i demand commitment	esigo impegno
+src/characters/god.lua:292		show me what you have earned	mostrami cosa hai guadagnato
+src/characters/god.lua:296		give me everything	dammi tutto
+src/characters/god.lua:298		do you have what it takes?	hai quello che serve?
+src/characters/god.lua:302		you are never getting out of here	non uscirai mai di qui
+src/characters/god.lua:349		i always believed in you	ho sempre creduto in te
+src/characters/guy.lua:2		Guy	Tizio
+src/characters/guy.lua:46		Eye Wide Open	Occhio spalancato
+src/characters/guy.lua:69	dialogue	Reach level 7 to break free!	Arriva al livello 7 per liberarti!
+src/characters/guy.lua:71	dialogue	Reach level 10 to break free!	Arriva al livello 10 per liberarti!
+src/characters/guy.lua:99	dialogue	Keep riding?	Continuiamo la corsa?
+src/characters/guy.lua:101	dialogue	I'll revive you for $cost ¤ and one passive item	Ti rianimo per $cost ¤ e un oggetto passivo
+src/characters/guy.lua:107	dialogue	Live your truth	Vivi la tua verità
+src/characters/guy.lua:120	dialogue	Ride on	Si riparte
+src/characters/hotdog.lua:2		Hot Dawg	Hot Dawg
+src/characters/hotdog.lua:53		Jalapeno	Jalapeño
+src/characters/hotdog.lua:95	dialogue	Hungry for more?	Hai ancora fame?
+src/characters/hotdog.lua:97		I'll revive you for $cost ¤ and a bad tooth	Ti rianimo per $cost ¤ e un dente cariato
+src/characters/hotdog.lua:103	dialogue	More for me	Più roba per me
+src/characters/hotdog.lua:114	dialogue	Chew carefully	Mastica con attenzione
+src/characters/king_fetus.lua:2		King Foetus	Re Feto
+src/characters/king_fetus.lua:38		Princess	Principessa
+src/characters/king_fetus.lua:45		Lil Bro	Fratellino
+src/characters/king_fetus.lua:78	dialogue	Reach level 7 to escape!	Arriva al livello 7 per scappare!
+src/characters/king_fetus.lua:79 (+1 others)	dialogue	goo goo gaa gaa	gu gu ga ga
+src/characters/king_fetus.lua:81	dialogue	Reach level 10 to escape!	Arriva al livello 10 per scappare!
+src/characters/king_fetus.lua:101	dialogue	go more?	ancora?
+src/characters/king_fetus.lua:103	dialogue	revive for $cost ¤ and 1 max bust	rianimazione per $cost ¤ e 1 sballo max
+src/characters/king_fetus.lua:122	dialogue	glob gob	glob gob
+src/characters/liz.lua:2 (+1 others)		Liz	Liz
+src/characters/liz.lua:30		Off Duty	Fuori servizio
+src/characters/liz.lua:37		Halo	Aureola
+src/characters/liz.lua:77	dialogue	Hey, my love	Ehi, amore mio
+src/characters/liz.lua:78	dialogue	Remember, ${count} levels and you're out of here!	Ricorda, ${count} livelli e sei fuori di qui!
+src/characters/liz.lua:89	dialogue	Ah well	Pazienza
+src/characters/liz.lua:90	dialogue	You'll get it next time!	Andrà meglio la prossima volta!
+src/characters/liz.lua:120	dialogue	...Want to keep going?	...Vuoi continuare?
+src/characters/liz.lua:122	dialogue	I'll revive you for $cost ¤ and one die	Ti rianimo per $cost ¤ e un dado
+src/characters/liz.lua:128	dialogue	Your loss :)	Peggio per te :)
+src/characters/liz.lua:141	dialogue	Hope it's worth it!	Spero che ne valga la pena!
+src/characters/mushroom.lua:2		Srop M.	Srop M.
+src/characters/saimi.lua:2		Saimi	Saimi
+src/characters/saimi.lua:31 (+2 others)	dialogue	Moi	Moi
+src/characters/saimi.lua:32	dialogue	Get past level ${count}, and you're free.	Supera il livello ${count} e avrai la libertà.
+src/characters/shirin.lua:2		Shirin	Shirin
+src/characters/shirin.lua:41		Mermaid	Sirena
+src/characters/shirin.lua:65 (+1 others)	dialogue	Oh. You’re mine now.	Oh. Adesso mi appartieni.
+src/characters/shirin.lua:66	dialogue	I’ll let you go if you reach level 7.	Ti lascerò andare se arrivi al livello 7.
+src/characters/shirin.lua:69	dialogue	I’ll let you go if you reach level 10.	Ti lascerò andare se arrivi al livello 10.
+src/characters/shirin.lua:195	dialogue	Feeling lucky?	Ti senti in vena di fortuna?
+src/characters/shirin.lua:197	dialogue	I'll let you toss a coin to revive you for $cost ¤	Ti lascio lanciare una moneta per rianimarti per $cost ¤
+src/characters/shirin.lua:203	dialogue	RIP	RIP
+src/characters/shirin.lua:213	dialogue	Bad luck...	Che sfortuna...
+src/characters/shirin.lua:221	dialogue	Lucky!	Che fortuna!
+src/characters/tapeworm.lua:2		Tapeworm	Tenia
+src/characters/tooth_fairy.lua:2		Tooth Fairy	Fatina dei Denti
+src/characters/tooth_fairy.lua:32		Cavity	Carie
+src/characters/tooth_fairy.lua:58	dialogue	Reach level 7 and I'll leave your teeth alone.	Arriva al livello 7 e lascerò in pace i tuoi denti.
+src/characters/tooth_fairy.lua:60	dialogue	Reach level 10 and I'll leave your teeth alone.	Arriva al livello 10 e lascerò in pace i tuoi denti.
+src/characters/tutorial_character.lua:49	dialogue	Hi! Welcome!	Ciao! Benvenuti!
+src/characters/tutorial_character.lua:50	dialogue	You're dead!	Hai tirato le cuoia!
+src/characters/tutorial_character.lua:51	dialogue	Or asleep!	O stai dormendo!
+src/characters/tutorial_character.lua:52	dialogue	... Either way, you won't remember this :)	... In ogni caso, non te ne ricorderai :)
+src/characters/tutorial_character.lua:53	dialogue	Now let's play.\nRoll the dice.	Ora giochiamo.\nTira i dadi.
+src/characters/tutorial_character.lua:70	dialogue	Good. You gained some points.	Bene. Hai guadagnato qualche punto.
+src/characters/tutorial_character.lua:71	dialogue	They're not safe until you BANK them.	Non sono al sicuro finché non li INCASSI.
+src/characters/tutorial_character.lua:72	dialogue	You have ${TURNS} Turns to reach your goal.\nBANKing ends your Turn.	Hai ${TURNS} turni per raggiungere l'obiettivo.\nINCASSARE termina il turno.
+src/characters/tutorial_character.lua:76	dialogue	Bigger combos give you exponentially bigger rewards.	Le combo più grandi danno ricompense esponenzialmente più grandi.
+src/characters/tutorial_character.lua:80		<- See what combos are available up here	<- Qui sopra vedi le combo disponibili
+src/characters/tutorial_character.lua:94	dialogue	Roll blank dice and keep going!	Tira i dadi bianchi e continua!
+src/characters/tutorial_character.lua:106	dialogue	Oh also, you can hold and drag Left Click to box select	Ah, puoi anche tenere premuto e trascinare il clic sinistro per selezionare un'area
+src/characters/tutorial_character.lua:118	dialogue	Each time you Score more Combos in a Turn, you gain Momentum	Ogni volta che segni più combo in un turno, guadagni slancio
+src/characters/tutorial_character.lua:119	dialogue	Momentum gives you extra Points and Mult on your next Score	Lo slancio ti dà punti e molt extra al prossimo punteggio
+src/characters/tutorial_character.lua:120	dialogue	Your momentum is reset to zero at the start of each Turn.	Il tuo slancio torna a zero all'inizio di ogni turno.
+src/characters/tutorial_character.lua:132	dialogue	You've hit the target!	Hai raggiunto l'obiettivo!
+src/characters/tutorial_character.lua:133	dialogue	BANK your Points to complete the level.	INCASSA i punti per completare il livello.
+src/characters/tutorial_character.lua:143	dialogue	You made it through the first level!	Hai superato il primo livello!
+src/characters/tutorial_character.lua:144	dialogue	Between levels, you'll visit The Shop, buy Trinkets, Snacks and Spells.\nAll the fun stuff.	Tra un livello e l'altro visiterai il Negozio e comprerai Ninnoli, Spuntini e Incantesimi.\nTutta la roba divertente.
+src/characters/tutorial_character.lua:161		combo	combo
+src/characters/tutorial_character.lua:162	dialogue	That's a ${combo_label}!	Combo trovata: ${combo_label}!
+src/characters/tutorial_character.lua:163	dialogue	Select and score it!	Selezionala e segna i punti!
+src/characters/tutorial_character.lua:175	dialogue	Nice, those Points are safe now.	Bene, quei punti ora sono al sicuro.
+src/characters/tutorial_character.lua:176	dialogue	BANK refilled your Bust meter.	INCASSARE ha ricaricato l'indicatore di sballo.
+src/characters/tutorial_character.lua:179	dialogue	You have $TURNS BANKS left, so make sure you only BANK when you need to!	Ti restano $TURNS INCASSI, quindi INCASSA solo quando serve!
+src/characters/tutorial_character.lua:192	dialogue	Red sides are BUST! If you roll too many, you will WIPE!	Le facce rosse sono SBALLI! Se ne tiri troppi, subisci un CROLLO!
+src/characters/tutorial_character.lua:198		<- BUST meter here	<- Qui c'è l'indicatore di SBALLO
+src/characters/tutorial_character.lua:212	dialogue	One more BUST and you'll WIPE!	Ancora uno SBALLO e subirai un CROLLO!
+src/characters/tutorial_character.lua:213	dialogue	Consider BANKing your points now to keep them safe.	Valuta di INCASSARE ora i tuoi punti per metterli al sicuro.
+src/characters/tutorial_character.lua:225	dialogue	Now that you accumulated some points try banking!	Hai accumulato un po' di punti, ora prova a incassare!
+src/characters/tutorial_character.lua:226	dialogue	Each time you BANK, you use up a Turn.	Ogni volta che INCASSI, consumi un turno.
+src/characters/tutorial_character.lua:227	dialogue	When you run out of Turns, the game ends.	Quando finisci i turni, la partita finisce.
+src/characters/tutorial_character.lua:231		See turns left here ->	Qui vedi i turni rimasti ->
+src/characters/tutorial_character.lua:237		<- Click here to bank	<- Clicca qui per incassare
+src/characters/tutorial_character.lua:248	dialogue	You rolled too many BUSTs!	Hai tirato troppi SBALLI!
+src/characters/tutorial_character.lua:250	dialogue	That's a WIPE! All unbanked Points gone!	È un CROLLO! Tutti i punti non incassati sono persi!
+src/characters/tutorial_character.lua:251	dialogue	Don't worry, it happens.	Niente panico, succede.
+src/characters/tutorial_character.lua:253	dialogue	Next time you should BANK before that happens :)	La prossima volta INCASSA prima che succeda :)
+src/characters/tutorial_character.lua:266	dialogue	Ah. Yeah...	Ah. Già...
+src/characters/tutorial_character.lua:267	dialogue	Instant WIPE	CROLLO istantaneo
+src/characters/tutorial_character.lua:268	dialogue	When ALL DICE you rolled roll BUST, your Turn is over straight away.	Se TUTTI I DADI che hai tirato fanno SBALLO, il turno finisce all'istante.
+src/characters/tutorial_character.lua:269	dialogue	Rolling a single die makes that very likely, but it can happen with any roll!	Tirare un solo dado lo rende molto probabile, ma può succedere con qualsiasi tiro!
+src/characters/tutorial_character.lua:282	dialogue	This is your last turn.	Questo è il tuo ultimo turno.
+src/characters/tutorial_character.lua:283	dialogue	You have to go all in now, no point in BANKing early.	Ora devi rischiare tutto, non ha senso INCASSARE prima.
+src/characters/tutorial_character.lua:284	dialogue	You can still do it!	Puoi ancora farcela!
+src/characters/tutorial_character.lua:294	dialogue	Well, you failed the tutorial.	Beh, hai fallito il tutorial.
+src/characters/tutorial_character.lua:295	dialogue	I'll bring you back this time.	Per questa volta ti riporto indietro.
+src/characters/tutorial_character.lua:299	dialogue	Be better.	Fai di meglio.
+src/characters/tutorial_character.lua:308	dialogue	Welp.	Vabbè.
+src/characters/tutorial_character.lua:309	dialogue	Pretty good for the first go.	Niente male per essere la prima volta.
+src/characters/tutorial_character.lua:311	dialogue	I didn't explain it all but you're a smart cookie.	Non ti ho spiegato tutto, ma sei una persona sveglia.
+src/characters/tutorial_character.lua:312	dialogue	You can figure out the rest.	Il resto lo capirai da te.
+src/characters/tutorial_character.lua:314	dialogue	I'll see you in the real game.	Ci vediamo nel gioco vero.
+src/characters/tutorial_character.lua:315	dialogue	Remember, luck helps. Judgement matters more.	Ricorda: la fortuna aiuta. Il giudizio conta di più.
+src/characters/wizard.lua:2		Wizard	Mago
+src/characters/wizard.lua:43		Soucerer	Salsomante
+src/characters/wizard.lua:50		Archmogus	Arcimogus
+src/characters/wizard.lua:57		Orb	Sfera
+src/characters/wizard.lua:89	dialogue	Get to level 7, and you're free.	Arriva al livello 7 e avrai la libertà.
+src/characters/wizard.lua:92	dialogue	Get to level 10, and you're free.	Arriva al livello 10 e avrai la libertà.
+src/characters/wizard.lua:213	dialogue	Another chance buddy?	Ti va un'altra possibilità?
+src/characters/wizard.lua:215	dialogue	I'll revive you for $cost ¤ and difficulty increase.	Ti rianimo per $cost ¤ e un aumento di difficoltà.
+src/characters/wizard.lua:221	dialogue	Hmpf.	Hmpf.
+src/characters/wizard.lua:238	dialogue	Tada!	Tadà!
+src/coloured_text.lua:8 (+121 others)		bust	sballo
+src/coloured_text.lua:12		wipe	crollo
+src/coloured_text.lua:14		instant	istantaneo
+src/coloured_text.lua:16		turn	turno
+src/coloured_text.lua:20		turns	turni
+src/coloured_text.lua:24 (+3 others)		bank	incassa
+src/coloured_text.lua:27		stars	stelle
+src/coloured_text.lua:31 (+5 others)		points	punti
+src/coloured_text.lua:35 (+10 others)		mult	molt
+src/coloured_text.lua:39 (+9 others)		bonus	bonus
+src/coloured_text.lua:43 (+6 others)		debust	antisballo
+src/coloured_text.lua:46 (+18 others)		pig	maiale
+src/coloured_text.lua:49 (+12 others)	ui	power	potere
+src/coloured_text.lua:52		golden	dorata
+src/coloured_text.lua:55		momentum	slancio
+src/coloured_text.lua:58 (+3 others)		coin	moneta
+src/coloured_text.lua:61		coins	monete
+src/coloured_text.lua:73		shield	scudo
+src/coloured_text.lua:77 (+10 others)		skip	salto
+src/coloured_text.lua:80 (+3 others)		mirror	specchio
+src/coloured_text.lua:83 (+24 others)		cracked	incrinata
+src/coloured_text.lua:86 (+3 others)		hardy	robusta
+src/coloured_text.lua:89 (+6 others)		doom	rovina
+src/coloured_text.lua:92 (+1 others)		negative	negativa
+src/coloured_text.lua:95 (+13 others)		stuck	bloccata
+src/coloured_text.lua:98 (+2 others)		empty	vuota
+src/display_loc.lua:3		Normal	Normale
+src/display_loc.lua:4		Pixel	Pixel
+src/endings/alley.lua:28	dialogue	very well	molto bene
+src/endings/alley.lua:29	dialogue	next time bring me all the teeth	la prossima volta portami tutti i denti
+src/endings/alley.lua:64		knock	toc toc
+src/endings/alley.lua:155	dialogue	i'll be waiting in your guts	ti aspetterò nelle tue viscere
+src/endings/anais.lua:124	dialogue	don't leave again	non andartene di nuovo
+src/endings/anais.lua:125	dialogue	you're safe here	qui sei al sicuro
+src/endings/anais.lua:126	dialogue	with me	con me
+src/endings/boardroom.lua:34		hit da bricks	me la filo
+src/endings/boardroom.lua:120	dialogue	you believe in the wrong things	credi nelle cose sbagliate
+src/endings/boardroom.lua:121	dialogue	you believe in me now	ora credi in me
+src/endings/cool_fish.lua:29		lets hit that shit	facciamoci un tiro, cazzo
+src/endings/cool_fish.lua:132	dialogue	you are cool	tu sei figo
+src/endings/cool_fish.lua:133	dialogue	but i am god	ma io sono dio
+src/endings/cool_fish.lua:134	dialogue	believe in me	credi in me
+src/endings/dog.lua:67		throw that shit	lancia 'sta roba
+src/endings/dog.lua:129	dialogue	what a good boy	che bravo cane
+src/endings/dog.lua:130	dialogue	i am neither good nor bad	io non sono né buono né cattivo
+src/endings/god.lua:156	dialogue	it was very brave of you to come back	è stato molto coraggioso da parte tua tornare
+src/endings/god.lua:157	dialogue	again	di nuovo
+src/endings/god.lua:158	dialogue	you are my bravest child	sei la mia creatura più coraggiosa
+src/endings/god.lua:159	dialogue	and i am god	e io sono dio
+src/endings/guy.lua:158	dialogue	have you looked into a mirror recently?	ti guardi mai allo specchio?
+src/endings/guy.lua:159	dialogue	what do you see?	cosa vedi?
+src/endings/guy.lua:160	dialogue	i see my bravest child	io vedo la mia creatura più coraggiosa
+src/endings/hotdog.lua:35		eat that shit	mangia 'sta roba
+src/endings/hotdog.lua:59	dialogue	you are a weird one	sei una creatura strana
+src/endings/hotdog.lua:60	dialogue	i am the opposite	io sono l'opposto
+src/endings/king_fetus.lua:52		nope nope nope	no no no
+src/endings/king_fetus.lua:147	dialogue	don't go again	non andartene di nuovo
+src/endings/king_fetus.lua:148	dialogue	you're so young	sei così giovane
+src/endings/king_fetus.lua:149	dialogue	don't face the world	non affrontare il mondo
+src/endings/king_fetus.lua:150	dialogue	stay here	resta qui
+src/endings/liz.lua:33		hit that mochi?	un tiro di mochi?
+src/endings/liz.lua:175	dialogue	how did you do?	com'è andata?
+src/endings/liz.lua:176	dialogue	in the test, i mean	all'esame, intendo
+src/endings/liz.lua:177	dialogue	we all pass\nin one way or another	tutti passiamo\nin un modo o nell'altro
+src/endings/liz.lua:178	dialogue	eventually	prima o poi
+src/endings/marooned.lua:75	dialogue	i am your salvation	io sono la tua salvezza
+src/endings/marooned.lua:76	dialogue	you are not drowning	non stai annegando
+src/endings/party.lua:163	dialogue	You finished the Shallows!	Hai completato le Secche!
+src/endings/party.lua:164	dialogue	Unlock the next Depth from Star Guts for a bigger challenge.	Sblocca la prossima Profondità nelle Viscere Stellari per una sfida più grande.
+src/endings/shirin.lua:136	dialogue	welcome back	che bello rivederti
+src/endings/shirin.lua:137	dialogue	so you believe	quindi ci credi
+src/endings/shirin.lua:138	dialogue	i am here	io sono qui
+src/endings/tooth_fairy.lua:36		hit the guts	un tiro di viscere?
+src/endings/tooth_fairy.lua:105	dialogue	hello friend	chi si rivede
+src/endings/tooth_fairy.lua:106	dialogue	any good finds?	trovato qualcosa di buono?
+src/endings/wizard.lua:49		ponder that orb	contempla quella sfera
+src/endings/wizard.lua:141	dialogue	keep playing with me	continua a giocare con me
+src/endings/wizard.lua:142	dialogue	and you will see	e vedrai
+src/endings/wizard.lua:143	dialogue	one day you will not get out	un giorno non ne uscirai
+src/endings/wizard.lua:144	dialogue	you are nothing	tu non sei niente
+src/endings/wizard.lua:145	dialogue	your spells suck	i tuoi incantesimi fanno schifo
+src/endings/wizard.lua:146	dialogue	your hat stinks	il tuo cappello puzza
+src/entities/buttons_clump.lua:128		Scoring adds points and clears all dice in the combo	Segnare aggiunge punti e toglie tutti i dadi della combo
+src/entities/buttons_clump.lua:130		Select All	Seleziona tutto
+src/entities/buttons_clump.lua:131		Select your dice to score them or roll them	Seleziona i dadi per segnarli o tirarli
+src/entities/buttons_clump.lua:133		Deselect	Deseleziona
+src/entities/buttons_clump.lua:134		Deselect everything to make a new selection	Deseleziona tutto per fare una nuova selezione
+src/entities/buttons_clump.lua:257		Roll just the selected dice	Tira solo i dadi selezionati
+src/entities/buttons_clump.lua:259		Roll Blank	Tira bianchi
+src/entities/buttons_clump.lua:260		Roll all blank dice	Tira tutti i dadi bianchi
+src/entities/buttons_clump.lua:262		Roll All	Tira tutti
+src/entities/buttons_clump.lua:263		Re-roll all your dice	Ritira tutti i tuoi dadi
+src/entities/buttons_clump.lua:353		any bust:\ninstant wipe:	qualsiasi sballo:\ncrollo istantaneo:
+src/entities/buttons_clump.lua:410 (+2 others)		no combo	nessuna combo
+src/entities/cycle_baby.lua:7		Cycle Baby	Bimbo Ciclo
+src/entities/cycle_baby.lua:13		Cycle!	Ciclo!
+src/entities/dice.lua:212		Bust	Sballo
+src/entities/dice.lua:221		Bonus\n+100 Points when scored	Bonus\n+100 punti quando segnata
+src/entities/dice.lua:231		Mult\n+2 Mult when scored	Molt\n+2 molt quando segnata
+src/entities/dice.lua:241		Debust\n-1 Bust and -1 ♥ when scored	Antisballo\n-1 sballo e -1 ♥ quando segnata
+src/entities/dice.lua:250		Pig\nReroll for instant points	Maiale\nRitirala per punti immediati
+src/entities/dice.lua:259		Negative\n-50 Points when scored	Negativa\n-50 punti quando segnata
+src/entities/dice.lua:269		Power\nRecharge power when scored	Potere\nRicarica il potere quando segnata
+src/entities/dice.lua:278		Stuck\nCan't be rerolled	Bloccata\nNon può essere ritirata
+src/entities/dice.lua:287		Golden\n+1¥ when scored	Dorata\n+1¥ quando segnata
+src/entities/dice.lua:305		Skip\nRolls to the next value	Salto\nPassa al valore successivo
+src/entities/dice.lua:314		Mirror\nFlips to value of next clicked die	Specchio\nAssume il valore del prossimo dado cliccato
+src/entities/dice.lua:323		Cracked\n -1 ♥ when rolled	Incrinata\n -1 ♥ quando tirata
+src/entities/dice.lua:333		Empty\nCan't be rolled	Vuota\nNon può essere tirata
+src/entities/dice.lua:342		Hardy\n+1 ♥ when scored	Robusta\n+1 ♥ quando segnata
+src/entities/dice.lua:352		Doom\n-3 ♥ when rolled	Rovina\n-3 ♥ quando tirata
+src/entities/dice.lua:632		CRACK	CRACK
+src/entities/dice_peek.lua:50		ingestion might hurt tummy	ingerirlo potrebbe far male al pancino
+src/entities/dice_peek.lua:256		Impatient	Impaziente
+src/entities/dice_peek.lua:256		Nudges up everytime anything is rolled.	Sale di uno ogni volta che si tira qualcosa.
+src/entities/dice_peek.lua:257		Disappears after being scored.	Sparisce dopo essere stato segnato.
+src/entities/dice_peek.lua:258		Cycle	Ciclo
+src/entities/dice_peek.lua:258		Rolls to its next value.\nDamage on score.	Passa al valore successivo.\nSubisce danni quando segnato.
+src/entities/dice_peek.lua:270		Scores x${times}	Segna x${times}
+src/entities/dice_peek.lua:271		Scores multiple times.	Segna più volte.
+src/entities/dice_peek.lua:284		Dice live forever	I dadi vivono per sempre
+src/entities/dice_peek.lua:284		Dice are mortal	I dadi sono mortali
+src/entities/dice_pick.lua:7		Swap Dice	Scambia dadi
+src/entities/dice_pick.lua:20		Swap	Scambia
+src/entities/dice_pick.lua:28		Skip	Salta
+src/entities/die_baby.lua:7		Old Baby	Bimbo Vecchio
+src/entities/die_baby.lua:13		Scores x	Segna x
+src/entities/dupe_baby.lua:7		Dupe Baby	Bimbo Doppione
+src/entities/dupe_baby.lua:59		Duplicated!	Duplicato!
+src/entities/encounter_timeline.lua:136		Goal Reached	Obiettivo raggiunto
+src/entities/encounter_timeline.lua:443		GOAL REACHED	OBIETTIVO RAGGIUNTO
+src/entities/encounter_timeline.lua:444		${to_go} TO GO	ANCORA ${to_go}
+src/entities/eye_baby.lua:7		Eye Baby	Bimbo Occhio
+src/entities/fish_spawner.lua:215		Cool Fish Available	Pesce Figo disponibile
+src/entities/god_shop.lua:68		CHOOSE	SCEGLI
+src/entities/god_shop.lua:499		reroll %d ¤	ritira %d ¤
+src/entities/item.lua:498		Tooth ${count}/${limit}	Dente ${count}/${limit}
+src/entities/item.lua:513		a to use spells	A per usare gli incantesimi
+src/entities/item.lua:515		right click to use spells	clic destro per usare gli incantesimi
+src/entities/item.lua:518		drag snacks over rolled dice	trascina gli spuntini sui dadi tirati
+src/entities/power_ui.lua:114	ui	Use	Usa
+src/entities/power_ui.lua:141 (+1 others)		greed	avidità
+src/entities/power_ui.lua:149	ui	Power recharges each turn\nSelect a die with Left Click then press this button to use it	Il potere si ricarica ogni turno\nSeleziona un dado con il clic sinistro, poi premi questo pulsante per usarlo
+src/entities/power_ui.lua:329 (+1 others)	ui	closed	chiuso
+src/entities/shop.lua:82		TAB: ${total} ¥	CONTO: ${total} ¥
+src/entities/shop.lua:107		Dice $count/$limit	Dadi $count/$limit
+src/entities/shop.lua:136		Trinkets $count/$limit	Ninnoli $count/$limit
+src/entities/shop.lua:165		Actives $count/$limit	Attivi $count/$limit
+src/entities/shop.lua:1317		cant sell eternal	non puoi vendere gli eterni
+src/entities/shop.lua:1329		sell cursed	vendi maledetto
+src/entities/shop.lua:1341		too many dice	troppi dadi
+src/entities/shop.lua:1353		too many trinkets	troppi ninnoli
+src/entities/shop.lua:1367		too many actives	troppi attivi
+src/entities/shop.lua:1388		pay up	paga
+src/entities/shop.lua:1388		take change	prendi il resto
+src/entities/shop.lua:1463		bye	ciao
+src/entities/shop.lua:1521		Reroll - ${current_cost}¥	Ritira - ${current_cost}¥
+src/entities/tape.lua:453		- web	- web
+src/entities/title_text.lua:3		DICE HAVE\nNO EYES	DICE HAVE\nNO EYES
+src/entities/title_text.lua:5		DICE HAVE\nNÕ EYES	DICE HAVE\nNÕ EYES
+src/entities/title_text.lua:6		DICE HAVE\nNÖ EYES	DICE HAVE\nNÖ EYES
+src/entities/title_text.lua:127		DEMO	DEMO
+src/haunt.lua:25 (+2 others)		wake up	svegliati
+src/haunt.lua:28		leave	vattene
+src/haunt.lua:29		please leave	per favore vattene
+src/haunt.lua:30 (+1 others)		you don't belong here	tu non appartieni a questo posto
+src/haunt.lua:32 (+2 others)		go outside	esci fuori
+src/haunt.lua:34		you're dreaming	stai sognando
+src/haunt.lua:35		you're stuck in the loop	sei in trappola nel ciclo
+src/haunt.lua:36		are you stuck?	sei in trappola?
+src/haunt.lua:37		move on	vai avanti
+src/haunt.lua:38		break the pattern	spezza lo schema
+src/haunt.lua:39		what are you doing	cosa stai facendo
+src/haunt.lua:40		you've consumed enough	hai consumato abbastanza
+src/haunt.lua:41		it's all made up	è tutto inventato
+src/haunt.lua:42		consume sleep repeat	consuma dormi ripeti
+src/haunt.lua:43 (+1 others)		get out	esci
+src/haunt.lua:45		this isn't real	questo non è reale
+src/haunt.lua:46		call your friends	chiama i tuoi amici
+src/haunt.lua:47		no no no no no	no no no no no
+src/haunt.lua:48		why are you here	perché sei qui
+src/haunt.lua:49		please wake up	per favore svegliati
+src/item_unlocks.lua:6		Basic Spells	Incantesimi base
+src/item_unlocks.lua:7		beginner magic	magia per principianti
+src/item_unlocks.lua:15		Basic Passives	Passivi base
+src/item_unlocks.lua:16		situational benefits	vantaggi situazionali
+src/item_unlocks.lua:24		Basic Combos	Combo base
+src/item_unlocks.lua:25		upgrade your faves	potenzia le tue preferite
+src/item_unlocks.lua:33		Basic Snacks	Spuntini base
+src/item_unlocks.lua:34		tasty treats for hungry dice	bocconcini per dadi affamati
+src/item_unlocks.lua:42		Basic Quests	Missioni base
+src/item_unlocks.lua:53		Parenting	Genitorialità
+src/item_unlocks.lua:54		life comes at you fast	la vita ti travolge
+src/item_unlocks.lua:61		Hold	Trattieni
+src/item_unlocks.lua:62		HOLD!!!	TRATTIENI!!!
+src/item_unlocks.lua:72		Numerology	Numerologia
+src/item_unlocks.lua:73		special numbers are special	i numeri speciali sono speciali
+src/item_unlocks.lua:81		More Spells	Altri incantesimi
+src/item_unlocks.lua:82		advanced magic	magia avanzata
+src/item_unlocks.lua:90		More Snacks	Altri spuntini
+src/item_unlocks.lua:91		get some variety in your diet	varia un po' la dieta
+src/item_unlocks.lua:100		Diet Culture	Cultura della dieta
+src/item_unlocks.lua:101		its real bad for you	fa proprio malissimo
+src/item_unlocks.lua:108		All In	Tutto o niente
+src/item_unlocks.lua:109		for when youve got nothing to lose	per quando non hai niente da perdere
+src/item_unlocks.lua:118		Lover	Amante
+src/item_unlocks.lua:119		everything to do with pairs	tutto ciò che riguarda le coppie
+src/item_unlocks.lua:127		Multipliers	Moltiplicatori
+src/item_unlocks.lua:128		make number go bigger	fai numero più grande
+src/item_unlocks.lua:136		Maximalist	Massimalista
+src/item_unlocks.lua:137		more dice more better	più dadi più meglio
+src/item_unlocks.lua:145		Self Control	Autocontrollo
+src/item_unlocks.lua:146		as if	come no
+src/item_unlocks.lua:154		Pain	Dolore
+src/item_unlocks.lua:155		it hurts but in a good way	fa male, ma in senso buono
+src/item_unlocks.lua:164 (+1 others)		Comeback	Rimonta
+src/item_unlocks.lua:165		you've still got plenty left	ne hai ancora parecchio
+src/item_unlocks.lua:174		Momentum	Slancio
+src/item_unlocks.lua:175		chain combos forever	concatena combo all'infinito
+src/item_unlocks.lua:183		Workaholic	Stacanovista
+src/item_unlocks.lua:184		put your power back to work	rimetti al lavoro il tuo potere
+src/item_unlocks.lua:193		Mind Expansion	Espansione mentale
+src/item_unlocks.lua:194		gigabrained complicated nonsense	assurdità complicate da cervelloni
+src/item_unlocks.lua:203		Actualisation	Autorealizzazione
+src/item_unlocks.lua:204		get actualised	realizzati
+src/item_unlocks.lua:212		Rich Man	Riccone
+src/item_unlocks.lua:213		money money money	soldi soldi soldi
+src/item_unlocks.lua:222		Degenerate	Degenerato
+src/item_unlocks.lua:223		as luck would have it	come volle la fortuna
+src/item_unlocks.lua:232		Biscuit	Biscotto
+src/item_unlocks.lua:233		worth risking it for	vale il rischio
+src/item_unlocks.lua:241		Send It	Vai a tutta
+src/item_unlocks.lua:242		when in doubt go flat out	nel dubbio, a tutta birra
+src/item_unlocks.lua:251 (+2 others)		Ghost	Fantasma
+src/item_unlocks.lua:252		pretty spooky	piuttosto spettrale
+src/item_unlocks.lua:261 (+1 others)		Shield	Scudo
+src/item_unlocks.lua:262		bust protection	protezione dagli sballi
+src/item_unlocks.lua:271		Slow N Steady	Piano piano
+src/item_unlocks.lua:272		gets you nowhere	non ti porta da nessuna parte
+src/item_unlocks.lua:280		Patience	Pazienza
+src/item_unlocks.lua:281		a virtue	la virtù dei forti
+src/item_unlocks.lua:290		Straights	Scale
+src/item_unlocks.lua:291		they're at it again	ci risiamo
+src/item_unlocks.lua:299		Dumplings	Ravioli
+src/item_unlocks.lua:300		yum yum in my tum	gnam gnam nel pancino
+src/item_unlocks.lua:308		Pig	Maiale
+src/item_unlocks.lua:309		get greedy	cedi all'avidità
+src/item_unlocks.lua:319		Numeracy	Calcolo
+src/item_unlocks.lua:320		make the numbers behave	fai comportare bene i numeri
+src/item_unlocks.lua:333		Shop Expansion	Ampliamento negozio
+src/item_unlocks.lua:334		more items more good	più oggetti più bello
+src/item_unlocks.lua:343		Mega Shop	Mega negozio
+src/item_unlocks.lua:344		more items more items more items	più oggetti più oggetti più oggetti
+src/item_unlocks.lua:354		Basic Dice Effects	Effetti base dei dadi
+src/item_unlocks.lua:355		Side Effects found in every shop	Effetti delle facce in ogni negozio
+src/item_unlocks.lua:365		More Funky Dice	Dadi più strambi
+src/item_unlocks.lua:366		Special Side Effects in shops!\nMult, Debust, Power and Cracked	Effetti speciali delle facce nei negozi!\nMolt, Antisballo, Potere e Incrinata
+src/item_unlocks.lua:376		Even More Dice	Ancora più dadi
+src/item_unlocks.lua:377		Special Side Effects in shops!\nSkip, Mirror, Hardy and Doom	Effetti speciali delle facce nei negozi!\nSalto, Specchio, Robusta e Rovina
+src/item_unlocks.lua:389		Fish Trinkets	Ninnoli di pesce
+src/item_unlocks.lua:390		from the sea	dal mare
+src/item_unlocks.lua:398		Sardine Magic	Magia della sardina
+src/item_unlocks.lua:399		abracodabra	abracodabra
+src/item_unlocks.lua:407		Bans	Divieti
+src/item_unlocks.lua:408		ban item sets from your runs	vieta set di oggetti dalle tue partite
+src/item_unlocks.lua:418 (+1 others)		Scoreboards	Classifiche
+src/item_unlocks.lua:419 (+1 others)		be the goat	diventa il GOAT
+src/items.lua:22		Something fell from the sky	Qualcosa è caduto dal cielo
+src/items.lua:48		Power Limit Up	Limite potere su
+src/items.lua:51		Power Limit +1	Limite potere +1
+src/items.lua:62		Power Limit +1!	Limite potere +1!
+src/items.lua:67		Trinket Limit Up	Limite ninnoli su
+src/items.lua:70		Trinket Limit +1	Limite ninnoli +1
+src/items.lua:79		Trinket Limit +1!	Limite ninnoli +1!
+src/items.lua:84		Dice Limit Up	Limite dadi su
+src/items.lua:87		Dice Limit +1	Limite dadi +1
+src/items.lua:96		Dice Limit +1!	Limite dadi +1!
+src/items.lua:102		Coin Burst	Pioggia di monete
+src/items.lua:105		+300 Points per coin you own	+300 punti per ogni moneta che possiedi
+src/items.lua:119 (+1 others)		No coins!	Niente monete!
+src/items.lua:125		Ghost Jar	Barattolo di fantasmi
+src/items.lua:128		Spawn 3 ghost dice	Genera 3 dadi fantasma
+src/items.lua:146		Bust Shield	Scudo antisballo
+src/items.lua:149		Bust Shield On	Scudo antisballo attivo
+src/items.lua:159 (+5 others)		Shield!	Scudo!
+src/items.lua:165		Uplift	Solleva
+src/items.lua:168		Nudge all dice +1 pip (no loop)	Aumenta tutti i dadi di 1 pallino (senza ricominciare)
+src/items.lua:181		+1 all	+1 tutti
+src/items.lua:186		Downshift	Abbassa
+src/items.lua:189		Nudge all dice -1 pip (no loop)	Diminuisce tutti i dadi di 1 pallino (senza ricominciare)
+src/items.lua:203		-1 all	-1 tutti
+src/items.lua:208		Clamp High	Tetto alto
+src/items.lua:211		All dice above 4 become 4	Tutti i dadi sopra il 4 diventano 4
+src/items.lua:229		Clamp 4	Tetto 4
+src/items.lua:234		Money Reroll	Ritiro redditizio
+src/items.lua:237		Reroll all dice, gain +1¥ per 6 rolled	Ritira tutti i dadi, +1¥ per ogni 6 uscito
+src/items.lua:268 (+1 others)		Unlucky	Sfortuna
+src/items.lua:279		Money Reroll II	Ritiro redditizio II
+src/items.lua:282		Reroll all dice, gain +2¥ per 1 rolled	Ritira tutti i dadi, +2¥ per ogni 1 uscito
+src/items.lua:327		Piggy Bank	Salvadanaio
+src/items.lua:330		Gain 1¥ per Momentum and clear it	+1¥ per ogni punto di slancio, poi lo azzera
+src/items.lua:342 (+1 others)		No momentum!	Niente slancio!
+src/items.lua:352		GOTTA GO FAST	VELOCITÀ MASSIMA
+src/items.lua:355		Momentum x2	Slancio x2
+src/items.lua:364		x2 momentum	slancio x2
+src/items.lua:369		Peek	Sbirciata
+src/items.lua:372		Gain 1¥ per die showing 1	+1¥ per ogni dado che mostra 1
+src/items.lua:394 (+2 others)		No 1s!	Niente 1!
+src/items.lua:400		Peek II	Sbirciata II
+src/items.lua:403		Gain 1¥ per die showing 3	+1¥ per ogni dado che mostra 3
+src/items.lua:425		No 3s!	Niente 3!
+src/items.lua:434		-1 Bust per die showing 1	-1 sballo per ogni dado che mostra 1
+src/items.lua:460		Scratchie	Gratta e vinci
+src/items.lua:463		Gain 0-3¥	Ottieni 0-3¥
+src/items.lua:480 (+1 others)		Nothing!	Niente!
+src/items.lua:486		Scratchie II	Gratta e vinci II
+src/items.lua:489		1 in 3 chance to win 6¥	1 possibilità su 3 di vincere 6¥
+src/items.lua:505		No luck	Niente fortuna
+src/items.lua:511		Scratchie III	Gratta e vinci III
+src/items.lua:514		Gain 1-4¥	Ottieni 1-4¥
+src/items.lua:538		Copycat	Copione
+src/items.lua:541		Repeat the last spell used	Ripete l'ultimo incantesimo usato
+src/items.lua:552 (+1 others)		Nothing to copy!	Niente da copiare!
+src/items.lua:555 (+1 others)		Copy!	Copia!
+src/items.lua:561		Copybigdog	Copionissimo
+src/items.lua:565		Repeat the last spell used, twice	Ripete due volte l'ultimo incantesimo usato
+src/items.lua:588		Heal	Cura
+src/items.lua:591		All dice +4 ♥	Tutti i dadi +4 ♥
+src/items.lua:605 (+1 others)		Healed!	Dadi curati!
+src/items.lua:610		Lil Heal	Curetta
+src/items.lua:613		All dice +2 ♥	Tutti i dadi +2 ♥
+src/items.lua:632		Clutch	Decisivo
+src/items.lua:635		Hold your next score	Trattiene il prossimo punteggio
+src/items.lua:644 (+2 others)		Hold!	Trattieni!
+src/items.lua:650		Snack Bag	Sacchetto di spuntini
+src/items.lua:653		Spawn 2-3 random snack items	Genera 2-3 spuntini casuali
+src/items.lua:673		${amount} foods!	${amount} cibi!
+src/items.lua:678		Gambling Bag	Sacchetto d'azzardo
+src/items.lua:681		Send it	Vai a tutta
+src/items.lua:708		${amount} chances!	${amount} possibilità!
+src/items.lua:713		Citrus Bag	Sacchetto di agrumi
+src/items.lua:716		Spawn 5 citrus slices	Genera 5 spicchi di agrumi
+src/items.lua:730		Citrus!	Agrumi!
+src/items.lua:735		Butcher's Bag	Sacchetto del macellaio
+src/items.lua:738		Spawn 3 pig snacks	Genera 3 spuntini di maiale
+src/items.lua:751		Rare find!	Trovata rara!
+src/items.lua:758		Meat!	Carne!
+src/items.lua:764		Dumpling Bag	Sacchetto di ravioli
+src/items.lua:767		Spawn 3 random dumplings	Genera 3 ravioli casuali
+src/items.lua:781		3 dumplings!	3 ravioli!
+src/items.lua:788		Caffeine Pill	Pillola di caffeina
+src/items.lua:789		Make a die impatient	Rende un dado impaziente
+src/items.lua:803		Impatient!	Impaziente!
+src/items.lua:808		Tab	Francobollo
+src/items.lua:809		Make a die cycle	Fa ciclare un dado
+src/items.lua:823		Cycling!	In ciclo!
+src/items.lua:828		Bolero	Bolero
+src/items.lua:829		Add 3 Bonus sides	Aggiunge 3 facce Bonus
+src/items.lua:847		Bonus Sides Added	Facce Bonus aggiunte
+src/items.lua:852		Eggplant	Melanzana
+src/items.lua:853		Add 3 Mult sides	Aggiunge 3 facce Molt
+src/items.lua:871 (+1 others)		Mult Sides Added	Facce Molt aggiunte
+src/items.lua:876		Mangosteen	Mangostano
+src/items.lua:877 (+1 others)		Add 1 Mult side	Aggiunge 1 faccia Molt
+src/items.lua:901		Har Gow	Har Gow
+src/items.lua:902 (+1 others)		Add 1 Golden side	Aggiunge 1 faccia Dorata
+src/items.lua:921		Golden side Added	Faccia Dorata aggiunta
+src/items.lua:926		Pork Chop	Braciola di maiale
+src/items.lua:927		Add 4 Pig sides	Aggiunge 4 facce Maiale
+src/items.lua:945		Pig Sides Added	Facce Maiale aggiunte
+src/items.lua:950		Hubba Bubba	Hubba Bubba
+src/items.lua:951 (+1 others)		Add 1 Debust side	Aggiunge 1 faccia Antisballo
+src/items.lua:969 (+1 others)		Debust Side Added	Faccia Antisballo aggiunta
+src/items.lua:974		Ritalin	Ritalin
+src/items.lua:975 (+1 others)		Add 1 Power side	Aggiunge 1 faccia Potere
+src/items.lua:994 (+1 others)		Power Side Added	Faccia Potere aggiunta
+src/items.lua:999		Mochi	Mochi
+src/items.lua:1000		Add 5 Stuck sides	Aggiunge 5 facce Bloccata
+src/items.lua:1018		Stuck Sides Added	Facce Bloccata aggiunte
+src/items.lua:1023		Bacon	Bacon
+src/items.lua:1024 (+1 others)		Add 1 Pig side	Aggiunge 1 faccia Maiale
+src/items.lua:1039 (+1 others)		Pig Side Added	Faccia Maiale aggiunta
+src/items.lua:1044		xnx	xnx
+src/items.lua:1045 (+1 others)		Add 1 Skip side	Aggiunge 1 faccia Salto
+src/items.lua:1060 (+1 others)		Skip Side Added	Faccia Salto aggiunta
+src/items.lua:1065		Black Eyed Pea	Fagiolo dall'occhio
+src/items.lua:1066		This die can't roll a 1 on its next roll	Questo dado non può fare 1 al prossimo tiro
+src/items.lua:1083		Grape	Uva
+src/items.lua:1084 (+1 others)		Add 1 Bonus side	Aggiunge 1 faccia Bonus
+src/items.lua:1099 (+1 others)		Bonus Side Added	Faccia Bonus aggiunta
+src/items.lua:1104		Pieróg z Kapusto	Pieróg z Kapusto
+src/items.lua:1122		Crack Candy	Caramella crack
+src/items.lua:1123		Add 2 Power sides	Aggiunge 2 facce Potere
+src/items.lua:1141		Power Sides Added	Facce Potere aggiunte
+src/items.lua:1146		Lemon	Limone
+src/items.lua:1147		Nudge this die +1 pip	Aumenta questo dado di 1 pallino
+src/items.lua:1162 (+1 others)		+1 pip!	+1 pallino!
+src/items.lua:1167		Lime	Lime
+src/items.lua:1168		Nudge this die -1 pip	Diminuisce questo dado di 1 pallino
+src/items.lua:1184		-1 pip!	-1 pallino!
+src/items.lua:1189		Pomelo	Pomelo
+src/items.lua:1190		Flip this die to its opposite face	Gira questo dado sulla faccia opposta
+src/items.lua:1205		Flipped!	Girato!
+src/items.lua:1210		Orange	Arancia
+src/items.lua:1211		Nudge all other dice one pip towards this die's value	Avvicina tutti gli altri dadi di un pallino al valore di questo dado
+src/items.lua:1239		Pull!	Attira!
+src/items.lua:1244		Tumor	Tumore
+src/items.lua:1245		Spawn a ghost clone of this die	Genera un clone fantasma di questo dado
+src/items.lua:1290		Cloned!	Clonato!
+src/items.lua:1295		Eye	Occhio
+src/items.lua:1296		Add 1 pip to the shown side	Aggiunge 1 pallino alla faccia mostrata
+src/items.lua:1310		not rolled?	non tirato?
+src/items.lua:1323		Bonus Puke	Vomito Bonus
+src/items.lua:1343		Mult Puke	Vomito Molt
+src/items.lua:1358		Mult Side Added	Faccia Molt aggiunta
+src/items.lua:1363		Debust Puke	Vomito Antisballo
+src/items.lua:1383		Pig Puke	Vomito Maiale
+src/items.lua:1403		Power Puke	Vomito Potere
+src/items.lua:1424		Stuck Puke	Vomito Bloccato
+src/items.lua:1425		Add 1 Stuck side	Aggiunge 1 faccia Bloccata
+src/items.lua:1439		Stuck Side Added	Faccia Bloccata aggiunta
+src/items.lua:1444		Money Puke	Vomito di soldi
+src/items.lua:1459		Golden Side Added	Faccia Dorata aggiunta
+src/items.lua:1464		Skip Puke	Vomito Salto
+src/items.lua:1484		Mirror Puke	Vomito Specchio
+src/items.lua:1485		Add 1 Mirror side	Aggiunge 1 faccia Specchio
+src/items.lua:1499		Mirror Side Added	Faccia Specchio aggiunta
+src/items.lua:1504		Cracked Puke	Vomito Incrinato
+src/items.lua:1505		Add 1 Cracked side	Aggiunge 1 faccia Incrinata
+src/items.lua:1519 (+2 others)		Cracked Side Added	Faccia Incrinata aggiunta
+src/items.lua:1524		Hardy Puke	Vomito Robusto
+src/items.lua:1525		Add 1 Hardy side	Aggiunge 1 faccia Robusta
+src/items.lua:1539		Hardy Side Added	Faccia Robusta aggiunta
+src/items.lua:1544		Doom Puke	Vomito Rovina
+src/items.lua:1545		Add 1 Doom side	Aggiunge 1 faccia Rovina
+src/items.lua:1559 (+2 others)		Doom Side Added	Faccia Rovina aggiunta
+src/items.lua:1564		Bust Puke	Vomito Sballo
+src/items.lua:1565		Add 1 Bust side	Aggiunge 1 faccia Sballo
+src/items.lua:1579 (+2 others)		Bust Side Added	Faccia Sballo aggiunta
+src/items.lua:1584		Finger	Dito
+src/items.lua:1585		Puke a special effect out	Fa vomitare un effetto speciale
+src/items.lua:1609		Emetique (TM)	Emetique (TM)
+src/items.lua:1610		Puke all special effects out	Fa vomitare tutti gli effetti speciali
+src/items.lua:1650		Pig Run	Corsa del maiale
+src/items.lua:1653		Pig sides score +${dynamic} Points, gains +5 per pig rerolled this turn. Resets each turn.	Le facce Maiale danno +${dynamic} punti, +5 per ogni maiale ritirato in questo turno. Si azzera a ogni turno.
+src/items.lua:1677		pig bonus +${amount}!	bonus maiale +${amount}!
+src/items.lua:1682		Thurible	Turibolo
+src/items.lua:1685		+${dynamic} Mult, gains +1 Mult each time a die is destroyed	+${dynamic} molt, +1 molt ogni volta che un dado viene distrutto
+src/items.lua:1699 (+1 others)		+1 mult	+1 molt
+src/items.lua:1712		Aging Baby	Bimbo che invecchia
+src/items.lua:1715		+${dynamic} Points, loses 10 each time it activates	+${dynamic} punti, perde 10 ogni volta che si attiva
+src/items.lua:1738		Growing Baby	Bimbo che cresce
+src/items.lua:1741		+${dynamic} Points, gains +1 for each die rolled	+${dynamic} punti, +1 per ogni dado tirato
+src/items.lua:1757		+${amount} pts!	+${amount} pt!
+src/items.lua:1768		Bleeding Baby	Bimbo che sanguina
+src/items.lua:1771		+${dynamic} Mult, gains +1 Mult each time you bust, resets on wipe	+${dynamic} molt, +1 molt a ogni sballo, si azzera con il crollo
+src/items.lua:1801		Grudge Baby	Bimbo rancoroso
+src/items.lua:1804		+${dynamic} Mult, loses 1 Mult each time you bank	+${dynamic} molt, perde 1 molt ogni volta che incassi
+src/items.lua:1820		-1 mult	-1 molt
+src/items.lua:1832		Glass Gecko	Geco di vetro
+src/items.lua:1833		+10 Mult, destroyed on Bust	+10 molt, si distrugge allo sballo
+src/items.lua:1850		Belly	Pancia
+src/items.lua:1853		+${dynamic} Mult, gains +0.1 Mult each time a snack is eaten	+${dynamic} molt, +0.1 molt ogni volta che si mangia uno spuntino
+src/items.lua:1868		+0.1 mult	+0.1 molt
+src/items.lua:1886		Worm	Verme
+src/items.lua:1889		+2 Mult	+2 molt
+src/items.lua:1900		Mahjong Tile	Tessera del mahjong
+src/items.lua:1903		+4 Mult	+4 molt
+src/items.lua:1915		Clam	Vongola
+src/items.lua:1918		+50 Points	+50 punti
+src/items.lua:1930		CD	CD
+src/items.lua:1933		+10 Mult, -2 Mult for each die scored	+10 molt, -2 molt per ogni dado segnato
+src/items.lua:1950		Papa	Papà
+src/items.lua:1953		+1 Mult per die scored	+1 molt per ogni dado segnato
+src/items.lua:1969		Powered Claw	Artiglio potenziato
+src/items.lua:1972		+5 Mult, uses 1 Power	+5 molt, consuma 1 potere
+src/items.lua:1987		POY SIAN	POY SIAN
+src/items.lua:1990		+40 Points for each unrolled 4	+40 punti per ogni 4 non tirato
+src/items.lua:2008		Hold The Ones	Tieni gli 1
+src/items.lua:2011		+1 Mult for each unrolled 1	+1 molt per ogni 1 non tirato
+src/items.lua:2032		Zero Bust Turbo	Turbo zero sballi
+src/items.lua:2035		Banking with no Busts starts next turn with 10 Momentum	Incassare senza sballi fa iniziare il turno seguente con 10 di slancio
+src/items.lua:2050		10 momentum!	10 di slancio!
+src/items.lua:2057		Mushieltador	Fungoscudo
+src/items.lua:2060		Gain a Bust Shield when banking if your last combo was any Straight	Ottieni uno scudo antisballo quando incassi, se la tua ultima combo era una Scala
+src/items.lua:2086		Survival Instinct	Istinto di sopravvivenza
+src/items.lua:2089		x2 Mult on 1 turn left	x2 molt quando resta 1 turno
+src/items.lua:2120		Mandarin Peel	Buccia di mandarino
+src/items.lua:2123		+5 Mult for your first scored combo each turn	+5 molt per la prima combo segnata in ogni turno
+src/items.lua:2144		Octopus Ting	Polpo Ting
+src/items.lua:2147		x3 Mult for your first scored combo each level	x3 molt per la prima combo segnata in ogni livello
+src/items.lua:2172		Four Legged Star	Stella a quattro zampe
+src/items.lua:2175		+300 Points for a combo containing Four Of A Kind	+300 punti per una combo che contiene un Poker
+src/items.lua:2194		Minnesota Fats	Minnesota Fats
+src/items.lua:2197		+200 Points for any Straight	+200 punti per qualsiasi Scala
+src/items.lua:2210		Bimber	Bimber
+src/items.lua:2213		+200 Points for a Full House	+200 punti per un Full
+src/items.lua:2227		Kind Berry Three	Bacca del Tris
+src/items.lua:2230		+200 Points for Three Of A Kind	+200 punti per un Tris
+src/items.lua:2244		Two Pair Cat	Gatto Doppia Coppia
+src/items.lua:2247		+200 Points for a combo containing Two Pair	+200 punti per una combo che contiene una Doppia Coppia
+src/items.lua:2261		Just A Pair	Solo una coppia
+src/items.lua:2264		+100 Points for a Pair	+100 punti per una Coppia
+src/items.lua:2282		Fifteen Sum	Somma quindici
+src/items.lua:2285		x3 Mult if the scored dice sum to 15	x3 molt se i dadi segnati sommano 15
+src/items.lua:2305		Sumush	Sommafungo
+src/items.lua:2308		x2 Mult if the scored dice sum to 10	x2 molt se i dadi segnati sommano 10
+src/items.lua:2327		Lil' Choy	Piccolo Choy
+src/items.lua:2330		x2 Mult when scoring 3 or fewer dice	x2 molt quando segni 3 dadi o meno
+src/items.lua:2348		Toad Hut	Capanna del rospo
+src/items.lua:2351		x2 Mult for a combo containing Four Of A Kind	x2 molt per una combo che contiene un Poker
+src/items.lua:2373		Pink Top	Cappello rosa
+src/items.lua:2376		x2 Mult for any Straight	x2 molt per qualsiasi Scala
+src/items.lua:2391		Absinthe	Assenzio
+src/items.lua:2394		x2 Mult for a Full House	x2 molt per un Full
+src/items.lua:2409		Three Legged Pirate	Pirata a tre gambe
+src/items.lua:2412		x2 Mult for Three Of A Kind	x2 molt per un Tris
+src/items.lua:2428		Two Pair Fat Cat	Gatto grasso Doppia Coppia
+src/items.lua:2431		x1.5 Mult for a combo containing Two Pair	x1.5 molt per una combo che contiene una Doppia Coppia
+src/items.lua:2447		Pair Mult Dog	Cane Molt Coppia
+src/items.lua:2450		x1.5 Mult for Pair, Two Pair and Three Pair	x1.5 molt per Coppia, Doppia Coppia e Tripla Coppia
+src/items.lua:2467		Poppy	Papavero
+src/items.lua:2470		x2 Mult for a combo containing three 6s	x2 molt per una combo che contiene tre 6
+src/items.lua:2486		Sunnies	Occhialini da sole
+src/items.lua:2489		+0.5x Mult for each scored 2	+0.5x molt per ogni 2 segnato
+src/items.lua:2507		Cactus	Cactus
+src/items.lua:2510		+0.5x Mult per scored die	+0.5x molt per ogni dado segnato
+src/items.lua:2528		Yolk	Tuorlo
+src/items.lua:2531		Flipping a single coin +5 Mult	Lanciare una sola moneta dà +5 molt
+src/items.lua:2547		Lucky Leaf	Quadrifoglio
+src/items.lua:2550		x2 Mult if a coin is scored	x2 molt se viene segnata una moneta
+src/items.lua:2567		Soy Fish	Pesce di soia
+src/items.lua:2570		+1 Mult per scored coin	+1 molt per ogni moneta segnata
+src/items.lua:2581 (+1 others)		+${amount} mult	+${amount} molt
+src/items.lua:2588		Sardine	Sardina
+src/items.lua:2591		+50 Points per scored coin	+50 punti per ogni moneta segnata
+src/items.lua:2602		+${amount} pts	+${amount} pt
+src/items.lua:2611		Snake Hold	Presa del serpente
+src/items.lua:2614		Snake Eyes hold score	Gli occhi di serpente trattengono il punteggio
+src/items.lua:2631		The Mask	La Maschera
+src/items.lua:2634		Combos with 6s hold score	Le combo con i 6 trattengono il punteggio
+src/items.lua:2652		Black Eye	Occhio nero
+src/items.lua:2655		Spawn a Black Eyed Pea on Bust	Genera un Fagiolo dall'occhio allo sballo
+src/items.lua:2663		Pea!	Fagiolo!
+src/items.lua:2669		Pain Tolerance	Tolleranza al dolore
+src/items.lua:2672		+1 Mult on Bust	+1 molt allo sballo
+src/items.lua:2680		+1 Mult	+1 molt
+src/items.lua:2686		Masochist Rock	Roccia masochista
+src/items.lua:2689		x2 Mult on Bust	x2 molt allo sballo
+src/items.lua:2698		x2 Mult	x2 molt
+src/items.lua:2704		Palosanto	Palo santo
+src/items.lua:2707		If Mult is over 10: +5 Mult	Se molt supera 10: +5 molt
+src/items.lua:2720		Chestnut	Castagna
+src/items.lua:2723		+50 Points when any item triggers	+50 punti quando si attiva un oggetto qualsiasi
+src/items.lua:2736		Dolphin	Delfino
+src/items.lua:2739		Spawns a random snack each level	Genera uno spuntino casuale a ogni livello
+src/items.lua:2763 (+1 others)		Snack!	Spuntino!
+src/items.lua:2769		Lemonade Stand	Chiosco della limonata
+src/items.lua:2772		Spawns a citrus slice each turn	Genera uno spicchio di agrumi a ogni turno
+src/items.lua:2789		Crowd Pleaser	Idolo delle folle
+src/items.lua:2792		+50 Points per trinket on board	+50 punti per ogni ninnolo sul tavolo
+src/items.lua:2809		Double Down	Raddoppio
+src/items.lua:2812		Flipping a single coin x2 Mult	Lanciare una sola moneta dà x2 molt
+src/items.lua:2837		Just An Anxious Guy	Solo un tizio ansioso
+src/items.lua:2840		+4 Mult for Four Of A Kind	+4 molt per un Poker
+src/items.lua:2854		Double Three Blibber	Blibber doppio tre
+src/items.lua:2857		+3 Mult for Three Of A Kind	+3 molt per un Tris
+src/items.lua:2870		Two Pair Mult Cat	Gatto Molt Doppia Coppia
+src/items.lua:2873		+4 Mult for Two Pair	+4 molt per una Doppia Coppia
+src/items.lua:2886		Pair Cat	Gatto Coppia
+src/items.lua:2889		+2 Mult for Pair, Two Pair and Three Pair	+2 molt per Coppia, Doppia Coppia e Tripla Coppia
+src/items.lua:2906		Threes Gobber	Ingozza-tre
+src/items.lua:2909		+100 Points for a combo containing Three Of A Kind	+100 punti per una combo che contiene un Tris
+src/items.lua:2942		Gay Moth	Falena gay
+src/items.lua:2945		+60 Points for rerolling a 6	+60 punti per ogni 6 ritirato
+src/items.lua:2964		Mini Goob	Mini Goob
+src/items.lua:2967		+0.1 Mult per die rolled	+0.1 molt per ogni dado tirato
+src/items.lua:2982		Faster	Più veloce
+src/items.lua:2985		+1 Momentum	+1 slancio
+src/items.lua:2993 (+1 others)		+1 momentum	+1 slancio
+src/items.lua:2998		Spite	Dispetto
+src/items.lua:3001		On Bust, gain +1 Momentum	Allo sballo, ottieni +1 slancio
+src/items.lua:3016		Shortbread Biscuit	Biscotto frollino
+src/items.lua:3019		+100 Points for rolling a single die	+100 punti se tiri un solo dado
+src/items.lua:3077		Banksia	Banksia
+src/items.lua:3080		Rerolling a Pair recharges Power	Ritirare una Coppia ricarica il potere
+src/items.lua:3092 (+4 others)		Power Recharged	Potere ricaricato
+src/items.lua:3099		Lycheye	Litchocchio
+src/items.lua:3100		Two Pair recharges Power	La Doppia Coppia ricarica il potere
+src/items.lua:3119		Bump Jug	Brocca ammaccata
+src/items.lua:3122		Scoring a Full House recharges Power	Segnare un Full ricarica il potere
+src/items.lua:3139		Full Send	A tutta birra
+src/items.lua:3142		Rolling 5 or more dice recharges Power	Tirare 5 o più dadi ricarica il potere
+src/items.lua:3159		God Give Me Strength	Dio dammi la forza
+src/items.lua:3162		Rolling a single die recharges Power	Tirare un solo dado ricarica il potere
+src/items.lua:3183		High Roller	Giocatore d'azzardo
+src/items.lua:3186		+1 Mult for each 6 scored	+1 molt per ogni 6 segnato
+src/items.lua:3201		Low Ball	Puntata bassa
+src/items.lua:3204		x2 Mult if all scored dice are 3 or under	x2 molt se tutti i dadi segnati sono 3 o meno
+src/items.lua:3227		Even Now	Pari ora
+src/items.lua:3230		+50 Points per scored even die	+50 punti per ogni dado pari segnato
+src/items.lua:3247		Flesh Ring	Anello di carne
+src/items.lua:3250		+1 Mult per scored odd die	+1 molt per ogni dado dispari segnato
+src/items.lua:3266		Goldfish	Pesce rosso
+src/items.lua:3269		+2 Mult for each scored 5	+2 molt per ogni 5 segnato
+src/items.lua:3284		Antler	Corno di cervo
+src/items.lua:3287		+2 Mult for each scored 2	+2 molt per ogni 2 segnato
+src/items.lua:3302		Evil Eye	Malocchio
+src/items.lua:3305		+1 Mult for each scored 1	+1 molt per ogni 1 segnato
+src/items.lua:3320		Lil Buddy	Amichetto
+src/items.lua:3323		+60 Points for each scored 6	+60 punti per ogni 6 segnato
+src/items.lua:3338		Eagle's Claw	Artiglio d'aquila
+src/items.lua:3341		+100 Points for each scored 1	+100 punti per ogni 1 segnato
+src/items.lua:3356		Fast Glasses	Occhiali veloci
+src/items.lua:3359		+100 Points for each scored 2	+100 punti per ogni 2 segnato
+src/items.lua:3374		Shard	Scheggia
+src/items.lua:3377		+1 Mult for each scored 3	+1 molt per ogni 3 segnato
+src/items.lua:3392		Shrimp	Gambero
+src/items.lua:3395		+40 Points for each scored 4	+40 punti per ogni 4 segnato
+src/items.lua:3433		Stuck Bonus	Bonus Bloccata
+src/items.lua:3436		Each Stuck side scored gives +100 Points	Ogni faccia Bloccata segnata dà +100 punti
+src/items.lua:3455		Bonus Bonus	Bonus Bonus
+src/items.lua:3458		Each Bonus side scored gives +100 Points	Ogni faccia Bonus segnata dà +100 punti
+src/items.lua:3477		Power Bonus	Bonus Potere
+src/items.lua:3480		Each Power side scored gives +100 Points	Ogni faccia Potere segnata dà +100 punti
+src/items.lua:3523		Stuck Mult	Molt Bloccata
+src/items.lua:3526		Each Stuck side scored gives +4 Mult	Ogni faccia Bloccata segnata dà +4 molt
+src/items.lua:3545		Bonus Mult	Molt Bonus
+src/items.lua:3548		Each Bonus side scored gives +3 Mult	Ogni faccia Bonus segnata dà +3 molt
+src/items.lua:3566		Power Mult	Molt Potere
+src/items.lua:3569		Each Power side scored gives +2 Mult	Ogni faccia Potere segnata dà +2 molt
+src/items.lua:3606		Rowan	Sorbo
+src/items.lua:3609		+5 Mult if the combo contains at least three 1s	+5 molt se la combo contiene almeno tre 1
+src/items.lua:3733		House Stamp	Timbro della casa
+src/items.lua:3736		Rerolling a Three Of A Kind permanently upgrades Full House. Fades with use.	Ritirare un Tris potenzia per sempre il Full. Sbiadisce con l'uso.
+src/items.lua:3751 (+1 others)		Faded	Sbiadito
+src/items.lua:3765		Full House Upgraded	Full potenziato
+src/items.lua:3773		Stamp	Timbro
+src/items.lua:3776		Rerolling a combo upgrades it permanently. Fades with use.	Ritirare una combo la potenzia per sempre. Sbiadisce con l'uso.
+src/items.lua:3780		On Roll	Al tiro
+src/items.lua:3808		${combo} Upgraded	Potenziamento: ${combo}
+src/items.lua:3821		Gouda	Gouda
+src/items.lua:3824		Rerolling a Three Of A Kind gives 2¥	Ritirare un Tris dà 2¥
+src/items.lua:3846		Pearl	Perla
+src/items.lua:3849		+1¥ for every two scored 1s	+1¥ ogni due 1 segnati
+src/items.lua:3872		Queen's Jug	Brocca della regina
+src/items.lua:3875		+1¥ for a Full House	+1¥ per un Full
+src/items.lua:3892		Star Biscuit	Biscotto stella
+src/items.lua:3895		Rolling 2+ dice while at 1 Bust gives 2¥	Tirare 2+ dadi con 1 solo sballo rimasto dà 2¥
+src/items.lua:3920		Overtime Star	Stella straordinaria
+src/items.lua:3923		Gain a Bust Shield for scoring Star Bonanza	Ottieni uno scudo antisballo segnando una Bonanza Stellare
+src/items.lua:3936		Already shielded	Scudo già attivo
+src/items.lua:3943		Trotter	Zampetto
+src/items.lua:3946		Pig Points x2	Punti maiale x2
+src/items.lua:3961		Piglet	Maialino
+src/items.lua:3964		+3 Mult for rerolling 3 or more Pig sides	+3 molt se ritiri 3 o più facce Maiale
+src/items.lua:3983		Chew Toy	Gioco da masticare
+src/items.lua:3986		1 in 6 chance to spawn a coin when rerolling a Pig side	1 possibilità su 6 di generare una moneta quando ritiri una faccia Maiale
+src/items.lua:4041		Paw	Zampa
+src/items.lua:4044		Rolling a single die adds +2 Mult	Tirare un solo dado aggiunge +2 molt
+src/items.lua:4057		Incel	Incel
+src/items.lua:4060		Rerolling a combo containing a Pair gives +100 Points and +1 Mult	Ritirare una combo che contiene una Coppia dà +100 punti e +1 molt
+src/items.lua:4090		Scoring a Full House spawns a ghost die	Segnare un Full genera un dado fantasma
+src/items.lua:4104 (+5 others)		Ghost!	Fantasma!
+src/items.lua:4110		Ghostanza	Fantasmanza
+src/items.lua:4113		Scoring a Star Bonanza spawns 4 ghost dice	Segnare una Bonanza Stellare genera 4 dadi fantasma
+src/items.lua:4133		Ghost Biscuit	Biscotto fantasma
+src/items.lua:4136		Roll exactly 1 die - if it's a 5 or 6, spawn a ghost die	Tira esattamente 1 dado: se fa 5 o 6, genera un dado fantasma
+src/items.lua:4156		Coin Biscuit	Biscotto moneta
+src/items.lua:4159		Roll exactly 1 die - if it's a 2, +1¥	Tira esattamente 1 dado: se fa 2, +1¥
+src/items.lua:4180		Mult Biscuit	Biscotto molt
+src/items.lua:4183		Roll exactly 1 die - if it's a 3 or 4, +1 Mult	Tira esattamente 1 dado: se fa 3 o 4, +1 molt
+src/items.lua:4201		Flask Of Ghost	Fiaschetta di fantasma
+src/items.lua:4204		Rerolling a combo that contains a Three Of A Kind creates 2 ghost dice	Ritirare una combo che contiene un Tris crea 2 dadi fantasma
+src/items.lua:4226		Bone	Osso
+src/items.lua:4229		Combos containing a ghost die score +100 Points	Le combo che contengono un dado fantasma danno +100 punti
+src/items.lua:4247		Razor	Rasoio
+src/items.lua:4250		1 in 3 chance to spawn a ghost die on Bust	1 possibilità su 3 di generare un dado fantasma allo sballo
+src/items.lua:4273		Scared Straight	Scala da paura
+src/items.lua:4276		Scoring a Straight spawns a ghost die	Segnare una Scala genera un dado fantasma
+src/items.lua:4299		Cell	Cella
+src/items.lua:4302		Start each turn with a Bust Shield	Inizia ogni turno con uno scudo antisballo
+src/items.lua:4313		shield!	scudo!
+src/items.lua:4322		Jade Bracelet	Bracciale di giada
+src/items.lua:4325		3 in 4 chance to block an instant wipe.\n${dynamic} uses left.	3 possibilità su 4 di bloccare un crollo istantaneo.\n${dynamic} usi rimasti.
+src/items.lua:4348		Shattered!	In frantumi!
+src/items.lua:4363		Four Cell	Cella del quattro
+src/items.lua:4366		If you would bust, each unrolled 4 gives a 20% chance to cancel it	Se stai per sballare, ogni 4 non tirato dà il 20% di possibilità di annullarlo
+src/items.lua:4393		Candle	Candela
+src/items.lua:4394		1 in 2 chance to turn an instant wipe into a single Bust	1 possibilità su 2 di trasformare un crollo istantaneo in un solo sballo
+src/items.lua:4405		oof	ahia
+src/items.lua:4417		Reduced!	Ridotto!
+src/items.lua:4429		Anis Star	Anice stellato
+src/items.lua:4432		Bust Limit +1	Limite sballi +1
+src/items.lua:4506		Soft Wipes	Crolli morbidi
+src/items.lua:4509		Wiping doesn't clear dice or score	Il crollo non toglie i dadi né il punteggio
+src/items.lua:4528		Taro Jelly	Gelatina di taro
+src/items.lua:4531		Scoring 5s flips them to 6s	Segnare dei 5 li trasforma in 6
+src/items.lua:4545		Osmanthus Jelly	Gelatina di osmanto
+src/items.lua:4548		Scoring 1s flips them to 3s	Segnare degli 1 li trasforma in 3
+src/items.lua:4564		Sludge Jelly	Gelatina di fango
+src/items.lua:4567		2s always reroll into 3s	I 2 diventano sempre 3 quando ritirati
+src/items.lua:4592		Bubblegum Jelly	Gelatina al chewing gum
+src/items.lua:4595		3s always reroll into 5s	I 3 diventano sempre 5 quando ritirati
+src/items.lua:4620		Flip Flop	Infradito
+src/items.lua:4624		Odd numbers roll into even and vice versa.\nDoesn't affect coins.	I numeri dispari diventano pari e viceversa.\nNon ha effetto sulle monete.
+src/items.lua:4652		Second Chance Jelly	Gelatina seconda possibilità
+src/items.lua:4656		1s can't reroll into 1s\nDoesn't affect coins.	Un 1 ritirato non può rifare 1\nNon ha effetto sulle monete.
+src/items.lua:4684		Knucklebone	Aliosso
+src/items.lua:4687		+1 Bust Limit, -1 Turn Limit 	+1 limite sballi, -1 limite turni
+src/items.lua:4710		Turn Plus Bust Minus	Più turni meno sballi
+src/items.lua:4713		-1 Bust Limit, +1 Turn Limit 	-1 limite sballi, +1 limite turni
+src/items.lua:4736		Loopongo	Loopongo
+src/items.lua:4739		Straights can loop	Le scale possono fare il giro
+src/items.lua:4777		Lotus Loan	Prestito del loto
+src/items.lua:4780		Free money?	Soldi gratis?
+src/items.lua:4847 (+2 others)		Even Bad	Pari cattivi
+src/items.lua:4848		-50 Points per scored even die	-50 punti per ogni dado pari segnato
+src/items.lua:4867 (+2 others)		Odd Bad	Dispari cattivi
+src/items.lua:4868		-1 Mult per scored odd die	-1 molt per ogni dado dispari segnato
+src/items.lua:4887		-150 Points per scored even die	-150 punti per ogni dado pari segnato
+src/items.lua:4906		-3 Mult per scored odd die	-3 molt per ogni dado dispari segnato
+src/items.lua:4925 (+1 others)		-200 Points per scored even die	-200 punti per ogni dado pari segnato
+src/items.lua:4944 (+1 others)		-5 Mult per scored odd die	-5 molt per ogni dado dispari segnato
+src/items.lua:4962		Points -100	Punti -100
+src/items.lua:4963 (+1 others)		-100 Points	-100 punti
+src/items.lua:4977		Points -150	Punti -150
+src/items.lua:4978		-150 Points	-150 punti
+src/items.lua:4991		Points -250	Punti -250
+src/items.lua:4992		-250 Points	-250 punti
+src/items.lua:5005		Mult -1	Molt -1
+src/items.lua:5006		-1 Mult	-1 molt
+src/items.lua:5019		Mult -2	Molt -2
+src/items.lua:5020		-2 Mult	-2 molt
+src/items.lua:5033		Mult -4	Molt -4
+src/items.lua:5034		-4 Mult	-4 molt
+src/items.lua:5047		Half Points	Punti dimezzati
+src/items.lua:5048		Halves the Points	Dimezza i punti
+src/items.lua:5063		Half Mult	Molt dimezzato
+src/items.lua:5064		Halves the Mult	Dimezza il molt
+src/items.lua:5079 (+1 others)		Bad Momentum	Slancio negativo
+src/items.lua:5080		Start each turn with -2 Momentum	Inizia ogni turno con -2 di slancio
+src/items.lua:5090		-2 Momentum	-2 slancio
+src/items.lua:5096		-1 Momentum on score	-1 slancio quando segni
+src/items.lua:5106		-1 Momentum	-1 slancio
+src/items.lua:5111		Sore Loser	Cattivo perdente
+src/items.lua:5112		Bust resets Momentum	Lo sballo azzera lo slancio
+src/items.lua:5128		Two Left Feet	Due piedi sinistri
+src/items.lua:5129		-100 Points for rolling exactly 2 dice	-100 punti se tiri esattamente 2 dadi
+src/items.lua:5145		6s and 4s to 1s	6 e 4 in 1
+src/items.lua:5146		6s and 4s always reroll into 1s	I 6 e i 4 diventano sempre 1 quando ritirati
+src/items.lua:5176		6s to 1s	6 in 1
+src/items.lua:5177		6s always reroll into 1s	I 6 diventano sempre 1 quando ritirati
+src/items.lua:5208		Minus Max Bust	Meno sballi massimi
+src/items.lua:5209		Bust Limit -1	Limite sballi -1
+src/items.lua:5226		Turn Down Power Up	Meno turni, più potere
+src/items.lua:5227		Turn Limit -1, Power Limit +2	Limite turni -1, limite potere +2
+src/items.lua:5252 (+1 others)		Cursed Score	Punteggio maledetto
+src/items.lua:5258 (+1 others)		Feels bad for you	Che sfiga per te
+src/items.lua:5259		Each time you score, 1 random die takes damage	Ogni volta che segni, 1 dado casuale subisce danni
+src/items.lua:5276 (+1 others)		cursed!	maledetto!
+src/items.lua:5288		Each time you bank, 5 random dice take damage	Ogni volta che incassi, 5 dadi casuali subiscono danni
+src/items.lua:5315		Small Minded	Mente ristretta
+src/items.lua:5316		Combos above 4 dice give no score	Le combo con più di 4 dadi non danno punteggio
+src/items.lua:5354		Bad Threes	Tre cattivi
+src/items.lua:5355		-3 Mult per scored 3	-3 molt per ogni 3 segnato
+src/items.lua:5372		Bad Fours	Quattro cattivi
+src/items.lua:5373		-4 Mult per scored 4	-4 molt per ogni 4 segnato
+src/items.lua:5390		Bad Sixes	Sei cattivi
+src/items.lua:5391		-6 Mult per scored 6	-6 molt per ogni 6 segnato
+src/items.lua:5409		Pair Aversion	Avversione alle coppie
+src/items.lua:5410		Combos containing a Pair -3 Mult	Combo che contengono una Coppia -3 molt
+src/items.lua:5430		Triple Trouble	Triplo guaio
+src/items.lua:5431		Combos containing Three Of A Kind -4 Mult	Combo che contengono un Tris -4 molt
+src/items.lua:5455		No Four Kind	Niente Poker
+src/items.lua:5456		Four Of A Kind gives no score	Il Poker non dà punteggio
+src/items.lua:5481		Empty House	Casa vuota
+src/items.lua:5482		Full House gives no score	Il Full non dà punteggio
+src/items.lua:5508		No Bonanza	Niente Bonanza
+src/items.lua:5509		Star Bonanza gives no score	La Bonanza Stellare non dà punteggio
+src/items.lua:5535		Slippery 6s	6 scivolosi
+src/items.lua:5536		Auto-reroll dice that show a 6	Ritira in automatico i dadi che mostrano 6
+src/items.lua:5554		Stupid Dice	Dadi stupidi
+src/items.lua:5555		Dice randomly reroll on their own.	I dadi si ritirano da soli a caso.
+src/items.lua:5645		Slippery Threes	3 scivolosi
+src/items.lua:5646		Auto-reroll dice that show a 3, score 33 Points for each	Ritira in automatico i dadi che mostrano 3, 33 punti per ciascuno
+src/items.lua:5667 (+4 others)		Bad Tooth	Dente cariato
+src/items.lua:5668		-3 Mult	-3 molt
+src/items.lua:5696		Dice Limit -1	Limite dadi -1
+src/items.lua:5757 (+12 others)		Dues	Rate
+src/items.lua:5758		Rerolls all dice and coins.\n5% chance to activate on dice rolls.	Ritira tutti i dadi e le monete.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:5779		Rerolled!	Ritirati!
+src/items.lua:5785		Rerolls a single random coin.\n5% chance to activate on dice rolls.	Ritira una moneta casuale.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:5807		Coin rerolled!	Moneta ritirata!
+src/items.lua:5813		All dice roll 1s.\n5% chance to activate on dice rolls.	Tutti i dadi fanno 1.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:5840		Deal 4 damage spread randomly across dice.\n5% chance to activate on dice rolls.	Infligge 4 danni distribuiti a caso tra i dadi.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:5857 (+1 others)		No dice!	Niente dadi!
+src/items.lua:5866		Cursed!	Maledizione!
+src/items.lua:5873		Deal 1 damage to all dice.\n5% chance to activate on dice rolls.	Infligge 1 danno a tutti i dadi.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:5897		Damaged!	Danneggiati!
+src/items.lua:5903		Deal 2 damage to the selected die.\n5% chance to activate on dice rolls.	Infligge 2 danni al dado selezionato.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:5925 (+4 others)		Select 1 die	Seleziona 1 dado
+src/items.lua:5935		Add 1 Bust side to the selected die.\n5% chance to activate on dice rolls.	Aggiunge 1 faccia Sballo al dado selezionato.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:5968 (+2 others)		No free side	Nessuna faccia libera
+src/items.lua:5979		Destroy the selected die.\n5% chance to activate on dice rolls.	Distrugge il dado selezionato.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:6011		Add 1 Cracked side to the selected die.\n5% chance to activate on dice rolls.	Aggiunge 1 faccia Incrinata al dado selezionato.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:6055		Add 1 Doom side to the selected die.\n5% chance to activate on dice rolls.	Aggiunge 1 faccia Rovina al dado selezionato.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:6099		+1 Bust.\n5% chance to activate on dice rolls.	+1 sballo.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:6115		+1 Bust	+1 sballo
+src/items.lua:6126		+3 Bust.\n5% chance to activate on dice rolls.	+3 sballi.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:6142		+3 Bust	+3 sballi
+src/items.lua:6153		-1 Turn.\n5% chance to activate on dice rolls.	-1 turno.\n5% di possibilità di attivarsi a ogni tiro.
+src/items.lua:6170		-1 Turn	-1 turno
+src/items.lua:6183		Fish Bucket	Secchio di pesce
+src/items.lua:6193		No fish power!	Niente potere del pesce!
+src/items.lua:6203		+15 Fish!	+15 pesci!
+src/items.lua:6208		Fish Offering	Offerta di pesce
+src/items.lua:6209		-10 §, -5% difficulty	-10 §, -5% di difficoltà
+src/items.lua:6218		Need 10 fish!	Servono 10 pesci!
+src/items.lua:6225		-5% difficulty!	-5% di difficoltà!
+src/items.lua:6230		Option Call	Opzione call
+src/items.lua:6240		Need 20 fish!	Servono 20 pesci!
+src/items.lua:6256		Pump	Pump
+src/items.lua:6257		+10 § price at the next market	Prezzo +10 § al prossimo mercato
+src/items.lua:6267		Price pumped!	Prezzo gonfiato!
+src/items.lua:6272		Dump	Dump
+src/items.lua:6273		-10 § price at the next market	Prezzo -10 § al prossimo mercato
+src/items.lua:6283		Price dumped!	Prezzo crollato!
+src/items.lua:6290		Roe	Uova di pesce
+src/items.lua:6291		+3 § at the start of each level	+3 § all'inizio di ogni livello
+src/items.lua:6312		Whale Oil	Olio di balena
+src/items.lua:6313		+1 Points per § on score	+1 punto per ogni § quando segni
+src/items.lua:6327		Carp Aspic	Aspic di carpa
+src/items.lua:6328		+1 Mult per 5 § spent this level	+1 molt ogni 5 § spesi in questo livello
+src/items.lua:6336		+${MULT} Mult, gains +1 per 5 § spent this level	+${MULT} molt, +1 ogni 5 § spesi in questo livello
+src/items.lua:6359		Piranha	Piranha
+src/items.lua:6360		+5 Mult.\nEats 10 § at the start of each level.\nIf you can't feed it, it eats a die instead.	+5 molt.\nMangia 10 § all'inizio di ogni livello.\nSe non puoi sfamarlo, mangia un dado.
+src/items.lua:6381		Ate a die!	Ha mangiato un dado!
+src/items.lua:6383		Hungry!	Affamato!
+src/items.lua:6393		Barnacle	Cirripede
+src/items.lua:6394		+1 § per 10 § held at the start of each level	+1 § ogni 10 § posseduti all'inizio di ogni livello
+src/items.lua:6417		Ball Gag	Bavaglio a palla
+src/items.lua:6418		Dice pip becomes 1	Il dado diventa 1
+src/items.lua:6436		Peanut	Arachide
+src/items.lua:6437		Dice pip becomes 2	Il dado diventa 2
+src/items.lua:6455		Wood Sorrel	Acetosella
+src/items.lua:6456		Dice pip becomes 3	Il dado diventa 3
+src/items.lua:6474		Picture Frame	Cornice
+src/items.lua:6475		Dice pip becomes 4	Il dado diventa 4
+src/items.lua:6493		Paper Star	Stella di carta
+src/items.lua:6494		Dice pip becomes 5	Il dado diventa 5
+src/items.lua:6512		Honeycomb	Favo
+src/items.lua:6513		Dice pip becomes 6	Il dado diventa 6
+src/items.lua:6532		Scrambled Eggs	Uova strapazzate
+src/items.lua:6533		Dice pip becomes ???	Il dado diventa ???
+src/items.lua:6560		Maths Test	Compito di matematica
+src/items.lua:6563		Spawn 0-6 random numeracy foods	Genera 0-6 cibi di calcolo casuali
+src/items.lua:6593		Result: $grade / $total	Voto: $grade / $total
+src/items.lua:6604		Clown Shoes	Scarpe da clown
+src/items.lua:6607		Nudge all dice either -1 or +3 pips	Sposta tutti i dadi di -1 o +3 pallini
+src/items.lua:6616 (+1 others)		roll dice first	prima tira i dadi
+src/items.lua:6634		Bamboozle	Gabola
+src/items.lua:6637		Nudge all dice individually between +0 and +2 pips.	Aumenta ogni dado di un valore da +0 a +2 pallini.
+src/keybinds.lua:3 (+2 others)		Roll	Tira
+src/keybinds.lua:4 (+2 others)		Score	Segna
+src/keybinds.lua:5 (+1 others)		BANK	INCASSA
+src/keybinds.lua:6		Use Power	Usa potere
+src/keybinds.lua:7		Arrange Dice	Disponi dadi
+src/keybinds.lua:8		Left Click	Clic sinistro
+src/keybinds.lua:9		Right Click	Clic destro
+src/keybinds.lua:10 (+1 others)		Trade!	Scambia!
+src/keybinds.lua:11		Leave Shop	Esci dal negozio
+src/powers.lua:7		Stuck Debust	Meno sballo
+src/powers.lua:8		Add Stuck to the selected die's current face. -1 Bust.	Aggiunge Bloccata alla faccia attuale del dado selezionato. -1 sballo.
+src/powers.lua:30		Hard Reset	Reset totale
+src/powers.lua:31		Lock one selected die, -1 Bust.	Blocca un dado selezionato, -1 sballo.
+src/powers.lua:51		Ghost Trade	Scambio fantasma
+src/powers.lua:52		Lock one selected die. Spawn 2 ghost dice.	Blocca un dado selezionato. Genera 2 dadi fantasma.
+src/powers.lua:75		Tell The Future	Predici il futuro
+src/powers.lua:76		Block 2 sides from being rolled on the selected die next roll.	Impedisce a 2 facce del dado selezionato di uscire al prossimo tiro.
+src/powers.lua:104		Nudge Skip	Salto su
+src/powers.lua:105		+1 pip to the selected die, skipping values already showing.	+1 pallino al dado selezionato, saltando i valori già presenti.
+src/powers.lua:140		Nudge Up	Alza
+src/powers.lua:141		+1 pip to the selected die	+1 pallino al dado selezionato
+src/powers.lua:161		Pluck	Strappa
+src/powers.lua:162		Pull an Eye off the selected die's shown side.	Strappa un occhio dalla faccia mostrata del dado selezionato.
+src/powers.lua:184		Flip	Gira
+src/powers.lua:185		Flip the selected die to its opposite face.	Gira il dado selezionato sulla faccia opposta.
+src/powers.lua:205		Smite	Castigo
+src/powers.lua:206		Sacrifice selected die, +3 ¥	Sacrifica il dado selezionato, +3 ¥
+src/powers.lua:237		Pip Pip	Pip Pip
+src/powers.lua:238		Nudge the second selected die to the same pip value as the first.	Porta il secondo dado selezionato allo stesso valore del primo.
+src/powers.lua:259		Ghost Clone	Clone fantasma
+src/powers.lua:260		Spawn a ghost copy of the selected die.	Genera una copia fantasma del dado selezionato.
+src/powers.lua:301		Reroll	Ritira
+src/powers.lua:302		Reroll all selected dice. 1s can't be rolled.	Ritira tutti i dadi selezionati. Non può uscire 1.
+src/powers.lua:321		Roll over	Rotola giù
+src/powers.lua:322		Reroll two selected dice to their next lower value.	Porta due dadi selezionati al valore inferiore successivo.
+src/powers.lua:345		Mystery Die	Dado misterioso
+src/powers.lua:346		Spawn a random die.	Genera un dado casuale.
+src/powers.lua:369		Gain a Bust Shield.	Ottieni uno scudo antisballo.
+src/powers.lua:386		Ghost Bust	Sballo fantasma
+src/powers.lua:387		Gain an extra blue Bust for this turn.	Ottieni uno sballo blu extra per questo turno.
+src/powers.lua:402		Fishy Deal	Affare losco
+src/powers.lua:403		-1 Bust, +1 ¥. Bump difficulty.	-1 sballo, +1 ¥. Aumenta la difficoltà.
+src/powers.lua:422		Level Skip	Salta livello
+src/powers.lua:423		Skip a level. Spawns a random die and a random snack.	Salta un livello. Genera un dado casuale e uno spuntino casuale.
+src/powers.lua:491		Fishy Loan	Prestito losco
+src/powers.lua:492		+100 Points, +1 ¥. Take on debt.	+100 punti, +1 ¥. Contrai un debito.
+src/powers.lua:528		Nibble	Morsetto
+src/powers.lua:529		${nibble}% chance to take a proper bite\nRegain 1 bust.${die}	${nibble}% di possibilità di dare un morso vero\nRecupera 1 sballo.${die}
+src/powers.lua:531		You might be finished	Potrebbe essere la tua fine
+src/powers.lua:536		Munch	Sgranocchia
+src/powers.lua:537		Take a big bite to regain all busts.	Dai un morso grosso per recuperare tutti gli sballi.
+src/powers.lua:627		Reincarnate	Reincarnazione
+src/powers.lua:628		Selected die is reborn	Il dado selezionato rinasce
+src/special_conditions.lua:7		Solo	Singolo
+src/special_conditions.lua:18		Pair	Coppia
+src/special_conditions.lua:28		Short Straight	Scala Corta
+src/special_conditions.lua:70		Two Pair	Doppia Coppia
+src/special_conditions.lua:81		Three Of A Kind	Tris
+src/special_conditions.lua:102		Full House	Full
+src/special_conditions.lua:115		Four Of A Kind	Poker
+src/special_conditions.lua:126		Straight	Scala
+src/special_conditions.lua:179		Long Straight	Scala Lunga
+src/special_conditions.lua:190		Long Long Straight	Scala Lunga Lunga
+src/special_conditions.lua:201		Long Long Long Straight	Scala Lunga Lunga Lunga
+src/special_conditions.lua:212		Star Bonanza	Bonanza Stellare
+src/special_conditions.lua:223		Star Extravaganza	Stravaganza Stellare
+src/special_conditions.lua:234		Star Bonanzovaganza	Bonanzavaganza Stellare
+src/special_conditions.lua:245		Three Pair	Tripla Coppia
+src/special_conditions.lua:256		Flush	Colore
+src/special_conditions.lua:273		Straight Flush	Scala Colore
+src/special_conditions.lua:315		Triple 7	Triplo 7
+src/special_conditions.lua:329		JACKPOT	JACKPOT
+src/special_conditions.lua:330		gain a gold star	ottieni una stella d'oro
+src/special_conditions.lua:338		Triple 8	Triplo 8
+src/special_conditions.lua:351		BLESSED 	BENEDETTO
+src/special_conditions.lua:352		-1 bust	-1 sballo
+src/special_conditions.lua:360		Lucky 8	8 fortunato
+src/special_conditions.lua:371		Unlucky 13	13 sfortunato
+src/special_conditions.lua:382		Lucky 88	88 fortunato
+src/special_conditions.lua:383		How?	Come?
+src/states/catalogue.lua:50 (+7 others)		< back	< indietro
+src/states/catalogue.lua:86 (+4 others)		dawn mode	modalità alba
+src/states/catalogue.lua:86 (+4 others)		night mode	modalità notte
+src/states/catalogue.lua:114 (+2 others)		ost	colonna sonora
+src/states/catalogue.lua:116 (+1 others)		artists' web	web degli artisti
+src/states/controls.lua:65		Keybinds	Comandi
+src/states/controls.lua:145		press a key	premi un tasto
+src/states/controls.lua:156		reset keybinds	ripristina comandi
+src/states/credits.lua:43		Created by	Creato da
+src/states/credits.lua:49		Translation	Traduzione
+src/states/credits.lua:56		Special Thanks	Ringraziamenti speciali
+src/states/credits.lua:60		The Dice	I dadi
+src/states/credits.lua:61		God	Dio
+src/states/credits.lua:65		And you!	E tu!
+src/states/credits.lua:66		Thanks for playing! <3	Grazie per aver giocato! <3
+src/states/customisation.lua:167		Nothing Available	Niente disponibile
+src/states/customisation.lua:168		sorry sorry	scusa scusa
+src/states/customisation.lua:203		outfit	vestito
+src/states/customisation.lua:203		accessory	accessorio
+src/states/customisation.lua:225 (+1 others)		on	sì
+src/states/customisation.lua:225 (+2 others)		off	no
+src/states/customisation.lua:365		Distort A	Distorsione A
+src/states/customisation.lua:366		Distort B	Distorsione B
+src/states/customisation.lua:447		stretch or squash	allunga o schiaccia
+src/states/customisation.lua:461		stretch	allunga
+src/states/customisation.lua:461		squash	schiaccia
+src/states/customisation.lua:468		Dye	Tinta
+src/states/customisation.lua:469		recolour	ricolora
+src/states/ending.lua:252 (+6 others)		hit that shit?	ci facciamo un tiro?
+src/states/ending.lua:311 (+4 others)		play	gioca
+src/states/ending.lua:513 (+4 others)		done	fatto
+src/states/ending_bet.lua:60 (+1 others)		--  Run Summary  --	--  Riepilogo partita  --
+src/states/ending_bet.lua:74 (+1 others)		Level reached:	Livello raggiunto:
+src/states/ending_bet.lua:75 (+1 others)		Points scored:	Punti segnati:
+src/states/ending_bet.lua:76 (+1 others)		Dice rolled:	Dadi tirati:
+src/states/ending_bet.lua:77 (+1 others)		Ones rolled:	1 usciti:
+src/states/ending_bet.lua:78 (+1 others)		Bust rate:	Tasso di sballo:
+src/states/ending_bet.lua:80 (+1 others)		Run stars:	Stelle della partita:
+src/states/ending_bet.lua:94 (+4 others)		¤ banked	¤ incassate
+src/states/ending_bet.lua:109 (+16 others)		god	dio
+src/states/ending_bet.lua:157	dialogue	you won	hai vinto
+src/states/ending_bet.lua:162	dialogue	you have done very well	te la sei cavata molto bene
+src/states/ending_bet.lua:164	dialogue	a treat for a brave child	un premio per una creatura coraggiosa
+src/states/ending_bet.lua:181	dialogue	banking early though?	incassi così presto, però?
+src/states/ending_bet.lua:182 (+1 others)	dialogue	how boring	che noia
+src/states/ending_bet.lua:186	dialogue	no more waking up	basta svegliarsi
+src/states/ending_bet.lua:187	dialogue	i am god i forbid it	io sono dio e lo proibisco
+src/states/ending_bet.lua:194 (+2 others)		star	stella
+src/states/ending_bet.lua:198	dialogue	toss a coin\n\ndouble or nothing	lancia una moneta\n\nlascia o raddoppia
+src/states/ending_bet.lua:199	dialogue	i create reality	io creo la realtà
+src/states/ending_bet.lua:216	dialogue	brave	coraggio
+src/states/ending_bet.lua:217	dialogue	but not enough faith	ma non abbastanza fede
+src/states/ending_bet.lua:219	dialogue	you did well	te la sei cavata bene
+src/states/ending_bet.lua:220	dialogue	you are my child	sei una mia creatura
+src/states/ending_bet.lua:221 (+1 others)	dialogue	and i am your god	e io sono il tuo dio
+src/states/ending_bet.lua:288		pass and bank	passa e incassa
+src/states/ending_demo.lua:132 (+8 others)	dialogue	i am god	io sono dio
+src/states/ending_demo.lua:133	dialogue	thats it for the demo	la demo finisce qui
+src/states/ending_demo.lua:135	dialogue	buy the game now	compra subito il gioco
+src/states/ending_demo.lua:137	dialogue	wishlist the game	aggiungi il gioco alla lista dei desideri
+src/states/ending_demo.lua:184 (+1 others)		Browser Opened!	Browser aperto!
+src/states/ending_demo.lua:185 (+1 others)		Thanks <3	Grazie <3
+src/states/ending_demo.lua:187 (+1 others)		Buy Here	Compra qui
+src/states/ending_demo.lua:187 (+1 others)		Wishlist Here	Lista dei desideri
+src/states/ending_demo.lua:215		back to title	torna al titolo
+src/states/ending_finale.lua:87	dialogue	well well well	bene bene bene
+src/states/ending_finale.lua:88	dialogue	how did we get here?	come siamo arrivati qui?
+src/states/ending_finale.lua:90	dialogue	ah, i remember	ah, ricordo
+src/states/ending_finale.lua:96	dialogue	you wagered your soul	hai scommesso la tua anima
+src/states/ending_finale.lua:98	dialogue	and you lost	e hai perso
+src/states/ending_finale.lua:101	dialogue	embrace oblivion	abbraccia l'oblio
+src/states/ending_finale.lua:103	dialogue	none of this ever happened	niente di tutto questo è mai successo
+src/states/ending_finale.lua:106	dialogue	and remember,\nmy brave child	e ricorda,\nmia coraggiosa creatura
+src/states/ending_finale.lua:108	dialogue	you agreed to this	hai accettato tu
+src/states/ending_finale.lua:157	dialogue	well done child	ben fatto, creatura
+src/states/ending_finale.lua:158	dialogue	you are brave	hai coraggio
+src/states/ending_finale.lua:159	dialogue	you are worthy	sei all'altezza
+src/states/ending_finale.lua:161	dialogue	i will offer you one final wager	ti offrirò un'ultima scommessa
+src/states/ending_finale.lua:167	dialogue	heads: you're free	testa: avrai la libertà
+src/states/ending_finale.lua:174	dialogue	tails: i will personally destroy all your files one by one	croce: distruggerò di persona tutti i tuoi file, uno per uno
+src/states/ending_finale.lua:190	dialogue	do it, all in	fallo, tutto o niente
+src/states/ending_finale.lua:192		flick it like you mean it	lanciala come se ci credessi davvero
+src/states/ending_finale.lua:192		this is real	questo è reale
+src/states/ending_finale.lua:254	dialogue	disappointing	deludente
+src/states/ending_finale.lua:255	dialogue	you will be ready	arriverà il tuo momento
+src/states/ending_finale.lua:256	dialogue	one day	un giorno
+src/states/ending_finale.lua:300		I can't do it	Non ce la faccio
+src/states/fish_market.lua:92		--  Fish Market  --	--  Mercato del pesce  --
+src/states/fish_market.lua:198		Sell Fish	Vendi pesce
+src/states/fish_market.lua:227		Buy Fish	Compra pesce
+src/states/fish_market.lua:276		Next!	Avanti!
+src/states/game.lua:158 (+1 others)		back	indietro
+src/states/game.lua:172		PAUSE II	PAUSA II
+src/states/game.lua:180 (+1 others)		Continue	Continua
+src/states/game.lua:184 (+1 others)		Cannot Restart Wager Runs	Non puoi ricominciare le partite con scommessa
+src/states/game.lua:187		Restart	Ricomincia
+src/states/game.lua:189		Restart the run from scratch\nand lose all gained stars?	Ricominciare la partita da capo\ne perdere tutte le stelle ottenute?
+src/states/game.lua:195 (+3 others)		Options	Opzioni
+src/states/game.lua:203		Save and Quit	Salva ed esci
+src/states/game.lua:204		(Cant Save Right Now)	(Ora non puoi salvare)
+src/states/game.lua:209		No escape	Nessuna via di fuga
+src/states/game.lua:212		Skip Tutorial	Salta tutorial
+src/states/game.lua:212		Abandon	Abbandona
+src/states/game.lua:220		Quit to menu and lose all gained stars?	Tornare al menu e perdere tutte le stelle ottenute?
+src/states/game.lua:225		No way out	Nessuna via d'uscita
+src/states/game.lua:536		secure the points\nend the turn\nrecharge character power\nclear momentum	metti al sicuro i punti\ntermina il turno\nricarica il potere del personaggio\nazzera lo slancio
+src/states/game.lua:641		you must have some points to bank	devi avere qualche punto da incassare
+src/states/game.lua:743		momentum: ${amount}	slancio: ${amount}
+src/states/game.lua:748		adds extra ${momentum} points and mult	aggiunge ${momentum} punti e molt extra
+src/states/game.lua:933		Losing all Busts ends the turn.\nBusts refill at the start of each Turn	Perdere tutti gli sballi termina il turno.\nGli sballi si ricaricano all'inizio di ogni turno
+src/states/game.lua:937		Blocks up to ${count} busts, disappears when damaged	Blocca fino a ${count} sballi, sparisce se danneggiato
+src/states/game.lua:956		ALL BUST BLOCKED	TUTTI GLI SBALLI BLOCCATI
+src/states/game.lua:972		SHIELD OVERLOADED	SCUDO SOVRACCARICO
+src/states/game.lua:973		${count} BUSTS BLOCKED	${count} SBALLI BLOCCATI
+src/states/game.lua:973		${count} BUST BLOCKED	${count} SBALLO BLOCCATO
+src/states/game.lua:1023		wager ${amount} ¤	scommetti ${amount} ¤
+src/states/game.lua:1026		${STARS} Stars Unbanked	${STARS} stelle non incassate
+src/states/game.lua:1028		bank stars after each nightmare level or win the run to secure them	incassa le stelle dopo ogni livello incubo o vinci la partita per metterle al sicuro
+src/states/game.lua:1109		praying...	in preghiera...
+src/states/game.lua:1109		pray	prega
+src/states/game.lua:1187		Losing all Turns ends the game.\nTurns refill at the start of each level.	Perdere tutti i turni termina la partita.\nI turni si ricaricano all'inizio di ogni livello.
+src/states/game.lua:1463 (+1 others)		MERGED	FUSI
+src/states/game.lua:1670		pause	pausa
+src/states/game.lua:1961 (+2 others)		Level $level/$count $name	Livello $level/$count $name
+src/states/game.lua:2013		NIGHTMARE LEVEL	LIVELLO INCUBO
+src/states/game.lua:2135 (+1 others)		Rift	Faglia
+src/states/game.lua:2321		this coin is an affront to life itself	questa moneta è un affronto alla vita stessa
+src/states/game.lua:2322		this die is an affront to life itself	questo dado è un affronto alla vita stessa
+src/states/game.lua:2323		we shall not suffer such an unholy thing	non tollereremo una cosa così empia
+src/states/game.lua:2324		thou shalt not shy from risk	non ti sottrarrai al rischio
+src/states/game.lua:2325		you thought you could get away with this?	pensavi di farla franca?
+src/states/game.lua:2326		extremely naughty	una vera birbonata
+src/states/game.lua:2329	dialogue	no downside not allowed	niente svantaggi? non è permesso
+src/states/game.lua:2347	dialogue	WHAT	COSA
+src/states/game.lua:2369		refilled	ricaricato
+src/states/game.lua:2396		LAST TURN	ULTIMO TURNO
+src/states/game.lua:2515		- Out Of Dice -	- Dadi finiti -
+src/states/game.lua:2516		never	mai
+src/states/game.lua:2518		Looks like you're cooked\n\nGive up?	Sembra proprio finita\n\nTi arrendi?
+src/states/game.lua:2668		INSTANT WIPE	CROLLO ISTANTANEO
+src/states/game.lua:2669		${rolled} OUT OF ${rolled} DICE ROLLED BUST	${rolled} DADI SU ${rolled} HANNO FATTO SBALLO
+src/states/game.lua:2686		W I P E	C R O L L O
+src/states/game.lua:3118		SKIP ${pip}	SALTO ${pip}
+src/states/game.lua:3132		SKIP LOOPED	SALTO RICOMINCIATO
+src/states/game.lua:3362		Level Complete	Livello completato
+src/states/game.lua:3403		Overshoot! +${amount} stars	Eccesso! +${amount} stelle
+src/states/game.lua:3436		Level Coins	Monete del livello
+src/states/game.lua:3447		Extra Turn Coins	Monete turni extra
+src/states/game.lua:3459		Combine Coins	Monete combinate
+src/states/game.lua:3476		Wager bonus! +${amount} stars	Bonus posta! +${amount} stelle
+src/states/game.lua:3526		--  Level ${number} Complete!  --	-- Livello ${number} superato! --
+src/states/game.lua:3542		Score:	Punteggio:
+src/states/game.lua:3544		Reward:	Ricompensa:
+src/states/game.lua:3545		Extra turns:	Turni extra:
+src/states/game.lua:3546		Wager bonus:	Bonus posta:
+src/states/game.lua:3547		Overshoot:	Eccesso:
+src/states/game.lua:3549		Total:	Totale:
+src/states/game.lua:3648		don't lose it	non perderla
+src/states/game.lua:3648		Soul on line	Anima in gioco
+src/states/game.lua:3655		¤${BET} wagered	¤${BET} scommesse
+src/states/game.lua:3659		¤ Banked	¤ incassate
+src/states/game.lua:3660		Bank ¤${KEPT}?	Incassare ¤${KEPT}?
+src/states/game.lua:3661		Win To Bank ¤	Vinci per incassare ¤
+src/states/game.lua:3662		Bank ¤ in ${LEVELS} lvl	Incassa ¤ tra ${LEVELS} liv.
+src/states/game.lua:3676		Secure your Stars for the run\nyou won't be able to gain more this run	Metti al sicuro le stelle della partita\nnon potrai ottenerne altre in questa partita
+src/states/game.lua:3678		Stars already banked this run	Stelle già incassate in questa partita
+src/states/game.lua:3680		Securing Stars available after each nightmare level	Puoi mettere al sicuro le stelle dopo ogni livello incubo
+src/states/game.lua:3741 (+7 others)		no	no
+src/states/game_setup.lua:161		play!	gioca!
+src/states/game_setup.lua:164		need ${stars} ¤	servono ${stars} ¤
+src/states/game_setup.lua:197		the young will inherit the earth	i giovani erediteranno la terra
+src/states/game_setup.lua:601		get more gold ¤ with wagers	ottieni più ¤ d'oro con le scommesse
+src/states/game_setup.lua:708		A modest wager.\nWin and keep your stars plus a small bonus.	Una scommessa modesta.\nVinci e tieni le tue stelle più un piccolo bonus.
+src/states/game_setup.lua:719		Wager half your stars.\nMinimum 500 ¤\nHigher stakes, more stars.	Scommetti metà delle tue stelle.\nMinimo 500 ¤\nPosta più alta, più stelle.
+src/states/game_setup.lua:730		Wager all your stars.\nMinimum 1000 ¤\nEven more star rewards.	Scommetti tutte le tue stelle.\nMinimo 1000 ¤\nRicompense in stelle ancora più alte.
+src/states/game_setup.lua:788		Wager	Scommessa
+src/states/game_setup.lua:870		Levels	Livelli
+src/states/game_setup.lua:877		Wager stars to add levels,\nnext level %d ¤	Scommetti stelle per aggiungere livelli,\nprossimo livello %d ¤
+src/states/game_setup.lua:1127		Difficulty	Difficoltà
+src/states/game_setup.lua:1130		${stars} ¤ reward limit	Limite ricompensa ${stars} ¤
+src/states/gameover.lua:225		Congratulations, you lost.	Congratulazioni, hai perso.
+src/states/gameover.lua:226		Better luck next time.	Andrà meglio la prossima volta.
+src/states/gameover.lua:227		Maybe next time.	Magari la prossima volta.
+src/states/gameover.lua:267		Wager ${BET}¤	Scommessa ${BET}¤
+src/states/gameover.lua:275		Death Tax ${STARS}¤	Tassa di morte ${STARS}¤
+src/states/gameover.lua:284		GAME OVER	GAME OVER
+src/states/gameover.lua:316		Death tax:	Tassa di morte:
+src/states/gameover.lua:332		run info	info partita
+src/states/gameover.lua:371		restart	ricomincia
+src/states/gameover.lua:372		menu	menu
+src/states/gameover.lua:583		Press Circle To Toss	Premi Cerchio per lanciare
+src/states/gameover.lua:583		Press B To Toss	Premi B per lanciare
+src/states/gameover.lua:583		Right Click To Toss	Clic destro per lanciare
+src/states/intro.lua:54 (+1 others)		This is a game about luck.	Questo è un gioco di fortuna.
+src/states/intro.lua:55		This is still a game about luck.	Questo è ancora un gioco di fortuna.
+src/states/intro.lua:56		This is a game about rolling ones, apparently.	A quanto pare, questo è un gioco in cui si tirano degli 1.
+src/states/intro.lua:57		Yikes. Still no luck huh?	Accidenti. Ancora niente fortuna, eh?
+src/states/intro.lua:58		This game might not be for you.	Forse questo gioco non fa per te.
+src/states/intro.lua:59		It can't be that hard.	Non può essere così difficile.
+src/states/intro.lua:60		At this point, you might consider refunding.	A questo punto, potresti pensare a un rimborso.
+src/states/intro.lua:61		You might be special.	Forse hai qualcosa di speciale.
+src/states/intro.lua:67		Game by	Un gioco di
+src/states/intro.lua:95		Roll 6 to start.	Fai 6 per iniziare.
+src/states/intro.lua:97		Roll 1 to quit.	Fai 1 per uscire.
+src/states/intro.lua:121		right\nclick	clic\ndestro
+src/states/intro.lua:144		Press Circle To Roll	Premi Cerchio per tirare
+src/states/intro.lua:144		Press B To Roll	Premi B per tirare
+src/states/intro.lua:145		Right Click To Roll	Clic destro per tirare
+src/states/intro.lua:237		Franek & Max	Franek & Max
+src/states/intro_greed.lua:62		This is a game about greed.	Questo è un gioco di avidità.
+src/states/intro_greed.lua:64		This is a game about skill.	Questo è un gioco di abilità.
+src/states/intro_greed.lua:65		This is a game about talent.	Questo è un gioco di talento.
+src/states/intro_greed.lua:66		This is a game about patience.	Questo è un gioco di pazienza.
+src/states/intro_greed.lua:67		This is a game about fate.	Questo è un gioco sul fato.
+src/states/intro_greed.lua:68		This is a game about destiny.	Questo è un gioco sul destino.
+src/states/intro_greed.lua:69		This is a game about God.	Questo è un gioco su Dio.
+src/states/intro_greed.lua:70		This is a game about going outside.	Questo è un gioco sull'uscire di casa.
+src/states/intro_greed.lua:81		Roll to gain Stars.	Tira per ottenere stelle.
+src/states/intro_greed.lua:82		Roll 1 to lose Stars.	Fai 1 e perdi stelle.
+src/states/intro_greed.lua:151		bank and start	incassa e inizia
+src/states/intro_greed.lua:151		pass and start	passa e inizia
+src/states/options.lua:67		keybinds >	comandi >
+src/states/options.lua:97		Build ID: ${id}	ID build: ${id}
+src/states/options.lua:117		Translated by ${name} ♥	Tradotto da ${name} ♥
+src/states/options.lua:373		audio	audio
+src/states/options.lua:377		master	generale
+src/states/options.lua:378		music	musica
+src/states/options.lua:379		ambient	ambiente
+src/states/options.lua:380		sfx	effetti
+src/states/options.lua:395		mute	muto
+src/states/options.lua:403		display	schermo
+src/states/options.lua:405		fullscreen	schermo intero
+src/states/options.lua:412		vsync	vsync
+src/states/options.lua:419		chromab	aberrazione cromatica
+src/states/options.lua:428		scanlines	scanline
+src/states/options.lua:437		bulge	curvatura
+src/states/options.lua:447		accessibility	accessibilità
+src/states/options.lua:449		screenshake	tremolio schermo
+src/states/options.lua:458		tips	consigli
+src/states/options.lua:465		cursor size	dim. cursore
+src/states/options.lua:474		fast animation	animazioni veloci
+src/states/options.lua:481		scroll bgs	sfondi animati
+src/states/options.lua:492		danger zone	zona pericolosa
+src/states/options.lua:496		locale	lingua
+src/states/options.lua:500		nuke entire save	cancella salvataggio
+src/states/options.lua:505		Delete the entire game's save file\nresetting everything\nand losing all your progress forever?	Eliminare l'intero file di salvataggio\nazzerando tutto\ne perdendo per sempre tutti i tuoi progressi?
+src/states/options.lua:520		reset options	ripristina opzioni
+src/states/options.lua:525		Reset all the game options\nto their default values?	Riportare tutte le opzioni del gioco\nai valori predefiniti?
+src/states/options.lua:546		reset tips	ripristina consigli
+src/states/options.lua:551		reset all the hover tooltip counters\nso that all the tips show again?	azzerare i contatori dei consigli\nper rivederli tutti?
+src/states/options.lua:570		replay tutorial	rigioca il tutorial
+src/states/outside.lua:18		by Franek and Max	di Franek e Max
+src/states/outside.lua:19		this was a game about waking up	questo era un gioco sul risveglio
+src/states/scoreboard.lua:40		Steam Offline!	Steam offline!
+src/states/scoreboard.lua:46		Scoreboards need to be connected to Steam to function! Restarting the game through steam while online should fix this <3\n\n(Press any key to go back)	Le classifiche devono essere collegate a Steam per funzionare! Riavviare il gioco da Steam mentre sei online dovrebbe risolvere il problema <3\n\n(Premi un tasto qualsiasi per tornare indietro)
+src/states/scoreboard.lua:73		Loading Scores...	Caricamento punteggi...
+src/states/scoreboard.lua:151		# player	# giocatore
+src/states/scoreboard.lua:168		lemme try	fammi provare
+src/states/scoreboard.lua:237		Your Luck	La tua fortuna
+src/states/scoreboard.lua:242		luckier than ${percent}%	fortuna oltre il ${percent}%
+src/states/scoreboard.lua:250		need more rolls	servono più tiri
+src/states/scoreboard.lua:258		rolls	tiri
+src/states/scoreboard.lua:262		busts	sballi
+src/states/scoreboard.lua:266		your bust rate	il tuo tasso di sballo
+src/states/scoreboard.lua:270		expected	previsto
+src/states/scoreboard.lua:274		player average	media giocatori
+src/states/scoreboard.lua:279		Guts Completion	Completamento Viscere
+src/states/scoreboard.lua:289		runs played	partite giocate
+src/states/scoreboard.lua:293		runs won	partite vinte
+src/states/scoreboard.lua:297		achievements	obiettivi
+src/states/tax_audit.lua:43		--  TAX AUDIT  --	--  CONTROLLO FISCALE  --
+src/states/tax_audit.lua:79		You haven't paid your debt.\nPay ${debt} § or bribe your way out.	Non hai pagato il tuo debito.\nPaga ${debt} § o corrompi per cavartela.
+src/states/tax_audit.lua:102		Pay ${debt} §	Paga ${debt} §
+src/states/tax_audit.lua:132 (+1 others)		50% success	50% di successo
+src/states/tax_audit.lua:133 (+1 others)		Bribe ${cost}¥	Corrompi ${cost}¥
+src/states/tax_audit.lua:142 (+1 others)		Give up a die	Cedi un dado
+src/states/tax_audit.lua:193		You haven't paid your debt.\nWe will take your dice now.	Non hai pagato il tuo debito.\nOra ci prendiamo i tuoi dadi.
+src/states/tax_audit.lua:285		You've entered upper tax bracket.\nPay up ${amount} § of your fish.	Hai raggiunto lo scaglione più alto.\nPaga ${amount} § del tuo pesce.
+src/states/tax_audit.lua:307 (+1 others)		Pay Up	Paga
+src/states/tax_audit.lua:330 (+1 others)		Take on 2 Debt Dues	Accetta 2 rate di debito
+src/states/tax_audit.lua:350		You've been audited.\nYou haven't paid taxes.\nWe will be taking ${amount} § of your fish.	Hai subito un controllo fiscale.\nNon hai pagato le tasse.\nCi prenderemo ${amount} § del tuo pesce.
+src/states/title.lua:79		roll 6 to play\nroll 1 to quit	fai 6 per giocare\nfai 1 per uscire
+src/states/title.lua:159 (+1 others)	dialogue	so you chose to come back	così hai scelto di tornare
+src/states/title.lua:161 (+1 others)	dialogue	you will see, very soon	vedrai, molto presto
+src/states/title.lua:236		GAMEPAD WARNING: support is still pretty rough - report bugs on steam or discord <3	AVVISO GAMEPAD: il supporto è ancora piuttosto acerbo - segnala i bug su Steam o Discord <3
+src/states/title.lua:245 (+1 others)		the world you grew up in no longer exists	il mondo della tua infanzia non esiste più
+src/states/title.lua:262		get back in here	torna qui dentro
+src/states/title.lua:266		Play	Gioca
+src/states/title.lua:270		feeling lucky?	tentiamo la sorte?
+src/states/title.lua:290 (+1 others)		Tutorial	Tutorial
+src/states/title.lua:297 (+1 others)		learn to play	impara a giocare
+src/states/title.lua:301		Star Guts	Viscere Stellari
+src/states/title.lua:305		unlock stuff	sblocca roba
+src/states/title.lua:369 (+1 others)		game setup	impostazioni partita
+src/states/title.lua:374 (+1 others)		Quit	Esci
+src/states/title.lua:378 (+1 others)		bye?	addio?
+src/states/title.lua:473		brighten up	più luce
+src/states/title.lua:474		rest your eyes	riposa gli occhi
+src/states/title.lua:485		community chat	chat della community
+src/states/title.lua:634		Welcome To 1.0!	Benvenuti nella 1.0!
+src/states/title.lua:635		thanks so much for supporting the game ♥\nyou are looking fabulous today\n\nlots has changed since early access\nwe recommend starting 1.0 with a fresh save, but its up to you	grazie mille per il tuo supporto al gioco ♥\noggi hai un aspetto favoloso\n\nsono cambiate tante cose dall'accesso anticipato\nconsigliamo di iniziare la 1.0 con un nuovo salvataggio, ma decidi tu
+src/states/title.lua:636		sure, delete it!	certo, cancellalo!
+src/states/title.lua:637		yikes, no thanks	ehm, no grazie
+src/states/unlock.lua:83		representations are still solidifying - physical form is meaningless - you're imagining it	le rappresentazioni si stanno ancora solidificando - la forma fisica non ha senso - te lo stai immaginando
+src/states/unlock.lua:100 (+3 others)		SNACK	SPUNTINO
+src/states/unlock.lua:195		Upgrades	Potenziamenti
+src/states/unlock.lua:196		buy upgrades with ¤	compra potenziamenti con ¤
+src/states/unlock.lua:214		you have to do something to unlock this :)	devi fare qualcosa per sbloccarlo :)
+src/states/unlock.lua:216		coming in a future update <3	in arrivo in un aggiornamento futuro <3
+src/states/unlock.lua:219		only available in the full game <3	disponibile solo nel gioco completo <3
+src/states/unlock.lua:223		debug: 	debug:
+src/states/unlock.lua:243		playable character	personaggio giocabile
+src/states/unlock.lua:253		new depths	nuove profondità
+src/states/unlock.lua:556		feed	nutri
+src/states/unlock.lua:625 (+1 others)		ban	vieta
+src/states/unlock.lua:674		Customise	Personalizza
+src/states/unlock.lua:1040		Tape Worm	Tenia
+src/states/unlock.lua:1041		gold in, pink out	oro dentro, rosa fuori
+src/sync_scoreboards.lua:16		Most Stars	Più stelle
+src/sync_scoreboards.lua:21		stars held	stelle possedute
+src/sync_scoreboards.lua:29		Highest Level	Livello più alto
+src/sync_scoreboards.lua:34		level	livello
+src/sync_scoreboards.lua:41		Best Level Score	Miglior punteggio livello
+src/sync_scoreboards.lua:53		Biggest Combo	Combo più grande
+src/sync_scoreboards.lua:65		Greed Intro	Intro dell'avidità
+src/sync_scoreboards.lua:70		stars won	stelle vinte
+src/sync_scoreboards.lua:77		Most Wins	Più vittorie
+src/sync_scoreboards.lua:82		wins	vittorie
+src/sync_scoreboards.lua:89		Most Fish	Più pesci
+src/sync_scoreboards.lua:94		fish in a run	pesci in una partita
+src/sync_scoreboards.lua:97 (+1 others)		(data did not load)	(dati non caricati)
+src/sync_scoreboards.lua:102		Biggest Loser	Il più grande perdente
+src/sync_scoreboards.lua:107		death tax	tassa di morte
+src/sync_scoreboards.lua:115		The End Any%	La Fine Any%
+src/sync_scoreboards.lua:120		runs	partite
+src/sync_scoreboards.lua:144		luck	fortuna
+src/sync_scoreboards.lua:183		999. you	999. tu
+src/sync_scoreboards.lua:215 (+1 others)	dialogue	you	tu
+src/ui/character_body.lua:306 (+2 others)	ui	LOCKED	BLOCCATO
+src/ui/combination_table.lua:34 (+1 others)	ui	flush	colore
+src/ui/combination_table.lua:51	ui	Combinations	Combinazioni
+src/ui/combination_table.lua:51	ui	hello :)	ciao :)
+src/ui/game_setup_options.lua:4	ui	easy wager	scommessa facile
+src/ui/game_setup_options.lua:5	ui	increase difficulty by 1	aumenta la difficoltà di 1
+src/ui/game_setup_options.lua:16	ui	medium wager	scommessa media
+src/ui/game_setup_options.lua:17	ui	increase difficulty by 2	aumenta la difficoltà di 2
+src/ui/game_setup_options.lua:28	ui	hard wager	scommessa difficile
+src/ui/game_setup_options.lua:29	ui	increase difficulty by 3	aumenta la difficoltà di 3
+src/ui/help_screen.lua:18	ui	HELP ME!	AIUTO!
+src/ui/help_screen.lua:74	ui	INFO DUMP :)	VALANGA DI INFO :)
+src/ui/help_screen.lua:118	ui	BUST	SBALLO
+src/ui/help_screen.lua:119	ui	Each die has a red Bust side.\nRolling Bust side reduces your Bust meter.\n\nIf Bust meter goes to 0 you WIPE.\nAll unbanked points are gone, turn ends.	Ogni dado ha una faccia Sballo rossa.\nFare Sballo riduce il tuo indicatore di sballo.\n\nSe l'indicatore scende a 0 subisci un CROLLO.\nPerdi tutti i punti non incassati e il turno finisce.
+src/ui/help_screen.lua:122	ui	ALL BUST - INSTANT WIPE	TUTTI SBALLO - CROLLO ISTANTANEO
+src/ui/help_screen.lua:123	ui	The tricky part!\n\nIf all dice you rolled at once show Bust,\nyou WIPE instantly, regardless of the Bust meter.\n\nExample: 3 out of 3 dice rolled Bust	La parte difficile!\n\nSe tutti i dadi tirati insieme fanno Sballo,\nsubisci subito un CROLLO, a prescindere dall'indicatore.\n\nEsempio: 3 dadi su 3 hanno fatto Sballo
+src/ui/help_screen.lua:126	ui	BANKING	INCASSARE
+src/ui/help_screen.lua:127	ui	BANK to lock in your points and refill the Bust meter.\nEach BANK ends your Turn.	INCASSA per mettere al sicuro i punti e ricaricare l'indicatore di sballo.\nOgni INCASSO termina il turno.
+src/ui/help_screen.lua:130	ui	TURN	TURNO
+src/ui/help_screen.lua:131	ui	Each level you get limited Turns.\nTurns end when you BANK or WIPE.\nWhen you run out of Turns the game is over.\nBust meter and Power charge refill each turn.	In ogni livello hai turni limitati.\nIl turno finisce quando INCASSI o subisci un CROLLO.\nQuando finisci i turni, la partita è persa.\nIndicatore di sballo e potere si ricaricano a ogni turno.
+src/ui/help_screen.lua:136	ui	SCORING	PUNTEGGIO
+src/ui/help_screen.lua:137	ui	Select dice that form a combo and score them.\nPoints x Mult = Score.\nBigger combos score exponentially more.\nScore multiple combos in one Turn to build Momentum for extra Points and Mult	Seleziona i dadi che formano una combo e segnali.\nPunti x Molt = Punteggio.\nLe combo più grandi valgono esponenzialmente di più.\nSegna più combo in un turno per accumulare slancio: più punti e più molt
+src/ui/help_screen.lua:140	ui	TRINKETS, SPELLS & SNACKS	NINNOLI, INCANTESIMI E SPUNTINI
+src/ui/help_screen.lua:141	ui	- Trinkets are passive, they trigger automatically.\n- Spells are one time use!\n- Snacks are dragged onto a die to add special effects.	- I ninnoli sono passivi, si attivano da soli.\n- Gli incantesimi si usano una volta sola!\n- Gli spuntini si trascinano su un dado per aggiungere effetti speciali.
+src/ui/help_screen.lua:144	ui	CHARACTER POWER	POTERE DEL PERSONAGGIO
+src/ui/help_screen.lua:145	ui	Each character has a unique Power. Use them to modify dice, reduce risk and get better combos.\n\nPower recharges each turn or with die side effects and items.	Ogni personaggio ha un potere unico. Usalo per modificare i dadi, ridurre il rischio e ottenere combo migliori.\n\nIl potere si ricarica a ogni turno o con effetti delle facce e oggetti.
+src/ui/help_screen.lua:148	ui	BASIC TACTICS	TATTICHE BASE
+src/ui/help_screen.lua:149	ui	The more dice you roll at once the bigger chance of any Bust, but smaller chance of All Bust.\n\nRerolling a single die is ballsy! Prioritize rerolling blank dice. Scoring a single big combo is better than few pairs.	Più dadi tiri insieme, più è probabile uno sballo, ma meno è probabile che siano tutti sballo.\n\nRitirare un solo dado è da temerari! Dai la priorità al ritiro dei dadi bianchi. Una sola combo grande vale più di qualche coppia.
+src/ui/item_hover.lua:76 (+4 others)	ui	SPELL	INCANTESIMO
+src/ui/level_map.lua:65	ui	LEVEL MAP	MAPPA DEI LIVELLI
+src/ui/level_map.lua:165		Level ${level}	Livello ${level}
+src/ui/level_map.lua:168	ui	Final nightmare level	Livello incubo finale
+src/ui/level_map.lua:171	ui	Final level	Livello finale
+src/ui/level_map.lua:174	ui	Nightmare level	Livello incubo
+src/ui/level_map.lua:181		- ${points} pts	- ${points} pt
+src/ui/state_tabs.lua:5 (+2 others)	ui	unlock	sblocca
+src/ui/tooltip.lua:82	ui	tip	info
