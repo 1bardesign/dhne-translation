@@ -1,73 +1,84 @@
 string	who	filename	line	id
 Are you sure?		src/are_you_sure.lua	14	are_you_sure
-Are you sure?		src/states/options.lua	504	options
-Are you sure?		src/states/options.lua	524	options
-Are you sure?		src/states/options.lua	550	options
+Are you sure?		src/states/options.lua	662	options
+Are you sure?		src/states/options.lua	682	options
+Are you sure?		src/states/options.lua	708	options
 yes		src/are_you_sure.lua	15	are_you_sure
-yes		src/states/game.lua	2525	game
-yes		src/states/game.lua	3732	game
-yes		src/states/options.lua	396	options
-yes		src/states/options.lua	406	options
-yes		src/states/options.lua	413	options
-yes		src/states/options.lua	459	options
-yes		src/states/options.lua	475	options
-yes		src/states/options.lua	482	options
-yes		src/states/options.lua	504	options
-yes		src/states/options.lua	524	options
-yes		src/states/options.lua	550	options
-yes		src/states/options.lua	571	options
-no		src/states/game.lua	3756	game
-no		src/states/options.lua	396	options
-no		src/states/options.lua	406	options
-no		src/states/options.lua	413	options
-no		src/states/options.lua	459	options
-no		src/states/options.lua	475	options
-no		src/states/options.lua	482	options
-no		src/states/options.lua	571	options
+yes		src/states/game.lua	3069	game
+yes		src/states/game.lua	4230	game
+yes		src/states/options.lua	443	options
+yes		src/states/options.lua	460	options
+yes		src/states/options.lua	564	options
+yes		src/states/options.lua	580	options
+yes		src/states/options.lua	588	options
+yes		src/states/options.lua	595	options
+yes		src/states/options.lua	602	options
+yes		src/states/options.lua	609	options
+yes		src/states/options.lua	616	options
+yes		src/states/options.lua	662	options
+yes		src/states/options.lua	682	options
+yes		src/states/options.lua	708	options
+yes		src/states/options.lua	729	options
+no		src/states/game.lua	4254	game
+no		src/states/options.lua	443	options
+no		src/states/options.lua	453	options
+no		src/states/options.lua	460	options
+no		src/states/options.lua	564	options
+no		src/states/options.lua	580	options
+no		src/states/options.lua	588	options
+no		src/states/options.lua	595	options
+no		src/states/options.lua	602	options
+no		src/states/options.lua	609	options
+no		src/states/options.lua	616	options
+no		src/states/options.lua	729	options
 woof?		src/character_unlocks.lua	84	character_unlocks
 woof?	true	src/characters/dog.lua	88	dog
 bust		src/coloured_text.lua	8	coloured_text
 bust		src/coloured_text.lua	75	coloured_text
 bust		src/items.lua	140	items
-bust		src/items.lua	1578	items
-bust		src/items.lua	4102	items
-bust		src/items.lua	4125	items
-bust		src/items.lua	4148	items
-bust		src/items.lua	4216	items
-bust		src/items.lua	4260	items
-bust		src/items.lua	4262	items
-bust		src/items.lua	4287	items
-bust		src/items.lua	5952	items
-bust		src/items.lua	5972	items
+bust		src/items.lua	1584	items
+bust		src/items.lua	4114	items
+bust		src/items.lua	4137	items
+bust		src/items.lua	4160	items
+bust		src/items.lua	4228	items
+bust		src/items.lua	4272	items
+bust		src/items.lua	4274	items
+bust		src/items.lua	4299	items
+bust		src/items.lua	5968	items
+bust		src/items.lua	5988	items
 bust		src/tutorial_config.lua	11	tutorial_config
 bust		src/tutorial_config.lua	12	tutorial_config
 bust		src/tutorial_config.lua	13	tutorial_config
 bust		src/tutorial_config.lua	14	tutorial_config
 bust		src/tutorial_config.lua	15	tutorial_config
-bust		src/states/ending_bet.lua	194	ending_bet
+bust		src/states/ending_bet.lua	196	ending_bet
 bust		src/states/ending_finale.lua	182	ending_finale
-bust		src/states/game.lua	1380	game
-bust		src/states/game.lua	2291	game
-bust		src/states/game.lua	3176	game
-bust		src/states/game.lua	3200	game
-bust		src/states/game.lua	3221	game
-bust		src/states/game.lua	4064	game
-bust		src/states/game.lua	4067	game
+bust		src/states/game.lua	1422	game
+bust		src/states/game.lua	2547	game
+bust		src/states/game.lua	2702	game
+bust		src/states/game.lua	2830	game
+bust		src/states/game.lua	3494	game
+bust		src/states/game.lua	3696	game
+bust		src/states/game.lua	3720	game
+bust		src/states/game.lua	3741	game
+bust		src/states/game.lua	4562	game
+bust		src/states/game.lua	4565	game
 bust		src/states/game_setup.lua	57	game_setup
 bust		src/states/gameover.lua	601	gameover
 bust		src/states/intro.lua	47	intro
 bust		src/states/intro_greed.lua	47	intro_greed
 bust		src/states/title.lua	141	title
-bust		src/entities/buttons_clump.lua	332	buttons_clump
-bust		src/entities/dice.lua	833	dice
+bust		src/entities/burnt_baby.lua	4	burnt_baby
+bust		src/entities/buttons_clump.lua	367	buttons_clump
+bust		src/entities/dice.lua	866	dice
 bust		src/entities/dice_ending.lua	11	dice_ending
 bust		src/entities/dice_ending.lua	207	dice_ending
-bust		src/entities/god_shop.lua	316	god_shop
-bust		src/entities/shop.lua	602	shop
-bust		src/entities/shop.lua	745	shop
+bust		src/entities/god_shop.lua	317	god_shop
+bust		src/entities/shop.lua	603	shop
 bust		src/entities/shop.lua	746	shop
-bust		src/entities/shop.lua	759	shop
-bust		src/entities/shop.lua	1412	shop
+bust		src/entities/shop.lua	747	shop
+bust		src/entities/shop.lua	760	shop
+bust		src/entities/shop.lua	1413	shop
 bust		src/entities/title_preview.lua	34	title_preview
 bust		src/characters/anais.lua	14	anais
 bust		src/characters/anais.lua	15	anais
@@ -91,6 +102,11 @@ bust		src/characters/dog.lua	15	dog
 bust		src/characters/dog.lua	16	dog
 bust		src/characters/dog.lua	17	dog
 bust		src/characters/dog.lua	18	dog
+bust		src/characters/frog.lua	12	frog
+bust		src/characters/frog.lua	13	frog
+bust		src/characters/frog.lua	14	frog
+bust		src/characters/frog.lua	15	frog
+bust		src/characters/frog.lua	16	frog
 bust		src/characters/god.lua	116	god
 bust		src/characters/god.lua	117	god
 bust		src/characters/god.lua	118	god
@@ -150,20 +166,21 @@ bust		src/characters/wizard.lua	16	wizard
 bust		src/characters/wizard.lua	17	wizard
 bank		src/coloured_text.lua	24	coloured_text
 bank		src/keybinds.lua	5	keybinds
+bank		src/states/game.lua	541	game
 bank		src/characters/tutorial_character.lua	167	tutorial_character
 bank		src/characters/tutorial_character.lua	168	tutorial_character
 points		src/coloured_text.lua	31	coloured_text
-points		src/items.lua	2293	items
-points		src/items.lua	2316	items
-points		src/sync_scoreboards.lua	46	sync_scoreboards
-points		src/sync_scoreboards.lua	58	sync_scoreboards
+points		src/items.lua	2305	items
+points		src/items.lua	2328	items
+points		src/sync_scoreboards.lua	49	sync_scoreboards
+points		src/sync_scoreboards.lua	62	sync_scoreboards
 points		src/entities/encounter_timeline.lua	104	encounter_timeline
 mult		src/coloured_text.lua	35	coloured_text
 mult		src/item_unlocks.lua	367	item_unlocks
-mult		src/items.lua	869	items
-mult		src/items.lua	893	items
-mult		src/items.lua	1357	items
-mult		src/entities/shop.lua	753	shop
+mult		src/items.lua	875	items
+mult		src/items.lua	899	items
+mult		src/items.lua	1363	items
+mult		src/entities/shop.lua	754	shop
 mult		src/characters/saimi.lua	15	saimi
 mult		src/characters/wizard.lua	14	wizard
 mult		src/characters/wizard.lua	15	wizard
@@ -171,33 +188,33 @@ mult		src/characters/wizard.lua	16	wizard
 mult		src/characters/wizard.lua	17	wizard
 bonus		src/coloured_text.lua	39	coloured_text
 bonus		src/item_unlocks.lua	356	item_unlocks
-bonus		src/items.lua	845	items
-bonus		src/items.lua	1097	items
-bonus		src/items.lua	1337	items
-bonus		src/items.lua	3467	items
-bonus		src/items.lua	3556	items
-bonus		src/states/game.lua	4203	game
-bonus		src/entities/shop.lua	603	shop
-bonus		src/entities/shop.lua	752	shop
+bonus		src/items.lua	851	items
+bonus		src/items.lua	1103	items
+bonus		src/items.lua	1343	items
+bonus		src/items.lua	3479	items
+bonus		src/items.lua	3568	items
+bonus		src/states/game.lua	4701	game
+bonus		src/entities/shop.lua	604	shop
+bonus		src/entities/shop.lua	753	shop
 debust		src/coloured_text.lua	43	coloured_text
 debust		src/item_unlocks.lua	367	item_unlocks
-debust		src/items.lua	967	items
-debust		src/items.lua	1377	items
+debust		src/items.lua	973	items
+debust		src/items.lua	1383	items
 debust		src/states/ending_finale.lua	182	ending_finale
-debust		src/states/game.lua	2917	game
-debust		src/entities/shop.lua	750	shop
+debust		src/states/game.lua	3471	game
+debust		src/entities/shop.lua	751	shop
 pig		src/coloured_text.lua	46	coloured_text
 pig		src/item_unlocks.lua	356	item_unlocks
-pig		src/items.lua	943	items
-pig		src/items.lua	1037	items
-pig		src/items.lua	1397	items
-pig		src/items.lua	1670	items
-pig		src/items.lua	3972	items
-pig		src/items.lua	3995	items
-pig		src/entities/dice.lua	1375	dice
+pig		src/items.lua	949	items
+pig		src/items.lua	1043	items
+pig		src/items.lua	1403	items
+pig		src/items.lua	1676	items
+pig		src/items.lua	3984	items
+pig		src/items.lua	4007	items
+pig		src/entities/dice.lua	1417	dice
 pig		src/entities/dice_ending.lua	572	dice_ending
-pig		src/entities/shop.lua	604	shop
-pig		src/entities/shop.lua	751	shop
+pig		src/entities/shop.lua	605	shop
+pig		src/entities/shop.lua	752	shop
 pig		src/characters/dog.lua	14	dog
 pig		src/characters/dog.lua	14	dog
 pig		src/characters/dog.lua	14	dog
@@ -207,44 +224,44 @@ pig		src/characters/dog.lua	14	dog
 pig		src/characters/dog.lua	14	dog
 power		src/coloured_text.lua	49	coloured_text
 power		src/item_unlocks.lua	367	item_unlocks
-power		src/items.lua	992	items
-power		src/items.lua	1139	items
-power		src/items.lua	1418	items
-power		src/items.lua	3489	items
-power		src/items.lua	3578	items
+power		src/items.lua	998	items
+power		src/items.lua	1145	items
+power		src/items.lua	1424	items
+power		src/items.lua	3501	items
+power		src/items.lua	3590	items
 power		src/keybinds.lua	6	keybinds
-power		src/states/game.lua	1988	game
-power		src/states/game.lua	2637	game
-power		src/states/game.lua	2923	game
+power		src/states/game.lua	2030	game
+power		src/states/game.lua	3181	game
+power		src/states/game.lua	3477	game
 power		src/entities/power_ui.lua	17	power_ui
-power		src/entities/shop.lua	754	shop
+power		src/entities/shop.lua	755	shop
 coin		src/coloured_text.lua	58	coloured_text
 coin		src/items.lua	114	items
 coin		src/entities/slot.lua	40	slot
 coin		src/entities/slot.lua	52	slot
 skip		src/coloured_text.lua	77	coloured_text
 skip		src/item_unlocks.lua	378	item_unlocks
-skip		src/items.lua	1058	items
-skip		src/items.lua	1478	items
-skip		src/states/game.lua	2609	game
-skip		src/states/game.lua	3121	game
-skip		src/states/game.lua	3126	game
-skip		src/states/game.lua	3132	game
-skip		src/entities/buttons_clump.lua	328	buttons_clump
+skip		src/items.lua	1064	items
+skip		src/items.lua	1484	items
+skip		src/states/game.lua	2327	game
+skip		src/states/game.lua	2332	game
+skip		src/states/game.lua	2338	game
+skip		src/states/game.lua	3153	game
+skip		src/entities/buttons_clump.lua	363	buttons_clump
 skip		src/entities/dice_pick.lua	29	dice_pick
-skip		src/entities/shop.lua	687	shop
+skip		src/entities/shop.lua	688	shop
 mirror		src/coloured_text.lua	80	coloured_text
 mirror		src/item_unlocks.lua	378	item_unlocks
-mirror		src/items.lua	1498	items
-mirror		src/entities/dice.lua	2113	dice
+mirror		src/items.lua	1504	items
+mirror		src/entities/dice.lua	2163	dice
 cracked		src/coloured_text.lua	83	coloured_text
 cracked		src/item_unlocks.lua	367	item_unlocks
-cracked		src/items.lua	1518	items
-cracked		src/items.lua	6028	items
-cracked		src/items.lua	6048	items
-cracked		src/states/game.lua	2292	game
-cracked		src/states/game.lua	3158	game
-cracked		src/entities/shop.lua	744	shop
+cracked		src/items.lua	1524	items
+cracked		src/items.lua	6044	items
+cracked		src/items.lua	6064	items
+cracked		src/states/game.lua	2364	game
+cracked		src/states/game.lua	2831	game
+cracked		src/entities/shop.lua	745	shop
 cracked		src/characters/anais.lua	14	anais
 cracked		src/characters/anais.lua	15	anais
 cracked		src/characters/anais.lua	16	anais
@@ -264,80 +281,119 @@ cracked		src/characters/saimi.lua	13	saimi
 cracked		src/characters/saimi.lua	14	saimi
 hardy		src/coloured_text.lua	86	coloured_text
 hardy		src/item_unlocks.lua	378	item_unlocks
-hardy		src/items.lua	1538	items
-hardy		src/states/game.lua	2932	game
+hardy		src/items.lua	1544	items
+hardy		src/states/game.lua	3486	game
 doom		src/coloured_text.lua	89	coloured_text
 doom		src/item_unlocks.lua	378	item_unlocks
-doom		src/items.lua	1558	items
-doom		src/items.lua	6072	items
-doom		src/items.lua	6092	items
-doom		src/states/game.lua	2293	game
-doom		src/states/game.lua	3167	game
+doom		src/items.lua	1564	items
+doom		src/items.lua	6088	items
+doom		src/items.lua	6108	items
+doom		src/states/game.lua	2365	game
+doom		src/states/game.lua	2832	game
 negative		src/coloured_text.lua	92	coloured_text
-negative		src/entities/shop.lua	610	shop
+negative		src/entities/shop.lua	611	shop
 stuck		src/coloured_text.lua	95	coloured_text
 stuck		src/item_unlocks.lua	356	item_unlocks
-stuck		src/items.lua	1016	items
-stuck		src/items.lua	1438	items
-stuck		src/items.lua	3445	items
-stuck		src/items.lua	3535	items
+stuck		src/items.lua	1022	items
+stuck		src/items.lua	1444	items
+stuck		src/items.lua	3457	items
+stuck		src/items.lua	3547	items
 stuck		src/powers.lua	25	powers
-stuck		src/states/game.lua	2294	game
-stuck		src/entities/buttons_clump.lua	306	buttons_clump
-stuck		src/entities/dice.lua	753	dice
-stuck		src/entities/dice.lua	1249	dice
+stuck		src/states/game.lua	2676	game
+stuck		src/states/game.lua	2736	game
+stuck		src/states/game.lua	2833	game
+stuck		src/entities/buttons_clump.lua	341	buttons_clump
+stuck		src/entities/dice.lua	782	dice
+stuck		src/entities/dice.lua	1291	dice
 stuck		src/entities/dice_ending.lua	500	dice_ending
-stuck		src/entities/dice_peek.lua	179	dice_peek
-stuck		src/entities/shop.lua	605	shop
+stuck		src/entities/dice_peek.lua	185	dice_peek
+stuck		src/entities/shop.lua	606	shop
 empty		src/coloured_text.lua	98	coloured_text
-empty		src/entities/dice.lua	2257	dice
-empty		src/entities/shop.lua	608	shop
+empty		src/entities/dice.lua	1255	dice
+empty		src/entities/shop.lua	609	shop
 go outside		src/haunt.lua	32	haunt
 go outside		src/haunt.lua	33	haunt
 go outside		src/endings/god.lua	103	god
 Comeback		src/item_unlocks.lua	164	item_unlocks
-Comeback		src/items.lua	431	items
+Comeback		src/items.lua	437	items
 Ghost		src/item_unlocks.lua	251	item_unlocks
-Ghost		src/items.lua	4087	items
-Ghost		src/entities/dice_peek.lua	257	dice_peek
+Ghost		src/items.lua	4099	items
+Ghost		src/entities/dice_peek.lua	263	dice_peek
 Shield		src/item_unlocks.lua	261	item_unlocks
-Shield		src/powers.lua	368	powers
+Shield		src/powers.lua	388	powers
 Scoreboards		src/item_unlocks.lua	418	item_unlocks
 Scoreboards		src/states/title.lua	355	title
 be the goat		src/item_unlocks.lua	419	item_unlocks
 be the goat		src/states/title.lua	359	title
+Debust Side Added		src/items.lua	975	items
+Debust Side Added		src/items.lua	1384	items
+Debust Side Added		src/entities/rainbow_baby.lua	20	rainbow_baby
+Power Side Added		src/items.lua	1000	items
+Power Side Added		src/items.lua	1425	items
+Power Side Added		src/entities/rainbow_baby.lua	22	rainbow_baby
+Pig Side Added		src/items.lua	1045	items
+Pig Side Added		src/items.lua	1404	items
+Pig Side Added		src/entities/rainbow_baby.lua	21	rainbow_baby
+Skip Side Added		src/items.lua	1066	items
+Skip Side Added		src/items.lua	1485	items
+Skip Side Added		src/entities/rainbow_baby.lua	24	rainbow_baby
+Bonus Side Added		src/items.lua	1105	items
+Bonus Side Added		src/items.lua	1344	items
+Bonus Side Added		src/entities/rainbow_baby.lua	18	rainbow_baby
+Mult Side Added		src/items.lua	1364	items
+Mult Side Added		src/entities/rainbow_baby.lua	19	rainbow_baby
+Stuck Side Added		src/items.lua	1445	items
+Stuck Side Added		src/entities/rainbow_baby.lua	29	rainbow_baby
+Golden Side Added		src/items.lua	1465	items
+Golden Side Added		src/entities/rainbow_baby.lua	23	rainbow_baby
+Mirror Side Added		src/items.lua	1505	items
+Mirror Side Added		src/entities/rainbow_baby.lua	25	rainbow_baby
+Cracked Side Added		src/items.lua	1525	items
+Cracked Side Added		src/items.lua	6045	items
+Cracked Side Added		src/items.lua	6065	items
+Cracked Side Added		src/entities/rainbow_baby.lua	30	rainbow_baby
+Hardy Side Added		src/items.lua	1545	items
+Hardy Side Added		src/entities/rainbow_baby.lua	26	rainbow_baby
+Doom Side Added		src/items.lua	1565	items
+Doom Side Added		src/items.lua	6089	items
+Doom Side Added		src/items.lua	6109	items
+Doom Side Added		src/entities/rainbow_baby.lua	32	rainbow_baby
+Bust Side Added		src/items.lua	1585	items
+Bust Side Added		src/items.lua	5969	items
+Bust Side Added		src/items.lua	5989	items
+Bust Side Added		src/entities/rainbow_baby.lua	27	rainbow_baby
 Roll		src/keybinds.lua	3	keybinds
-Roll		src/entities/buttons_clump.lua	254	buttons_clump
-Roll		src/entities/buttons_clump.lua	256	buttons_clump
+Roll		src/entities/buttons_clump.lua	289	buttons_clump
+Roll		src/entities/buttons_clump.lua	291	buttons_clump
 Score		src/keybinds.lua	4	keybinds
-Score		src/entities/buttons_clump.lua	127	buttons_clump
-Score		src/entities/buttons_clump.lua	136	buttons_clump
+Score		src/entities/buttons_clump.lua	153	buttons_clump
+Score		src/entities/buttons_clump.lua	162	buttons_clump
 BANK		src/keybinds.lua	5	keybinds
-BANK		src/states/game.lua	611	game
+BANK		src/states/game.lua	634	game
 Trade!		src/keybinds.lua	10	keybinds
-Trade!		src/states/game.lua	3608	game
-you		src/sync_scoreboards.lua	215	sync_scoreboards
+Trade!		src/states/game.lua	4106	game
+Blocks up to ${count} busts, disappears when damaged		src/powers.lua	392	powers
+Blocks up to ${count} busts, disappears when damaged		src/states/game.lua	968	game
+you		src/sync_scoreboards.lua	227	sync_scoreboards
 you	true	src/endings/wizard.lua	140	wizard
 ban		src/ui/bans_panel.lua	198	bans_panel
 ban		src/states/unlock.lua	665	unlock
 ban		src/states/unlock.lua	667	unlock
-LOCKED		src/ui/character_body.lua	306	character_body
-LOCKED		src/states/game_setup.lua	408	game_setup
+LOCKED		src/ui/character_body.lua	324	character_body
+LOCKED		src/states/game_setup.lua	409	game_setup
 LOCKED		src/states/unlock.lua	214	unlock
 SPELL		src/ui/item_hover.lua	76	item_hover
 SPELL		src/states/unlock.lua	103	unlock
-SPELL		src/entities/god_shop.lua	360	god_shop
+SPELL		src/entities/god_shop.lua	361	god_shop
 SPELL		src/entities/item.lua	273	item
-SPELL		src/entities/shop.lua	1183	shop
+SPELL		src/entities/shop.lua	1184	shop
 unlock		src/ui/state_tabs.lua	5	state_tabs
 unlock		src/states/unlock.lua	71	unlock
 unlock		src/states/unlock.lua	596	unlock
 < back		src/states/catalogue.lua	50	catalogue
-< back		src/states/controls.lua	46	controls
 < back		src/states/customisation.lua	53	customisation
 < back		src/states/game_setup.lua	96	game_setup
-< back		src/states/options.lua	49	options
-< back		src/states/options.lua	72	options
+< back		src/states/options.lua	50	options
 < back		src/states/scoreboard.lua	84	scoreboard
 < back		src/states/unlock.lua	55	unlock
 dawn mode		src/states/catalogue.lua	86	catalogue
@@ -364,38 +420,38 @@ hit that shit?		src/endings/party.lua	52	party
 hit that shit?		src/endings/shirin.lua	33	shirin
 play		src/states/ending.lua	315	ending
 play		src/states/ending.lua	359	ending
-play		src/states/game.lua	2482	game
+play		src/states/game.lua	3026	game
 play		src/states/game_setup.lua	161	game_setup
-play		src/entities/buttons_clump.lua	69	buttons_clump
---  Run Summary  --		src/states/ending_bet.lua	60	ending_bet
+play		src/entities/buttons_clump.lua	93	buttons_clump
+--  Run Summary  --		src/states/ending_bet.lua	62	ending_bet
 --  Run Summary  --		src/states/gameover.lua	295	gameover
-Level reached:		src/states/ending_bet.lua	74	ending_bet
+Level reached:		src/states/ending_bet.lua	76	ending_bet
 Level reached:		src/states/gameover.lua	309	gameover
-Points scored:		src/states/ending_bet.lua	75	ending_bet
+Points scored:		src/states/ending_bet.lua	77	ending_bet
 Points scored:		src/states/gameover.lua	310	gameover
-Dice rolled:		src/states/ending_bet.lua	76	ending_bet
+Dice rolled:		src/states/ending_bet.lua	78	ending_bet
 Dice rolled:		src/states/gameover.lua	311	gameover
-Ones rolled:		src/states/ending_bet.lua	77	ending_bet
+Ones rolled:		src/states/ending_bet.lua	79	ending_bet
 Ones rolled:		src/states/gameover.lua	312	gameover
-Bust rate:		src/states/ending_bet.lua	78	ending_bet
+Bust rate:		src/states/ending_bet.lua	80	ending_bet
 Bust rate:		src/states/gameover.lua	313	gameover
-Run stars:		src/states/ending_bet.lua	80	ending_bet
+Run stars:		src/states/ending_bet.lua	82	ending_bet
 Run stars:		src/states/gameover.lua	315	gameover
-¤ banked		src/states/ending_bet.lua	94	ending_bet
+¤ banked		src/states/ending_bet.lua	96	ending_bet
 ¤ banked		src/states/ending_demo.lua	60	ending_demo
-¤ banked		src/states/game.lua	1020	game
+¤ banked		src/states/game.lua	1047	game
 ¤ banked		src/states/gameover.lua	78	gameover
 ¤ banked		src/states/gameover.lua	271	gameover
-god		src/states/ending_bet.lua	109	ending_bet
-god		src/states/ending_bet.lua	154	ending_bet
+god		src/states/ending_bet.lua	111	ending_bet
+god		src/states/ending_bet.lua	156	ending_bet
 god		src/states/ending_demo.lua	70	ending_demo
 god		src/states/ending_demo.lua	129	ending_demo
 god		src/states/ending_finale.lua	74	ending_finale
 god		src/states/ending_finale.lua	249	ending_finale
 god		src/states/game.lua	49	game
-god		src/states/game.lua	2322	game
-god		src/states/game_setup.lua	219	game_setup
-god		src/states/game_setup.lua	241	game_setup
+god		src/states/game.lua	2863	game
+god		src/states/game_setup.lua	220	game_setup
+god		src/states/game_setup.lua	242	game_setup
 god		src/states/title.lua	170	title
 god		src/entities/god.lua	10	god
 god		src/endings/anais.lua	127	anais
@@ -403,9 +459,9 @@ god		src/characters/god.lua	127	god
 god		src/characters/god.lua	158	god
 god		src/boards/the_end.lua	16	the_end
 god		src/boards/the_end.lua	27	the_end
-star		src/states/ending_bet.lua	194	ending_bet
+star		src/states/ending_bet.lua	196	ending_bet
 star		src/entities/pickup.lua	44	pickup
-star		src/entities/shop.lua	607	shop
+star		src/entities/shop.lua	608	shop
 i am god	true	src/states/ending_demo.lua	132	ending_demo
 i am god	true	src/states/title.lua	160	title
 i am god	true	src/endings/default.lua	125	default
@@ -426,10 +482,10 @@ Wishlist Here		src/states/title.lua	608	title
 Continue		src/states/game.lua	184	game
 Continue		src/states/title.lua	257	title
 Options		src/states/game.lua	199	game
-Options		src/states/options.lua	87	options
+Options		src/states/options.lua	77	options
 Options		src/states/title.lua	364	title
 Options		src/entities/title_preview.lua	64	title_preview
-Rift		src/states/game.lua	2143	game
+Rift		src/states/game.lua	2185	game
 Rift		src/boards/rift.lua	2	rift
 This is a game about luck.		src/states/intro.lua	54	intro
 This is a game about luck.		src/states/intro_greed.lua	63	intro_greed
@@ -452,9 +508,9 @@ Quit		src/entities/title_preview.lua	65	title_preview
 bye?		src/states/title.lua	378	title
 bye?		src/entities/title_preview.lua	65	title_preview
 SNACK		src/states/unlock.lua	101	unlock
-SNACK		src/entities/god_shop.lua	358	god_shop
+SNACK		src/entities/god_shop.lua	359	god_shop
 SNACK		src/entities/item.lua	271	item
-SNACK		src/entities/shop.lua	1181	shop
+SNACK		src/entities/shop.lua	1182	shop
 greed		src/entities/power_ui.lua	153	power_ui
 greed		src/characters/cool_fish.lua	28	cool_fish
 ${count} levels til the end		src/characters/anais.lua	57	anais
